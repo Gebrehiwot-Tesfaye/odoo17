@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="theme_fastec_snippet" inherit_id="website.snippets">
+
+        <xpath expr="//div[@id='snippet_structure']" position="after">
+            <div class="o_panel_snippet_fastec pt-2">Fastec Snippets</div>
+            <div class="o_panel_body">
+                <t t-snippet="theme_fastec.s_tabs"
+                    string="Fastec Tabs"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_tabs.svg" />
+                <t t-snippet="theme_fastec.s_text_image"
+                    string="Fastec Text - Image"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_text_image.svg" />
+                <t t-snippet="theme_fastec.s_three_columns"
+                    string="Fastec drei Spalten Karten"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_three_columns.svg" />
+                <t t-snippet="theme_fastec.s_quotebox"
+                    string="Fastec Zitate"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_company_team.svg" />
+                    <t t-snippet="theme_fastec.s_full_image"
+                    string="Fastec Vollbild"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_picture.svg" />
+                    <t t-snippet="theme_fastec.s_two_text_columns"
+                    string="Fastec zwei Text-Spalten"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_features_grid.svg" />
+                    <t t-snippet="theme_fastec.s_three_text_columns"
+                    string="Fastec drei Text-Spalten"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_three_columns.svg" />
+                    <t t-snippet="theme_fastec.s_toggle_card"
+                    string="Fastec drei Flip-Karten"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_card.svg" />
+                    <t t-snippet="theme_fastec.s_card_slider"
+                    string="Fastec Slider"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_carousel.svg" />
+                    <t t-snippet="theme_fastec.s_product_card_fastec"
+                    string="Fastec Produkt Karte"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_media_list.svg" />
+                    <t t-snippet="theme_fastec.s_brand_slider"
+                    string="Fastec Brand Slider"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_carousel.svg" />
+                    <t t-snippet="theme_fastec.s_hero_main"
+                    string="Fastec Hero Section"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_text_cover.svg" />
+                    <t t-snippet="theme_fastec.s_blog_bluecards"
+                    string="Fastec Wissen und Aktuelles"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_masonry_block.svg" />
+                    <t t-snippet="theme_fastec.s_hero_second"
+                    string="Fastec Hero Alternative"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_text_cover.svg" />
+                    <t t-snippet="theme_fastec.s_branche"
+                    string="Fastec Branche"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_image_text.svg" />
+                    <t t-snippet="theme_fastec.s_testimonial"
+                    string="Fastec Testimonial"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_text_image.svg" />
+                    <t t-snippet="theme_fastec.s_card_slider_small"
+                    string="Fastec kleiner Slider"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_carousel.svg" />
+                    <t t-snippet="theme_fastec.s_cta_fastec"
+                    string="Fastec CTA-Banner"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_call_to_action.svg" />
+                    <t t-snippet="theme_fastec.s_carousel_fastec"
+                    string="Fastec Carousel"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_carousel.svg" />
+                    <t t-snippet="theme_fastec.s_fullwidth_gradient_image"
+                    string="Fastec Background Image"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_picture.svg" />
+                    <t t-snippet="theme_fastec.s_card_slider_image"
+                    string="Fastec Image Slider"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_carousel.svg" />
+                    <t t-snippet="theme_fastec.s_painpoint"
+                    string="Fastec Pain-Point"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_features_grid.svg" />
+                    <t t-snippet="theme_fastec.s_quotebox_big"
+                    string="Fastec Große Zitatbox"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_text_image.svg" />                 
+                    <t t-snippet="theme_fastec.s_upper_footer"
+                    string="Fastec Ansprechpartner"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_image_text.svg" /> 
+                    <t t-snippet="theme_fastec.s_benefits"
+                    string="Fastec Vorteile"
+                    t-thumbnail="/website/static/src/img/snippets_thumbs/s_three_columns.svg" /> 
+            </div>
+        </xpath>
+
+        
+    </template>
+
+
+</odoo>

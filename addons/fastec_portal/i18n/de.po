@@ -1,0 +1,126 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* fastec_portal
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-12-13 14:24+0000\n"
+"PO-Revision-Date: 2024-12-13 14:24+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.subscription_portal_content
+msgid "(Change Plan)"
+msgstr ""
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.document_tax_totals_template
+msgid "27.00"
+msgstr ""
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.sale_order_portal_content
+msgid "<span>Discount</span>"
+msgstr "<span>Rabatt</span>"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.sale_order_portal_content
+msgid "<span>Taxes</span>"
+msgstr "<span>Steuern</span>"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.sale_order_portal_content
+msgid "<span>Total Price</span>"
+msgstr "<span>Gesamtpreis</span>"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.document_tax_totals_template
+msgid "<span>Total</span>"
+msgstr "<span>Gesamt</span>"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.sale_order_portal_content
+msgid "<strong class=\"mr16\">Subtotal</strong>"
+msgstr "<strong class=\"mr16\">Zwischensumme</strong>"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.subscription_portal_content
+msgid "Date:"
+msgstr "Datum:"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.subscription_portal_content
+msgid "End Date:"
+msgstr "Enddatum:"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.subscription_portal_content
+msgid "Expiration Date:"
+msgstr "Angebot gültig bis:"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.subscription_portal_content
+msgid "Incoterms:"
+msgstr ""
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.subscription_portal_content
+msgid "Next Billing Date:"
+msgstr "Nächste Rechnung:"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.sale_order_portal_content
+msgid "One-Time"
+msgstr "Kauf"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.sale_order_portal_content
+msgid "Pos."
+msgstr ""
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.sale_order_portal_content
+msgid "Products"
+msgstr "Produkt"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.sale_order_portal_content
+msgid "Quantity"
+msgstr "Menge"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.sale_order_portal_content
+msgid "Recurring"
+msgstr "Miete"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.subscription_portal_content
+msgid "Recurring Plan:"
+msgstr "Abonnement:"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.subscription_portal_content
+msgid "Reference:"
+msgstr "Referenz:"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.subscription_portal_content
+msgid "Start Date:"
+msgstr "Startdatum:"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.sale_order_portal_content
+msgid "Unit Price"
+msgstr "Einzelpreis"
+
+#. module: fastec_portal
+#: model_terms:ir.ui.view,arch_db:fastec_portal.sale_order_portal_content
+msgid "UoM"
+msgstr "Einheit"

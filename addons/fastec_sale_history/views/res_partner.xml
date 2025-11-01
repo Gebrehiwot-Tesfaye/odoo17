@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Sale order line Tree View -->
+    <record id="view_sale_order_line_tree" model="ir.ui.view">
+        <field name="name">sale.order.line.tree</field>
+        <field name="model">sale.order.line</field>
+        <field name="arch" type="xml">
+            <tree string="Sales Order Lines" create="false" default_order="product_uom_qty desc">
+                <field name="order_id"/>
+                <field name="order_partner_id"/>
+                <field name="product_id"/>
+                <field name="name"/>
+                <field name="salesman_id"/>
+                <field name="product_uom_qty"/>
+                <field name="price_unit"/>
+                <field name="discount"/>
+                <field name="product_uom" groups="uom.group_uom"/>
+                <field name="price_subtotal" sum="Total" widget="monetary"/>
+                <field name="state"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Action on the shopping cart button in res partner view -->
+    <record id="view_product_list" model="ir.actions.act_window">
+        <field name="name">Sales History</field>
+        <field name="res_model">sale.order.line</field>
+        <field name="view_mode">tree,form</field>
+        <field name="view_id" ref="fastec_sale_history.view_sale_order_line_tree"/>
+        <field name="context">{'search_default_order_partner_id': active_id, 'search_default_product': True}</field>
+        <field name="domain">['&amp;', ('is_downpayment', '=', False), ('display_type', '=', False)]</field>
+    </record>
+
+    <!-- Inherited the res partner view and added shopping cart button -->
+    <record id="res_partner_sale_history" model="ir.ui.view">
+        <field name="name">res.partner.sale.history</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="priority" eval="20"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='vat']" position="after">
+                <field name="supplier_rank" invisible="1"/>
+            </xpath>
+            <div name="button_box" position="inside">
+                <button class="oe_stat_button" type="action" name="%(fastec_sale_history.view_product_list)d" invisible="supplier_rank > 0" icon="fa-history">
+                    <field string="Sales History" name="sale_product_count" widget="statinfo"/>
+                </button>
+            </div>
+        </field>
+    </record>
+
+    <!-- Action on the shopping cart button in res partner view -->
+    <record id="view_order_history_list" model="ir.actions.act_window">
+        <field name="name">Sales History</field>
+        <field name="res_model">sale.order.line</field>
+        <field name="view_mode">tree,form</field>
+        <field name="view_id" ref="fastec_sale_history.view_sale_order_line_tree"/>
+        <field name="domain">['&amp;', ('is_downpayment', '=', False), ('display_type', '=', False)]</field>
+    </record>
+
+</odoo>

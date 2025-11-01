@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+# Developed by ecoservice (Uwe Böttcher und Falk Neubert GbR).
+# See COPYRIGHT and LICENSE files at the root directory for full details.
+-->
+
+<odoo>
+
+  <template id="report_stock_document_delivery_note">
+    <t t-call="web.html_container">
+      <t t-call="web.external_layout">
+        <div class="page">
+          <!-- Letterhead -->
+          <div class="row address_row">
+            <div class="col-6">
+              <t t-if="o.picking_type_id.code == 'incoming'">
+                <br/><br/><br/><br/><br/><br/><br/><br/><br/>
+                <span t-field="o.company_id"/>
+                <br/>
+                <span t-field="o.company_id.street"/>
+                <br/>
+                <span t-field="o.company_id.zip"/>
+                <span t-field="o.company_id.city"/>
+                <br/>
+                <span t-field="o.company_id.country_id"/>
+                <br/><br/><br/>
+              </t>
+              <t t-else="">
+                <t t-call="ecoservice_german_documents_base.letterhead_sender_address"/>
+              </t>
+              <t t-set="is_dropship"
+                 t-value="o.location_id.usage == 'supplier' and o.location_dest_id.usage == 'customer'"
+              />
+              <div t-if="is_dropship and o.move_ids and o.move_ids[0].partner_id">
+                <t t-set="delivery_address" t-value="o.move_ids[0].partner_id"/>
+                <t t-call="ecoservice_german_documents_stock.letterhead_receiver_address_drop_shipping"/> <!-- Drop Shipping -->
+              </div>
+              <div t-elif="o.partner_id">
+                <t t-if="o.picking_type_id.code == 'incoming'">
+                  <span class="bold">Sender Address:</span>
+                </t>
+                <!--Obwohl bei 'incoming' die Logik von sender address und receiver address umgekehrt wäre,
+                werden der Einfachheit halber die gleichen templates benutzt, wie bei den anderen auch-->
+                <t t-call="ecoservice_german_documents_base.letterhead_receiver_address"/>
+              </div>
+            </div>
+            <div class="col-6">
+              <t t-call="ecoservice_german_documents_stock.letterhead_reference"/>
+            </div>
+          </div>
+
+          <!-- Tables -->
+          <div id="tables_summary" class="row">
+            <div class="col-12">
+              <t t-call="ecoservice_german_documents_stock.report_table_base_stock"/>
+            </div>
+          </div>
+
+          <!--Backorder-->
+          <div id="backorder_text">
+            <div class="row" t-if="o.backorder_id">
+              <div class="col-12 mt8">
+                This shipment is a backorder of
+                <t t-esc="o.backorder_id.name"/>
+                .
+              </div>
+            </div>
+
+            <div class="row"
+                 t-if="o.backorder_ids and o.backorder_ids.filtered(lambda x: x.state not in ('done', 'cancel'))">
+              <div class="col-12 mt8">
+                All items couldn't be shipped at once. The remaining ones will be shipped as soon as they become
+                available.
+              </div>
+            </div>
+          </div>
+
+          <t t-set="doc_text" t-value="o.get_template_text()"/>
+          <div id="note" class="row mt16" t-if="doc_text">
+            <div class="col-12" align="left">
+                <!-- Render the HTML fields as a mako template to evaluate variables -->
+                <t t-raw="o.env['mail.template']._render_template(doc_text, o._name, o.ids)[o.id]"/>
+            </div>
+          </div>
+
+          <t t-set="signature" t-value="o.get_signature()"/>
+          <t t-set="signed_by" t-value="o.get_signed_by()"/>
+          <div t-if="signature" class="mt-4 ml64 mr4" name="signature">
+            <div class="offset-8">
+              <strong>Signature</strong>
+            </div>
+            <div class="offset-8">
+              <img t-att-src="image_data_uri(signature)" style="max-height: 4cm; max-width: 8cm;"/>
+            </div>
+            <div class="offset-8 text-center">
+              <p t-esc="signed_by"/>
+            </div>
+          </div>
+
+          <!-- Other customly needed fields -->
+          <!-- <t t-if="not signature">
+            <div id="custom_area" class="picking_operation" style="page-break-inside:avoid">
+              <div class="row mt16">
+                <div class="col-5 mt32">
+                  <div t-if="o.signing_date" class="text-center">
+                    <t t-esc="o.signing_date.strftime('%d.%m.%Y')"/>
+                  </div>
+                  <div class="text-8 text-center"
+                      style="border-top: 1px solid #cacaca;">
+                    Date
+                  </div>
+                </div>
+              </div>
+              <div class="row mt16">
+                <div class="col-5 mt16">
+                  <div t-if="o.signer_name" class="text-center">
+                    <t t-esc="o.signer_name"/>
+                  </div>
+                  <div class="text-8 text-center" style="border-top: 1px solid #cacaca;">
+                    Receiver (block letters)
+                  </div>
+                </div>
+              </div>
+              <div class="row mt16">
+                <div class="col-5">
+                  <div t-if="o.signature" name="signature">
+                    <img t-att-src="image_data_uri(o.signature)" style="max-height: 4cm; max-width: 8cm; margin-left: 0.5cm"/>
+                    <div class="text-8 text-center" style="border-top: 1px solid #cacaca; position: relative; top: -1cm;">
+                      Signature Receiver
+                    </div>
+                  </div>
+                  <div t-else="" class="mt16">
+                    <div class="row" style="color: white">.</div>
+                    <div class="text-8 text-center " style="border-top: 1px solid #cacaca;">
+                      Signature Receiver
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </t> -->
+
+          <!--Note-->
+          <div class="row mt32">
+            <span t-field="o.note"/>
+          </div>
+
+          <!-- Load Base CSS Styles -->
+          <t t-call="ecoservice_german_documents_base.report_css_body"/>
+          <!-- Include optional Base CSS File for stock tables only -->
+          <t t-call="ecoservice_german_documents_stock.report_css_body_stock"/>
+        </div>
+      </t>
+    </t>
+  </template>
+
+</odoo>

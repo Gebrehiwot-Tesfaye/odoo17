@@ -1,0 +1,28 @@
+<odoo>
+    <template id="s_cta_fastec" name="CTA Fastec">
+        <section class="s_cta_fastec o_colored_level pt48 pb48">
+            <div class="container">
+                <div class="row align-items-center gap-3">
+                    <!-- Text links -->
+                    <div class="col-12 col-xl-7">
+                        <h2 class="text-white">
+                            Bereit, den nächsten Schritt zu gehen?
+                        </h2>
+                        <p class="text-white">
+                            <strong>
+                                In einem kostenfreien Videocall stellen wir Ihnen ein individuelles
+                                Einführungskonzept für die Digitalisierung Ihrer Produktion vor.
+                            </strong>
+                        </p>
+                    </div>
+                    <!-- Button rechts -->
+                    <div class="col-12 col-xl-4 text-xl-start test-end mt48">
+                        <a href="/kontakt" class="btn-primary">
+                            Beratungsgespräch vereinbaren
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

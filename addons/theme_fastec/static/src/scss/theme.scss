@@ -1,0 +1,1961 @@
+body {
+    background-color: map-get($o-color-palettes, 'o-color-2'); // Light
+    color: map-get($o-color-palettes, 'o-color-5'); // Dark
+    font-family: 'Segoe UI', sans-serif;
+    padding-top: 105px;
+}
+
+@media (max-width: 991px) {
+    body {
+        padding-top: 50px;
+    }
+}
+a {
+    color: map-get($o-color-palettes, 'o-color-2'); // Secondary
+
+    &:hover {
+        color: map-get($o-color-palettes, 'o-color-1'); // Primary
+    }
+}
+
+.o_footer .btn-primary,
+.o_footer .btn-secondary {
+    background-color: unset !important;
+}
+
+.s_text_highlight {
+    padding: 0px !important;
+    border: 0;
+  }
+
+/* =========================================
+   UTILITIES
+========================================= */
+
+.mt-8 { margin-top: 8px !important; }
+.mt-20 { margin-top: 20px !important; }
+
+.object-fit-cover {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+.o_small {
+    font-size: 1rem !important;
+}
+
+.btn-row {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;  
+}
+
+.btn-right {
+    text-align: right !important;
+}
+
+/* Gradients */
+.background-gradient {
+    background: linear-gradient(0deg, #B6D0E0 0%, #F9F1E9 43%, #FFFFFF 100%);
+}
+
+.text-gradient {
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(270deg, #004184 0%, #00A9EB 100%);
+}
+
+.font-gradient-light {
+    background-image: linear-gradient(180deg, #FFFFFF 0%, #B6D0E0 100%);
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn {
+    background-color: unset;
+    transition: none; 
+}
+
+.btn-fill-primary, .btn-primary {
+    color: #FFFFFF;
+    background-color: #C8EEFF;
+    border-color: unset;
+  }
+
+.btn-fill-primary:hover, .btn-primary:hover {
+    background-color: #C8EEFF;
+}
+
+.btn-primary {
+    opacity: 1 !important;
+    border-radius: 8px;
+    padding: 16px 24px;
+    font-weight: 600;
+    font-size: 20px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #B6D0E0 100%);
+    color: #000;
+    border: none;
+    text-decoration: none;
+    line-height: 133%;
+
+    &:hover {
+        background: #C8EEFF !important;
+        color: #000;
+        text-decoration: none;
+    }
+
+    &:focus {
+        background: #ffffff !important;
+        color: #000;
+        border: none;
+        box-shadow: none;
+        text-decoration: none;
+    }
+
+    &:active {
+        background: #ffffff !important;
+        color: #000000;
+        border: none;
+        box-shadow: none;
+        text-decoration: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .btn-primary {
+      font-size: 18px;
+    }
+  }
+
+.btn-secondary {
+    opacity: 1 !important;
+    border-radius: 8px;
+    padding: 16px 24px;
+    font-weight: 600;
+    font-size: 20px;
+    background: linear-gradient(90deg, #00A2D7 0%, #006085 100%);
+    color: #fff !important;
+    border: none;
+    text-decoration: none;
+    line-height: 133%;
+
+    &:hover,
+    &:focus {
+        background: #006086;
+        color: #ffffff;
+        outline: none;
+        box-shadow: none;
+        text-decoration: none;
+    }
+
+    &:active {
+        background-color: #00A2D7;
+        color: #ffffff;
+        outline: none;
+        box-shadow: none;
+        text-decoration: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .btn-secondary {
+      font-size: 18px;
+    }
+  }
+
+.btn-tertiary {
+    border-radius: 8px;
+    padding: 16px 24px;
+    font-size: 20px;
+    line-height: 1;
+    font-weight: 600;
+    background: linear-gradient(90deg, #004184 0%, #00254B 100%);
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 133%;
+
+    &:hover,
+    &:focus {
+        background: #01254B;
+        color: #ffffff;
+        outline: none ;
+        box-shadow: none !important;
+        text-decoration: none;
+    }
+
+    &:active {
+        background-color: #004184;
+        color: #ffffff;
+        outline: none;
+        box-shadow: none;
+        text-decoration: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .btn-tertiary {
+      font-size: 18px;
+    }
+  }
+
+.btn-link {
+    display: inline-flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 20px;
+    color: #004184;
+    text-decoration: none;
+    gap: 8px;
+
+  
+      &::after {
+        content: "";
+        display: inline-block;
+        width: 16px;
+        height: 10px;
+        background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10' fill='none'><path d='M1 5L15 5M15 5L11 9M15 5L11 1' stroke='%23004184' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat center;
+        background-size: contain;
+      
+    }
+  
+    &:hover {
+      background: -webkit-linear-gradient(90deg, #004184 0%, #00254B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-decoration: none;
+    }
+  
+    &:active {
+      color: #000000;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-decoration: none;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .btn-link {
+      font-size: 18px;
+    }
+  }
+  
+
+  .btn-link-white {
+    display: inline-flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 20px;
+    color: #FFFFFF;
+    text-decoration: none;
+    gap: 8px;
+
+  
+      &::after {
+        content: "";
+        display: inline-block;
+        width: 16px;
+        height: 10px;
+        background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10' fill='none'><path d='M1 5L15 5M15 5L11 9M15 5L11 1' stroke='%23FFFFFF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat center;
+        background-size: contain;
+      
+    }
+  
+    &:hover {
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+  
+    &:active {
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+  }
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+
+p,
+li,
+h1,
+h2,
+h3,
+h6,
+.quote-primary,
+.display-1,
+.display-2,
+.display-3,
+.display-4,
+.quote-secondary,
+.body-bold,
+.mobile-body-bold,
+.btn-link,
+.s_tabs .nav-item,
+.s_tabs .nav-pills .nav-link.active,
+.s_card_slider .card p,
+.slider-card-small .card-text,
+.fastec-toplink,
+.fastec-nav-list .nav-link,
+.fastec-mega-link,
+.fastec-mega-caption,
+.fastec-mobile-menu a,
+.fastec-contact-form label,
+.fastec-contact-form .form-check-label,
+.s_blog_bluecards .blue-card,
+.s_blog_bluecards .blue-link,
+.o_s_testimonial .testimonial-title,
+.o_s_testimonial .testimonial-box p,
+.o_s_testimonial .testimonial-box .fst-italic,
+.o_s_testimonial .testimonial-box .fw-bold,
+.o_s_testimonial .testimonial-box .text-muted {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.display-1, .display-2, .display-3, .display-4 {
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(270deg, #004184 0%, #00A9EB 100%);
+    display: inline-block;
+}
+p {
+    margin-bottom: 0px;
+}
+
+p,
+li {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 133%;
+}
+
+@media (max-width: 768px) {
+    p, li {
+      font-size: 18px;
+    }
+  }
+
+h1 {
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 100%;
+}
+
+@media (max-width: 768px) {
+    h1 {
+      font-size: 36px;
+    }
+  }
+
+
+h2 {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 133%;
+}
+
+@media (max-width: 768px) {
+    h2 {
+      font-size: 28px;
+    }
+  }
+
+h3 {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 133%;
+    color: #000;
+}
+
+@media (max-width: 768px) {
+    h3 {
+      font-size: 20px;
+    }
+  }
+
+h6 {
+    color: #000;
+}
+
+.display-1 {
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 100%;
+}
+
+.display-2 {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 133%;
+}
+
+.display-3 {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 133%;
+}
+
+.quote-primary {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 133%;
+}
+
+.quote-secondary {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 133%;
+}
+
+.body-bold {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 133%;
+}
+
+.mobile-body-bold {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 133%;
+}
+
+
+/* =========================================
+   CARDS
+========================================= */
+
+.card {
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0px 10px 20px 0px #00000040;
+    background: linear-gradient(180deg, #FFFFFF 0%, #F3FBFF 100%);
+}
+
+.card-white {
+
+}
+
+.card-low {
+    border: 0;
+    border-radius: 8px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 24px;
+}
+
+.card-body {
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: space-between;
+    background: transparent !important;
+}
+
+.card-body-text {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.card-blue {
+    border: 0;
+    background: linear-gradient(90deg, #004184 0%, #00254B 100%);
+    border-radius: 8px;
+    padding: 32px;
+    box-shadow: 0px 10px 20px 0px #00000040;
+}
+
+.card-blue h3 {
+    font-size: 24px;
+    font-weight: 400;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 787px;
+    background: url("/theme_fastec/static/src/img/hero.jpg") center center / cover no-repeat;
+    color: #fff;
+    background-position: 60% center !important;
+}
+
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0, 35, 77, 0.9) 0%, rgba(0, 35, 77, 0.6) 40%, rgba(0, 35, 77, 0) 100%);
+}
+
+.hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+.hero-text {
+    margin-top: 20px;
+    margin-bottom: 40px;
+    font-size: 20px;
+}
+
+.hero-buttons {
+    gap: 20px 20px;
+}
+
+@media (max-width: 991px) {
+    .hero {
+        min-height: 100vh !important;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .hero-text {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* =========================================
+   CTA
+========================================= */
+
+.s_cta_fastec {
+    background-color: #1D1D1B;
+}
+
+/* =========================================
+   ACCORDION / FAQ
+========================================= */
+
+.accordion>.card {
+    border-radius: 0 !important;
+    box-shadow: none;
+    border-bottom: 1px solid #B2B4BE;
+}
+
+.accordion>.card:last-child {
+    border-bottom: 0;
+}
+
+.accordion>.card>.card-header {
+    border-bottom: 0;
+}
+
+.accordion>.card:first-child {
+    border-radius: 8px 8px 0 0 !important;
+}
+
+.accordion>.card:last-child {
+    border-radius: 0 0 8px 8px !important;
+}
+
+.accordion .card .card-body {
+    background: #fff !important;
+    padding: 24px !important;
+}
+
+.faq-header {
+    padding: 24px !important;
+    font-size: 20px;
+    font-weight: 600;
+    color: #000;
+    background: #fff;
+}
+
+.faq-body {
+    border-radius: 8px;
+}
+
+/* Pfeile */
+.s_faq_collapse .accordion .card .card-header::before {
+    content: "";
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' 
+ viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 9L12 15L18 9'/></svg>") no-repeat center;
+    background-size: contain;
+}
+
+.s_faq_collapse .accordion .card .card-header.collapsed::before {
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' 
+ viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 15L12 9L18 15'/></svg>") no-repeat center;
+    background-size: contain;
+}
+
+/* =========================================
+   CONTACT FORM
+========================================= */
+
+/* ===== Kontaktformular – Basisfarben (wie ursprünglich) ===== */
+
+.s_website_form_label_content,
+.form-check,
+.form-check-label .s_website_form_check_label {
+  color: #FFFFFF !important;
+}
+
+.form-check-input {
+  margin-top: 2px;
+}
+
+.form-check .form-check-input {
+  float: left;
+  margin-left: 0px;
+}
+
+.form-check-label {
+  margin-left: 8px;
+}
+
+.s_contact_form a {
+  color: #ffffff !important;
+}
+
+.s_contact_form a:hover {
+  color: #ffffff !important;
+}
+
+/* Checkbox */
+.s_contact_form input[type="checkbox"] {
+  background: unset;
+  border: 1px solid #FFFFFF;
+  border-radius: 6px;
+  height: 20px;
+  width: 20px;
+}
+
+.s_contact_form input[type="checkbox"]:hover {
+  border-color: #B6BF00 !important;
+}
+
+/* ===== Formularfelder – Weißer Hintergrund, schwarze Schrift ===== */
+
+.s_contact_form .form-control,
+.s_contact_form .form-select,
+.s_contact_form select.form-control,
+.s_contact_form input[type="text"],
+.s_contact_form input[type="email"],
+.s_contact_form input[type="tel"],
+.s_contact_form textarea,
+.s_contact_form select {
+  background-color: #FFFFFF !important;  /* Weißer Hintergrund */
+  color: #000000 !important;             /* Schwarzer Text */
+  border: 1px solid #CCCCCC !important;  /* Dezente graue Umrandung */
+  border-radius: 6px;
+  caret-color: #000000;
+  box-shadow: none;
+}
+
+.s_contact_form .form-control::placeholder,
+.s_contact_form textarea::placeholder {
+  color: rgba(0, 0, 0, 0.6) !important;
+}
+
+.s_contact_form .form-control:focus,
+.s_contact_form .form-select:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(0, 65, 132, 0.2); /* leichter Fokusglow */
+  border-color: #004184 !important;            /* CI-blau beim Fokus */
+}
+
+/* Autofill (Mobile) – weiß halten */
+.s_contact_form input:-webkit-autofill,
+.s_contact_form input:-webkit-autofill:hover,
+.s_contact_form input:-webkit-autofill:focus,
+.s_contact_form textarea:-webkit-autofill,
+.s_contact_form select:-webkit-autofill {
+  -webkit-text-fill-color: #000000 !important;
+  -webkit-box-shadow: 0 0 0px 1000px #FFFFFF inset !important;
+  box-shadow: 0 0 0px 1000px #FFFFFF inset !important;
+  caret-color: #000000;
+}
+
+/* ===== Layout und Abstände ===== */
+
+.s_contact_form .row {
+  margin-top: 16px;
+}
+
+.s_contact_form .form-group {
+  margin-top: 16px;
+}
+
+.s_contact_form .row:first-child {
+  margin-top: 0px;
+}
+
+/* ===== Mobile-Optimierungen ===== */
+@media (max-width: 767.98px) {
+
+  /* Section kompakter */
+  .s_contact_form.pt64 { padding-top: 40px !important; }
+  .s_contact_form.pb64 { padding-bottom: 40px !important; }
+
+  /* Headline */
+  .s_contact_form h2 {
+    margin-bottom: 12px;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  /* Labels */
+  .s_contact_form label {
+    display: block;
+    margin-bottom: 6px;
+    line-height: 1.25;
+  }
+
+  /* Vertikale Abstände */
+  .s_contact_form .row {
+    margin-top: 20px;
+  }
+
+  .s_contact_form .form-group {
+    margin-top: 20px;
+  }
+
+  /* Wenn zwei col-md-6 übereinanderfallen */
+  .s_contact_form .row > [class*="col-"] + [class*="col-"] {
+    margin-top: 16px;
+  }
+
+  /* Checkboxes fingerfreundlich */
+  .s_contact_form .form-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 16px;
+  }
+
+  .s_contact_form .form-check .form-check-input {
+    float: none;
+    margin-left: 0;
+    margin-top: 2px;
+    height: 22px;
+    width: 22px;
+  }
+
+  .s_contact_form .form-check-label {
+    margin-left: 0;
+    line-height: 1.35;
+  }
+
+  /* Eingabefelder: größere Touchflächen */
+  .s_contact_form .form-control,
+  .s_contact_form .form-select,
+  .s_contact_form select.form-control {
+    min-height: 46px;
+    font-size: 16px;
+  }
+
+  .s_contact_form textarea.form-control {
+    min-height: 120px;
+  }
+
+  /* Button: volle Breite */
+  .s_contact_form .btn.btn-primary.o_default_snippet_text {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 16px;
+    border-radius: 10px;
+    font-weight: 600;
+  }
+}
+
+/* ===== Tablet (768–991px) ===== */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .s_contact_form .row {
+    margin-top: 18px;
+  }
+
+  .s_contact_form .form-group {
+    margin-top: 18px;
+  }
+
+  .s_contact_form .row > [class*="col-"] + [class*="col-"] {
+    margin-top: 12px;
+  }
+}
+
+
+
+
+
+/* =========================================
+   BLOG CARDS
+========================================= */
+
+.s_blog_bluecards .blog-card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    background: #fff !important;
+}
+
+.s_blog_bluecards .blog-card img {
+    object-fit: cover;
+    height: 200px;
+}
+
+.s_blog_bluecards .blue-card {
+    background: linear-gradient(180deg, #004080, #002850);
+    border-radius: 12px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 150px;
+}
+
+.s_blog_bluecards .blue-card h5 {
+    margin: 0 0 1rem 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.s_blog_bluecards .blue-link {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.s_blog_bluecards .blue-link:hover {
+    text-decoration: underline;
+}
+
+/* Row gleich hoch */
+.s_blog_bluecards .row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.s_blog_bluecards .blog-column,
+.s_blog_bluecards .bluecards-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.s_blog_bluecards .bluecards-column {
+    justify-content: space-between;
+}
+
+.s_blog_bluecards .blue-card + .blue-card {
+    margin-top: 1rem;
+}
+
+@media (min-width: 992px) {
+    .s_blog_bluecards .bluecards-column .blue-card.mb-4,
+    .s_blog_bluecards .blog-column .col-md-6.mb-4 {
+        margin-bottom: 0 !important;
+    }
+}
+
+/* =========================================
+   TESTIMONIAL
+========================================= */
+
+.o_s_testimonial .testimonial-title {
+    color: #0072BC;
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.o_s_testimonial .testimonial-box {
+    margin-bottom: 2rem;
+}
+
+.o_s_testimonial .testimonial-box p {
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+}
+
+/* =========================================
+   SLIDER SMALL
+========================================= */
+
+.slider-card-small {
+    flex: 0 0 50%;
+    max-width: 50%;
+}
+
+@media (max-width: 767.98px) {
+    .slider-card-small {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+.slider-card-small .card {
+    padding: 64px 24px !important;
+}
+
+.slider-card-small .card-icon {
+    width: 32px;
+    height: 32px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.slider-card-small .card-text {
+    font-size: 20px;
+    line-height: 133%;
+    margin: 0;
+    text-align: left;
+}
+
+
+/* =========================================
+   TOPBAR
+========================================= */
+
+.fastec-topbar {
+    display: flex;
+    padding: 10px;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 40px;
+    background: #fff;
+}
+
+.fastec-toplink {
+    color: #000;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    text-decoration: none;
+    transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.fastec-toplink:hover {
+    text-decoration: none;
+}
+
+/* Suche */
+.fastec-searchbar {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 2000;
+}
+
+.fastec-searchbar input {
+    width: 200px;
+    padding: 4px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 18px;
+    color: #000;
+}
+
+.fastec-search-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.fastec-search-toggle svg {
+    width: 24px;
+    height: 24px;
+    stroke: #000;
+    transition: stroke 0.2s ease;
+}
+
+.fastec-search-toggle:hover svg {
+    stroke: #555;
+}
+
+.fastec-nav-list .dropdown-toggle::after {
+    display: none !important;
+    content: none !important;
+  }
+
+  .fastec-lang .dropdown-toggle::after {
+    display: none; /* Bootstrap eigenes Chevron entfernen */
+  }
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+#top {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: auto;
+    right: 0;
+    position: fixed;
+    background-color: #ffffff !important;
+    box-shadow: 10px 10px 10px #0000001c;
+}
+
+.fastec-logo-img {
+    height: 40px;
+    width: auto;
+    display: block;
+}
+
+.fastec-nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.fastec-nav-list {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: clamp(8px, 32px, 64px);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.fastec-nav-list .nav-link {
+    color: #000;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.fastec-nav-list .nav-link:hover {
+    text-decoration: none;
+}
+
+/* Chevron */
+.fastec-nav-list .dropdown-toggle::after {
+    display: none !important;
+}
+
+.fastec-chevron {
+    display: inline-flex;
+    align-items: center;
+}
+
+.fastec-chevron svg {
+    width: 16px;
+    height: 16px;
+    stroke: #000;
+    transform-origin: 50% 50%;
+    transition: transform 0.2s ease;
+}
+
+.fastec-nav-list .dropdown.show .fastec-chevron svg,
+.fastec-nav-list .dropdown-toggle[aria-expanded="true"] .fastec-chevron svg {
+    transform: rotate(180deg);
+}
+
+/* =========================================
+   MEGA MENU
+========================================= */
+
+.fastec-mega-dropdown a {
+    color: #000000 !important;
+}
+
+/* 1) Container als Positionierungs-Referenz */
+.fastec-nav-container {
+  position: relative; /* WICHTIG */
+}
+
+/* 2) li darf nicht positioniert sein, sonst anchored es am li */
+.fastec-mega-dropdown {
+  position: static !important;
+}
+
+/* 3) Mega-Menü exakt so breit wie der Container */
+.fastec-nav-container .dropdown-menu.fastec-mega-menu {
+  position: absolute;
+  top: 100%;
+  left: auto;
+  right: 0;        /* spannt sich über die Containerbreite */
+  width: 70%;     /* kein 100vw mehr */
+  max-width: none; /* evtl. frühere Begrenzungen neutralisieren */
+  margin-top: 0;
+  border: none;
+  border-radius: 0;
+  padding: 2rem 0;
+  z-index: 1000;
+  box-shadow: 0px 10px 10px #00000026;
+}
+
+/* optional: Inhalt wieder im Grid mittig halten */
+.fastec-mega-menu > .row {
+  max-width: var(--bs-container-lg, 1140px); /* an deine Breakpoints anpassen */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+/* Falls du weiterhin kleine (nicht-Mega) Dropdowns auf 800px willst: */
+.fastec-mega-dropdown .dropdown-menu:not(.fastec-mega-menu) {
+  width: 800px;
+  max-width: 800px;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.1);
+  margin-top: 0;
+}
+
+.fastec-mega-link {
+    display: block;
+    padding: 6px 0;
+    color: #000;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+  }
+
+/* =========================================
+   MOBILE HEADER
+========================================= */
+
+.fastec-mobile-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    z-index: 2000;
+    border-bottom: 1px solid #eee;
+    padding: 12px 20px;
+}
+
+.fastec-mobile-header .fastec-logo img {
+    height: 32px;
+    width: auto;
+}
+
+/* Burger */
+.fastec-burger {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    z-index: 2001;
+}
+
+.fastec-burger span {
+    width: 24px;
+    height: 2px;
+    background: #000;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.fastec-burger.open span:nth-child(1) {
+    transform: rotate(45deg) translateY(10px);
+}
+.fastec-burger.open span:nth-child(2) {
+    opacity: 0;
+}
+.fastec-burger.open span:nth-child(3) {
+    transform: rotate(-45deg) translateY(-10px);
+}
+
+/* Menu */
+.fastec-mobile-menu {
+    position: fixed;
+    top: 56px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #fff;
+    padding: 40px 24px;
+    transform: translateY(-100%);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    z-index: 1999;
+    overflow-y: auto;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.fastec-mobile-menu.active {
+    transform: translateY(0);
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.fastec-mobile-menu a {
+    display: block;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #000;
+    padding: 12px 0;
+    text-decoration: none;
+}
+
+.fastec-mobile-menu a:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 992px) {
+    .fastec-mobile-header,
+    .fastec-mobile-menu {
+        display: none !important;
+    }
+}
+
+/* Submenu */
+.fastec-mobile-menu ul > li {
+    border-bottom: 1px solid #eee;
+    list-style: none;
+}
+
+.fastec-mobile-menu .submenu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+}
+
+.fastec-mobile-menu .submenu {
+    display: none;
+    margin: 0;
+    padding: 6px 0 10px 16px;
+}
+
+.fastec-mobile-menu .submenu li {
+    border: 0;
+}
+
+.fastec-mobile-menu .submenu li a {
+    padding: 8px 0;
+    font-size: 16px;
+}
+
+.fastec-mobile-menu .has-submenu.open > .submenu {
+    display: block;
+}
+
+.fastec-mobile-menu .submenu-toggle svg {
+    width: 16px;
+    height: 11px;
+    transition: transform 0.2s ease;
+}
+
+.fastec-mobile-menu .has-submenu.open > .submenu-header .submenu-toggle svg {
+    transform: rotate(90deg);
+}
+
+/* =========================================
+   SLIDERS
+========================================= */
+
+/* Brand Slider */
+.s_brand_slider {
+    position: relative;
+    margin-top: -60px;
+    z-index: 10;
+  }
+  
+  .s_brand_slider .brand-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+    width: calc(100% - 40px);
+    margin: 0 auto;
+    overflow: hidden;
+    padding: 32px 0 !important;
+  }
+  
+  .s_brand_slider .brand-slider {
+    overflow: hidden;
+    position: relative;
+  }
+  
+  /* Slide Track */
+  .s_brand_slider .slide-track {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+    opacity: 0; /* fade-in */
+    animation: brand-scroll var(--marquee-duration, 30s) linear infinite;
+  }
+  .s_brand_slider .slide-track.is-ready {
+    opacity: 1;
+  }
+  .s_brand_slider .slide-track:hover {
+    animation-play-state: paused;
+  }
+  
+  /* Logos */
+  .s_brand_slider .brand-logo,
+  .s_brand_slider .slide-track img {
+    flex: 0 0 auto;
+  }
+  .s_brand_slider .slide-track img {
+    height: 80px;
+    margin: 0 40px;
+    object-fit: contain;
+    display: block;
+  }
+  
+  /* Animation */
+  @keyframes brand-scroll {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(var(--marquee-shift, -50%)); }
+  }
+  
+  /* Editor Mode → statisch */
+  [contenteditable="true"] .s_brand_slider .slide-track {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  
+/* =========================================
+   BRANCHE SECTION
+========================================= */
+
+.o_s_branche .worem-box {
+    margin-bottom: 2rem;
+}
+
+.o_s_branche .worem-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.o_s_branche .worem-icon img,
+.o_s_branche .worem-icon i {
+    max-width: 100%;
+    max-height: 100%;
+    font-size: 20px;
+    color: #0072BC;
+}
+
+.o_s_branche .body-bold {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* =========================================
+   TESTIMONIAL (Feinschliff)
+========================================= */
+
+.o_s_testimonial .testimonial-box .fst-italic {
+    font-size: 1rem;
+    color: #333;
+}
+
+.o_s_testimonial .testimonial-box .fw-bold {
+    font-size: 1rem;
+}
+
+.o_s_testimonial .testimonial-box .text-muted {
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   ACCORDION
+========================================= */
+
+.s_faq_collapse .accordion .card .card-header.collapsed::before {
+    content: '' !important;
+}
+
+.s_faq_collapse .accordion .card .card-header::before {
+  content: '' !important;
+}
+
+
+
+
+/* =========================================
+   CAROUSEL
+========================================= */
+
+.s_carousel h3 {
+    font-weight: 400;
+}
+
+.s_carousel .btn-secondary {
+    position: absolute;
+    bottom: 60px;
+    right: 50px;
+}
+
+
+/* =========================================
+   TABS
+========================================= */
+.s_tabs .nav-pills {
+    display: flex;
+    flex-direction: row;
+    gap: 20px !important;
+    align-content: justify;
+    color: #000 !important;
+}
+
+.s_tabs .nav-link {
+    border-radius: 8px;
+    background: #E3E3E3;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 58px;
+}
+
+.s_tabs .nav-item {
+    /* leer gelassen – wird unten für Mobile ergänzt */
+}
+
+.s_tabs .nav-pills .nav-link.active {
+    border-radius: 8px;
+    background: linear-gradient(90deg, #004184 0%, #00254B 100%);
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #fff;
+    padding: 0.5rem 1rem;
+}
+
+/* ====== MOBILE: HORIZONTAL SCROLLBARE TABS (WISCHBAR) ====== */
+/* Gilt bis < LG (Bootstrap: 992px) */
+@media (max-width: 991.98px) {
+    /* Variante A (empfohlen): Wenn du einen Wrapper <div class="s_tabs_scroller"> um die UL verwendest */
+    .s_tabs .s_tabs_scroller {
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch; /* smooth auf iOS */
+        scrollbar-width: none;             /* Firefox: Scrollbar ausblenden */
+        scroll-snap-type: x proximity;     /* sanftes Einrasten */
+        padding-bottom: 2px;               /* verhindert gelegentliches Clipping */
+        /* Optionaler Rand-Fade (rein visuell, kann entfernt werden) */
+        mask-image: linear-gradient(to right, transparent 0, black 24px, black calc(100% - 24px), transparent 100%);
+    }
+    .s_tabs .s_tabs_scroller::-webkit-scrollbar { 
+        display: none; /* Chrome/Safari: Scrollbar ausblenden */
+    }
+
+    /* Variante B (Fallback): Falls KEIN Wrapper genutzt wird – scrolle direkt die UL */
+    .s_tabs .nav.nav-pills {
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        scroll-snap-type: x proximity;
+        padding-bottom: 2px;
+    }
+    .s_tabs .nav.nav-pills::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* Gemeinsame Mobile-Anpassungen */
+    .s_tabs .nav {
+        flex-wrap: nowrap;             /* NICHT umbrechen */
+        gap: 12px !important;          /* etwas enger auf Mobile */
+    }
+    .s_tabs .nav-item {
+        flex: 0 0 auto;                /* nicht schrumpfen, feste Breite */
+        scroll-snap-align: start;      /* Snap-Start je Item */
+    }
+    .s_tabs .nav-link {
+        flex: 0 0 auto;                /* Link ebenfalls nicht schrumpfen */
+        font-size: 16px;               /* mobile Typo */
+        height: 48px;                  /* mobile Höhe */
+        padding: 0 14px;               /* mobile Innenabstand */
+        white-space: nowrap;           /* keine Zeilenumbrüche in Labels */
+    }
+    .s_tabs .nav-pills .nav-link.active {
+        font-size: 16px;               /* aktive Pill auf mobile anpassen */
+    }
+}
+
+/* =========================================
+   CARD SLIDER (Large)
+========================================= */
+.s_card_slider .slider-wrapper {
+    transition: transform 0.5s ease;
+}
+
+/* Bereich begrenzen */
+.s_card_slider .col-11 {
+    overflow: hidden;
+    position: relative;
+}
+
+/* Cards-Abstand */
+.s_card_slider .card {
+    margin-right: 20px;
+    padding: 64px 24px !important;
+}
+
+.s_card_slider .card img {
+    width: 32px;
+    height: 32px;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.s_card_slider .card p {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 20px;
+    line-height: 133%;
+    margin: 0;
+    text-align: left;
+}
+
+/* rechter Fade */
+.s_card_slider .col-11::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 60px;
+    height: 100%;
+    background: linear-gradient(to left, #fff 0%, transparent 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Slider Controls */
+.s_card_slider button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.s_card_slider .slider-icon {
+    width: 26px;
+    height: 26px;
+    display: block;
+    pointer-events: none;
+}
+
+.s_card_slider .slider-prev,
+.s_card_slider .slider-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+}
+
+.s_card_slider .slider-prev { left: 0; }
+.s_card_slider .slider-next { right: 0; }
+
+.slider-card {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.slider-card.is-partial {
+    opacity: 0.6;
+}
+
+/* Responsiveness */
+@media (max-width: 1199.98px) {
+    .slider-card {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .slider-card {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+/* =========================================
+   CARD SLIDER IMAGE
+========================================= */
+.s_card_slider_image .slider-wrapper {
+    transition: transform 0.5s ease;
+}
+
+/* Bereich begrenzen */
+.s_card_slider_image .col-11 {
+    overflow: hidden;
+    position: relative;
+}
+
+/* Cards-Abstand */
+.s_card_slider_image .card {
+    margin-right: 20px;
+    padding: 0px !important;
+}
+
+.s_card_slider_image .card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.s_card_slider_image .card p {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 20px;
+    line-height: 133%;
+    margin: 0;
+    text-align: left;
+}
+
+/* rechter Fade */
+.s_card_slider_image .col-11::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 60px;
+    height: 100%;
+    background: linear-gradient(to left, #fff 0%, transparent 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Slider Controls */
+.s_card_slider_image button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.s_card_slider_image .slider-icon {
+    width: 26px;
+    height: 26px;
+    display: block;
+    pointer-events: none;
+}
+.s_card_slider_image .slider-prev,
+.s_card_slider_image .slider-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+}
+
+.s_card_slider_image .slider-prev { left: 0; }
+.s_card_slider_image .slider-next { right: 0; }
+
+.slider-card {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.slider-card.is-partial {
+    opacity: 0.6;
+}
+
+/* Responsiveness */
+@media (max-width: 1199.98px) {
+    .slider-card {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .slider-card {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+/* =========================================
+   GRADIENT-BACKGROUND-IMAGE
+========================================= */
+
+.s_fullwidth_gradient_image {
+    position: relative;
+    width: 100%;
+    min-height: 400px;
+    color: #fff;
+  }
+  
+  .s_fullwidth_gradient_image .s_fullwidth_gradient_image_bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(96, 189, 229, 0.70) 0%,
+        rgba(0, 96, 133, 0.70) 100%
+      );
+    z-index: 1;
+  }
+
+
+/* =========================================
+   HERO-RIGHT (Alternative Hero Variante)
+========================================= */
+
+.hero-right {
+    position: relative;
+    width: 100%;
+    color: #000;
+    display: flex;
+    align-items: center;
+}
+
+.hero-right .hero-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.hero-right .hero-text {
+    margin: 20px 0;
+    font-size: 1.1rem;
+}
+
+.hero-right .hero-buttons .btn {
+    border-radius: 6px;
+}
+
+@media (max-width: 991px) {
+    .hero-right {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .hero-right .hero-title {
+        font-size: 36px;
+    }
+
+    .hero-right .hero-text {
+        font-size: 18px;
+    }
+
+    .hero-right .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-right .hero-buttons .btn {
+        width: auto;
+        margin-right: 0 !important;
+    }
+
+    .hero-right .hero-image {
+        margin-top: 20px;
+    }
+}
+
+/* =========================================
+   PRODUCT-CARD
+========================================= */
+
+.s_product_card {
+    .custom-card {
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+  
+      .card-body {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+  
+      .card-title {
+        margin-bottom: 20px;
+      }
+  
+      .card-subtitle {
+        margin-bottom: 20px;
+      }
+  
+      .card-img {
+        width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+        transform: scale(1);
+        transition: opacity 0.4s ease, transform 1.5s ease;
+      }
+  
+      .card-extra-text {
+        display: none;
+        margin-bottom: 20px;
+      }
+  
+      &.expanded {
+        .card-img {
+          opacity: 0;
+          position: absolute;
+          inset: 0;
+          object-fit: cover;
+          height: 100%;
+          z-index: 0;
+          transform: scale(1.05);
+        }
+  
+        .card-extra-text {
+          display: block;
+          position: relative;
+          z-index: 1;
+          animation: fadeIn 1s ease forwards;
+        }
+      }
+  
+      .text-end {
+        margin-top: auto; /* Button immer nach unten drücken */
+        position: relative;
+        z-index: 1;
+      }
+    }
+  
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  }
+
+/* =========================================
+   PAIN-POINT
+========================================= */
+
+  .pain-point {
+    color: #004184;
+    font-weight: 600;
+  }
+
+  .loesung {
+    display: inline-flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 20px;
+    color: #004184;
+    text-decoration: none;
+    gap: 8px;
+
+  
+      &::before {
+        content: "";
+        display: inline-block;
+        width: 16px;
+        height: 10px;
+        background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10' fill='none'><path d='M1 5L15 5M15 5L11 9M15 5L11 1' stroke='%23004184' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat center;
+        background-size: contain;
+      
+    }
+  }
+
+/* =========================================
+   MOBILE-FOOTER
+========================================= */
+
+.footer-logo {
+    flex: 1 1 0;         /* alle bekommen gleich viel Platz, dürfen schrumpfen */
+    max-height: 60px;
+    width: auto;
+    object-fit: contain;
+    min-width: 0;        /* wichtig, sonst overflow bei flex-nowrap! */
+  }
+  
+  @media (max-width: 767.98px) {
+    .footer-logo {
+      max-height: 40px;  /* kleinere Logos auf Mobile */
+    }
+  }
+  
+
+
+#mobileFooter .accordion-button {
+    position: relative;
+    padding-right: 30px; /* Platz für den Pfeil */
+    background-color: transparent;
+    color: #000;
+    font-weight: 700;
+    padding: 1rem 0rem !important;
+}
+
+#mobileFooter .accordion-button::after {
+    content: "";
+    position: absolute;
+    right: 0px; /* Abstand vom rechten Rand */
+    top: 50%;
+    transform: translateY(-50%) rotate(0deg); /* Startrotation */
+    width: 10px;
+    height: 16px;
+    background-image: url("data:image/svg+xml,%3csvg width='10' height='16' viewBox='0 0 10 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M5 15L5 1M5 1L9 5M5 1L1 5' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3e%3c/svg%3e");
+    background-size: contain;
+    background-repeat: no-repeat;
+    transition: transform 0.3s ease;
+}
+
+#mobileFooter .accordion-button:not(.collapsed)::after {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+#mobileFooter .accordion-button:focus {
+    box-shadow: none;
+}
+
+#mobileFooter .accordion-body ul li {
+    padding: 5px 0;
+}
+
+#mobileFooter .accordion-button.no-arrow::after {
+    background-image: none !important;
+    content: none !important;
+}
+
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.o_s_benefits {
+    background: linear-gradient(90deg, #004184 0%, #00254B 100%);
+}
+
+.o_s_benefits h3 {
+    color: #004184 !important;
+}

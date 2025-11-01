@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_quotebox_big" name="Große Zitatbox">
+        <section class="pt48 pb48">
+            <div class="container">
+                <div class="row s_nb_column_fixed align-items-stretch mb-5">
+                    <!-- Linke Spalte: Card -->
+                    <div class="col-12 col-lg-6 d-flex py-3">
+                        <div class="card-blue w-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column justify-content-between h-100">
+                                <h3 class="mb-3 text-white">
+                                    “Yorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit
+                                    interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia
+                                    nostra, per inceptos himenaeos.”
+                                </h3>
+                                <div class="text-end pt-0 pb-0 text-left">
+                                    <p class="o_small text-white mb-0"><strong>Max Musterfrau</strong></p>
+                                    <p class="o_small text-white">conubia nostra</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="col-12 col-lg-1"></div>
+        
+                    <!-- Rechte Spalte: Bild -->
+                    <div class="col-12 col-lg-5 d-flex py-3">
+                        <img alt="" src="/theme_fastec/static/src/img/fastec_talk-2.jpg"
+                            class="img-fluid w-100 object-fit-cover rounded"
+                            style="height: 100%; object-fit: cover;"/>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

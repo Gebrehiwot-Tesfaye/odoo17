@@ -1,0 +1,262 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* fastec_contact
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e-20250918\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-24 11:46+0000\n"
+"PO-Revision-Date: 2025-09-24 11:46+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__account_rating_code
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__account_rating_code
+msgid "Account rating code"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__active_maintanance_contracts
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__active_maintanance_contracts
+msgid "Active maintanance contracts"
+msgstr "Aktiver WV Bestand"
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.view_partner_form
+msgid "Additional information"
+msgstr "Zusatzinformationen"
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Adresse:"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__status
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__status
+msgid "Adressstatus"
+msgstr ""
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Ansprechpartner"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model,name:fastec_contact.model_res_partner
+msgid "Contact"
+msgstr "Kontakt"
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_fastec_tags__create_uid
+msgid "Created by"
+msgstr "Erstellt von"
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_fastec_tags__create_date
+msgid "Created on"
+msgstr "Erstellt am"
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__purchase_customer_number
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__purchase_customer_number
+msgid "Customer Number"
+msgstr "Kundennummer"
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_fastec_tags__description
+msgid "Description"
+msgstr "Beschreibung"
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_fastec_tags__display_name
+msgid "Display Name"
+msgstr "Anzeige name"
+
+#. module: fastec_contact
+#. odoo-python
+#: code:addons/fastec_contact/models/res_partner.py:0
+#: model:ir.model.fields.selection,name:fastec_contact.selection__res_partner__gender__d
+#, python-format
+msgid "Diverse"
+msgstr "Divers"
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Email"
+msgstr ""
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Email:"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.module.category,name:fastec_contact.contacts
+msgid "FASTEC / Contacts"
+msgstr ""
+
+#. module: fastec_contact
+#. odoo-python
+#: code:addons/fastec_contact/models/res_partner.py:0
+#: model:ir.model.fields.selection,name:fastec_contact.selection__res_partner__gender__f
+#, python-format
+msgid "Female"
+msgstr "Frau"
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Firmeninformationen"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__gender
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__gender
+msgid "Gender"
+msgstr "Geschlecht"
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_fastec_tags__id
+msgid "ID"
+msgstr "Id"
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__is_fastec4you_user
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__is_fastec4you_user
+msgid "Is Fastec4You User"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__is_pva_user
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__is_pva_user
+msgid "Is Pva User"
+msgstr ""
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Land:"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__last_pva_login
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__last_pva_login
+msgid "Last PVA login"
+msgstr "Letzter PVA-Login"
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_fastec_tags__write_uid
+msgid "Last Updated by"
+msgstr "Geändert von"
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_fastec_tags__write_date
+msgid "Last Updated on"
+msgstr "Geändert am"
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__last_order
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__last_order
+msgid "Last order"
+msgstr "Letzte Bestellung"
+
+#. module: fastec_contact
+#. odoo-python
+#: code:addons/fastec_contact/models/res_partner.py:0
+#: model:ir.model.fields.selection,name:fastec_contact.selection__res_partner__gender__m
+#, python-format
+msgid "Male"
+msgstr "Mann"
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Name"
+msgstr ""
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Name:"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__newsletter
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__newsletter
+msgid "Newsletter"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__orders_twelve_months
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__orders_twelve_months
+msgid "Orders twelve months"
+msgstr "Bestellung 12 Monate"
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Position"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__primary_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__primary_contact
+msgid "Primary contact"
+msgstr "Primärer Ansprechpartner"
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Primärer Ansprechpartner:"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_fastec_tags__relation_type
+msgid "Relation type"
+msgstr "Relation Typ"
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__revenue
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__revenue
+msgid "Revenue"
+msgstr ""
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Speichern"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model,name:fastec_contact.model_res_fastec_tags
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__tags
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__tags
+msgid "Tags"
+msgstr ""
+
+#. module: fastec_contact
+#: model:res.groups,name:fastec_contact.contact_tags
+msgid "Tags Edit"
+msgstr ""
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Telefon"
+msgstr ""
+
+#. module: fastec_contact
+#: model_terms:ir.ui.view,arch_db:fastec_contact.portal_fastec_contact
+msgid "Telefon:"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__ticket_portal
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__ticket_portal
+msgid "Tickets Portal"
+msgstr ""
+
+#. module: fastec_contact
+#: model:ir.model.fields,field_description:fastec_contact.field_res_partner__myfastec_link
+#: model:ir.model.fields,field_description:fastec_contact.field_res_users__myfastec_link
+msgid "myFASTEC Systemlink"
+msgstr ""

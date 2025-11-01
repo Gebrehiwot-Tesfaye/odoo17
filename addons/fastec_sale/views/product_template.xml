@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_template_only_form_view" model="ir.ui.view">
+        <field name="name">product.template.form</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view"/>
+        <field name="arch" type="xml">
+            <field name="description_sale" position="after">
+                <field name="manual_link" widget="url"></field>
+            </field>
+            <field name="hs_code" position="before">
+                <field name="weee_no"></field>
+            </field>
+            <xpath expr="//div[contains(@class, 'oe_title')]" position="after">
+                <group col="1">
+                    <field name="matchcode"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="product_template_kanban_view_matchcode" model="ir.ui.view">
+        <field name="name">product.template.kanban.matchcode</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_kanban_view"/> <!-- Original Kanban-View -->
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="replace">
+                <field name="display_name_kanban"/>
+            </xpath>
+        </field>
+    </record>
+    
+    <record id="product_normal_form_view" model="ir.ui.view">
+        <field name="name">product.product.form</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="product.product_normal_form_view"/>
+        <field name="arch" type="xml">
+            <field name="description_sale" position="after">
+                <field name="manual_link" widget="url"></field>
+            </field>
+            <field name="hs_code" position="before">
+                <field name="weee_no"></field>
+            </field>
+            <xpath expr="//div[contains(@class, 'oe_title')]" position="after">
+                <group col="1">
+                    <field name="matchcode"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

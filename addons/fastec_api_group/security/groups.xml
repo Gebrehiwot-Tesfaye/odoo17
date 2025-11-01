@@ -1,0 +1,13 @@
+<odoo>
+    <record id="api_admin" model="res.groups">
+        <field name="name">API Admin</field>
+        <field name="category_id" ref="base.module_category_hidden"/>
+        <field name="users" eval="[(4, ref('base.user_admin'))]"/>
+    </record>
+    
+    <record id="fastec" model="ir.module.category">
+        <field name="name">FASTEC</field>
+        <field name="visible" eval="True"/>
+        <field name="sequence">1010</field>
+    </record>
+</odoo>

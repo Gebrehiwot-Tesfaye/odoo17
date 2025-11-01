@@ -1,0 +1,117 @@
+<odoo>
+    <template id="s_three_columns" name="Three Cards">
+        <section
+            class="s_three_columns pt128 pb128 o_colored_level o_mail_wrapper o_mail_regular o_mail_snippet_general"
+            data-vcss="001">
+
+            <div class="container">
+                <h2 class="display-2 pb48">
+                    <font class="" style="">Digitalisieren Sie Ihren Shopfloor – mit
+                        intelligenter Produktionssoftware</font>
+                </h2>
+                <div class="row d-flex align-items-stretch">
+                    <!-- CARD -->
+                    <div class="col-lg-4 s_col_no_bgcolor pt16 pb16">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <div class="card-body-text">
+                                    <h3 class="card-title pt8 pb8">Verluste Portenziale aufdecken</h3>
+                                    <p class="card-text">Die Vorteile der Maschinendaten-erfassung
+                                        (MDE) sind, dass Sie Ihre Produktionsdaten nutzbar machen
+                                        und Optimierungen umsetzen.</p>
+                                </div>
+                                <div class="text-end">
+                                    <a href="#" class="btn-link">MDE kennenlernen
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <!-- CARD -->
+                    <div class="col-lg-4 s_col_no_bgcolor pt16 pb16">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <div class="card-body-text">
+                                    <h3 class="card-title pt8 pb8">Papierlose Produktion</h3>
+                                    <p class="card-text">Mit der Betriebsdatenerfassung (BDE)
+                                        erhalten Sie exakte Daten digital und transparent:
+                                        Arbeitszeiten, Auftragsfortschritt, Personalproduktivität
+                                        und mehr.</p>
+                                </div>
+                                <div class="text-end">
+                                    <a href="#" class="btn-link">BDE kennenlernen
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <!-- CARD -->
+                    <div class="col-lg-4 s_col_no_bgcolor pt16 pb16">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <div class="card-body-text">
+                                    <h3 class="card-title pt8 pb8">Ungeplante Stillstände senken</h3>
+                                    <p class="card-text">Sie kontrollieren Ihre Wartungen und
+                                        erhöhen Ihre Maschinenverfügbarkeit: Die Instandhaltung wird
+                                        planbar, nachvollziehbar und effizient.</p>
+                                </div>
+                                <div class="text-end">
+                                    <a href="#" class="btn-link">Instandhaltung kennenlernen
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- CARD -->
+                    <div class="col-lg-4 s_col_no_bgcolor pt16 pb16">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <div class="card-body-text">
+                                    <h3 class="card-title pt8 pb8">Qualitätsstandards einhalten</h3>
+                                    <p class="card-text">Durch die Verknüpfung zum Fertigungsauftrag identifizieren Sie schnell Fehlerquellen, reduzieren Reklamationen und senken den Ausschuss.</p>
+                                </div>
+                                <div class="text-end">
+                                    <a href="#" class="btn-link">Qualitätssicherung kennenlernen
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- CARD -->
+                    <div class="col-lg-4 s_col_no_bgcolor pt16 pb16">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <div class="card-body-text">
+                                    <h3 class="card-title pt8 pb8">Optimierte Ressourcenverteilung</h3>
+                                    <p class="card-text">Durch Live-Rückmeldungen aus der Produktion haben Sie stets Einblick in Fortschritte und Restlaufzeiten. Sie sichern das Wissen der Planung zuverlässig in der Software.</p>
+                                </div>
+                                <div class="text-end">
+                                    <a href="#" class="btn-link">Planung kennenlernen
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- CARD -->
+                    <div class="col-lg-4 s_col_no_bgcolor pt16 pb16">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <div class="card-body-text">
+                                    <h3 class="card-title pt8 pb8">Lückenlose Dokumentation</h3>
+                                    <p class="card-text">Sie reduzieren Rückrufkosten und erhöhen Ihre Produktsicherheit durch die Dokumentation von Material, Komponenten, Prozessschritten und mehr.</p>
+                                </div>
+                                <div class="text-end">
+                                    <a href="#" class="btn-link">Traceability kennenlernen
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </template>
+</odoo>

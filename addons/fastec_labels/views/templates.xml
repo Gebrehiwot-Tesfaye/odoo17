@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- lot label action -->
+    <record id="stock.action_report_lot_label" model="ir.actions.report">
+        <field name="paperformat_id" ref="product.paperformat_label_sheet_dymo"/>
+    </record>
+
+    <!-- lot label paperformat -->
+    <record id="product.paperformat_label_sheet_dymo" model="report.paperformat">
+        <field name="page_height">75</field>
+        <field name="page_width">50</field>
+    </record>
+
+    <!-- lot label design -->
+    <template id="stock.report_lot_label">
+        <t t-call="web.basic_layout">
+            <div t-foreach="docs" t-as="lot" style="padding-top: 4mm; padding-bottom: 4mm; font-size: 0.6em">
+
+                <!-- logo -->
+                <div style="height: 10mm;">
+                    <img src="/fastec_labels/static/img/FASTedge-Logo-1c.png" style="height: 9mm;"></img>
+                </div>
+
+                <!-- data -->
+                <div style="height: 19mm;">
+                    <div><strong t-field="lot.product_id.name"></strong></div>
+                    <div>Item No. <span t-field="lot.product_id.default_code"></span></div>
+                    <t t-if="'weee_no' in lot.product_id and lot.product_id.weee_no">
+                        <div>WEEE-Reg.-Nr. <span t-field="lot.product_id.weee_no"></span></div>
+                    </t>
+                    <div><span>www.fastec.de</span></div>
+                </div>
+
+                <!-- qr, barcode and icons -->
+                <div style="height: 13mm;">
+                    <div style="width: 15mm; height: 13mm; display: inline-block; float: left;">
+                        <t t-if="'manual_link' in lot.product_id and lot.product_id.manual_link">
+                            <div><span style="font-size: 0.6em">User manual</span></div>
+                            <div><span t-out="lot.product_id.manual_link" t-options="{'widget': 'barcode', 'symbology': 'QR', 'barBorder': 0, 'quiet': 0, 'img_style': 'width: 8mm; height: 8mm'}">https://www.fastec.de</span></div>
+                        </t>
+                    </div>
+                    <div style="width: 37mm; height: 13mm; display: inline-block; float: left;">
+                        <div>
+                            <span style="font-size: 0.6em">
+                                <t t-if="lot.product_id.tracking == 'serial'">
+                                    Serial No.
+                                </t>
+                                <t t-elif="lot.product_id.tracking == 'lot'">
+                                    Lot No.
+                                </t>
+                                <t t-else="lot.product_id.barcode">
+                                    Barcode
+                                </t>
+                            </span>
+                        </div>
+                        <t t-if="lot.product_id.tracking != 'none'">
+                            <div><span t-out="lot.name" t-options="{'widget': 'barcode', 'quiet': 0, 'img_style': 'width: 34mm; height: 8mm'}"></span></div>
+                            <div><span style="font-size: 0.6em" t-out="lot.name"></span></div>
+                        </t>
+                        <t t-else="lot.product_id.barcode">
+                            <div><span t-out="lot.product_id.barcode" t-options="{'widget': 'barcode', 'quiet': 0, 'img_style': 'width: 34mm; height: 8mm'}"></span></div>
+                            <div><span style="font-size: 0.6em" t-out="lot.product_id.barcode"></span></div>
+                        </t>
+                    </div>
+                    <div style="width: 15mm; height: 13mm; display: inline-block; float: right;">
+                        <img src="/fastec_labels/static/img/51VDoYeJWGL_AC_SX679_.jpg" style="max-width: 15mm; margin-top: 3mm; float: right;"></img>
+                    </div>
+                </div>
+
+            </div>
+        </t>
+    </template>
+
+</odoo>

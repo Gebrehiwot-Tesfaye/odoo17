@@ -1,0 +1,38 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* fastec_partner_salutation
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 13.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-26 07:13+0000\n"
+"PO-Revision-Date: 2019-11-26 07:13+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: fastec_partner_salutation
+#: model:res.partner.title,salutation:fastec_partner_salutation.res_partner_title_doctor_female
+msgid "Dear Dr."
+msgstr "Sehr geehrte Frau Dr."
+
+#. module: fastec_partner_salutation
+#: model:res.partner.title,salutation:fastec_partner_salutation.res_partner_title_prof_female
+msgid "Dear Professor"
+msgstr "Sehr geehrte Frau Professor"
+
+#. module: fastec_partner_salutation
+#: model:ir.model.fields,field_description:fastec_partner_salutation.field_res_partner_title__salutation
+msgid "Salutation"
+msgstr "Anrede"
+
+#. module: fastec_partner_salutation
+#. odoo-python
+#: code:addons/fastec_partner_salutation/models/res_partner.py:0
+#, python-format
+msgid "Dear Sir or Madam"
+msgstr "Sehr geehrte Damen und Herren"

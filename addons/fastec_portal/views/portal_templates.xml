@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="home_portal" name="Home">
+        <t t-call="portal.portal_layout">
+            <t t-set="no_breadcrumbs" t-value="true"/>
+             <h3 class="gradient-text pt-5">Übersicht</h3>
+            <!-- Übersicht -->
+            <h2 class="banner-title fw-normal lh-sm">Welcome back, <span t-field="user.name"/></h2>
+            
+            <!-- Aktuelles -->
+            <h3 class="fs-4 text-dark pt-4 fw-Semibold lh-sm">Aktuelles</h3>
+            <div class="feed-table" id="feed_container_home">
+                <t t-call="fastec_community.portal_community_news"/>
+            </div>            
+            <div class="d-flex pb-4 pt-4 justify-content-end">      
+                <a class="gradient-btn rounded py-2 px-4 page-para" data-bs-original-title="" title="" href="/news">Alle anzeigen</a>
+            </div>  
+
+            <!-- Menü -->
+            <div class="container o_website_portal_details py-4">
+                <div class="row user-cards">
+                    <t t-if='showTickets'>
+                        <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                            <div class="card h-100 shadow-sm px-3 py-4">
+                                <div class="card-body">
+                                    <h5 class="card-title pb-4">Tickets</h5>
+                                    <p class="card-text">Hier geht es zu Ihren Tickets.</p>
+                                </div>
+                                <div class="card-footer bg-white border-0 text-right">
+                                    <a href="/tickets" class="btn btn-link float-end" aria-label="Zu den Tickets"><i class="fa fa-arrow-right"/></a>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="card h-100 shadow-sm px-3 py-4">
+                            <div class="card-body">
+                                <h5 class="card-title pb-4">Online-Dokumentation</h5>
+                                <p class="card-text">Hier geht es zu den Dokumentationen unserer Produkte.</p>
+                            </div>
+                            <div class="card-footer bg-white border-0 text-right">
+                                <a href="/dokumentation" class="float-end btn btn-link" aria-label="Zum Feed" data-bs-original-title="" title=""><i class="fa fa-arrow-right"/></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="card h-100 shadow-sm px-3 py-4">
+                            <div class="card-body">
+                                <h5 class="card-title pb-4">Use Cases</h5>
+                                <p class="card-text">Lesen Sie Lösungen für Branchenherausforderungen.</p>
+                            </div>
+                            <div class="card-footer bg-white border-0 text-right">
+                                <a href="/use-cases" class="float-end btn btn-link" aria-label="Zu den Use Cases" data-bs-original-title="" title="" aria-describedby="popover105613"><i class="fa fa-arrow-right"/></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         
+            <!-- Ansprechpartner -->           
+           <div class="row">
+            <div class="col-lg-6">
+            <h3 class="fs-4 text-dark pt-4 fw-normal lh-sm">Ihr Ansprechpartner</h3>
+            <div class="d-flex py-4 flex-wrap justify-content-center">
+                <div class="col-lg-5 col-sm-12  pb-lg-0 pb-sm-3">
+                    <img class="rounded-circle img-shadow" t-att-src="'/web/image/hr.employee/%s/image_1920' % salesperson.id" alt="Mitarbeiterbild" style="width:216px; max-height:216px;"/>
+                </div>
+                <table class="col-lg-7 col-sm-12 data-para-text">
+                    <tr>
+                        <th class="fs-5">Name</th>
+                        <td class="fs-5"><span t-field="salesperson.name"/></td>
+                    </tr>
+                    <tr>
+                        <th class="fs-5">Telefon</th>
+                        <td class="fs-5"><span t-field="salesperson.work_phone"/></td>
+                    </tr>
+                    <tr>
+                        <th class="fs-5">Mobil</th>
+                        <td class="fs-5"><span t-field="salesperson.mobile_phone"/></td>
+                    </tr>
+                    <tr>
+                        <th class="fs-5">E-Mail</th>
+                        <td class="fs-5"><span t-field="salesperson.work_email"/></td>
+                    </tr>
+                </table>
+            </div>
+            </div>
+            <div class="col-lg-6">
+            <h3 class="fs-4 text-dark pt-4 fw-normal lh-sm">Personal Informationen</h3>
+            <form id="user-form" action="/contacts/save" method="POST">
+                <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                <input type="hidden" name="partner_id" t-att-value="user.id"/>
+                <table class="table personal-info table-borderless data-para-text">
+                    <tr>
+                        <th class="fs-5">Vorname</th>
+                        <td><input class="border-0 fs-5" type="text" name="firstname" t-att-value="user.firstname" readonly="readonly"/></td>
+                     </tr>
+                    <tr>
+                        <th class="fs-5">Nachname</th>
+                        <td><input class="border-0 fs-5" type="text" name="lastname" t-att-value="user.lastname" readonly="readonly"/></td>
+                    </tr>
+                    <tr>
+                        <th class="fs-5">Telefon</th>
+                        <td><input class="border-0 fs-5" type="text" name="phone" t-att-value="user.phone" readonly="readonly"/></td>
+                     </tr>
+                    <tr>   
+                        <th class="fs-5">Mobil</th>
+                        <td><input class="border-0 fs-5" type="text" name="mobile" t-att-value="user.mobile" readonly="readonly"/></td>
+                    </tr>
+                    <tr>
+                        <th class="fs-5">E-Mail</th>
+                        <td><input class="border-0 fs-5" type="email" name="email" t-att-value="user.email" readonly="readonly"/></td>
+                      </tr>
+                    <tr>  
+                        <th class="fs-5">Position</th>
+                        <td><input class="border-0 fs-5" type="text" name="function" t-att-value="user.function" readonly="readonly"/></td>
+                    </tr>
+                    <tr>
+                        <th class="fs-5">Newsletter</th>
+                        <td><input class="border-0 fs-5" type="checkbox" name="newsletter" t-att-checked="'checked' if user.newsletter else None" disabled="disabled"/></td>
+                    </tr>
+                </table>
+           
+               <div class="d-flex pb-4 pt-4 justify-content-end">
+                <button class="gradient-btn btn rounded py-2 border-0 px-4 page-para" type="button" id="edit-button">Bearbeiten</button>
+                <button class="gradient-btn btn rounded py-2 border-0 px-4 page-para" type="submit" id="save-button" style="display: none;">Speichern</button>
+                </div>
+                <script>
+                    document.addEventListener('DOMContentLoaded', function () {
+                        const editButton = document.getElementById('edit-button');
+                        const saveButton = document.getElementById('save-button');
+                        const inputs = document.querySelectorAll('#user-form input');
+
+                        editButton.addEventListener('click', function () {
+                            inputs.forEach(input =&gt; {
+                                if (input.type !== 'hidden') {
+                                    input.removeAttribute('readonly');
+                                    input.removeAttribute('disabled');
+                                }
+                            });
+                            editButton.style.display = 'none';
+                            saveButton.style.display = 'inline-block';
+                        });
+                    });
+                </script>
+            </form>
+            </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="my_account_link_custom" inherit_id="portal.my_account_link" name="Custom Link to frontend portal">
+        <xpath expr="//a[@href='/my/home']" position="attributes">
+            <attribute name="href">/home</attribute>
+        </xpath>
+    </template>
+
+</odoo>

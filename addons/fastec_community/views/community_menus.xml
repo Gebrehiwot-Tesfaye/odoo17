@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem
+        id="community_menu_root"
+        name="Community"
+        web_icon="fastec_community,static/description/menu.svg"
+        action="fastec_community.community_post_action"
+        sequence="6"/>
+
+    <menuitem id="community_post_menu" name="Posts" parent="community_menu_root" action="community_post_action"/>
+    <menuitem id="community_feed_menu" name="Feeds" parent="community_menu_root" action="community_feed_action"/>
+</odoo>

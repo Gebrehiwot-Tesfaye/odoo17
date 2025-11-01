@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+  <template id="followup_filter_info_template_inherit"
+    inherit_id="account_followup.followup_filter_info_template">
+    <xpath expr="//div[hasclass('fallback_header')]/div" position="replace">
+      <!-- Load Base CSS Styles-->
+      <t t-call="ecoservice_german_documents_base.report_css_body" />
+      <div style="padding-top: 30mm; font-size: 10px; margin-left: 10px;">
+        <t t-set="invoice_company"
+          t-value="(partner_addr.invoice_ids.mapped('company_id')[:1] or
+                partner_addr.unpaid_invoice_ids.mapped('company_id')[:1]) or
+                (partner_addr.parent_id.invoice_ids.mapped('company_id')[:1] or
+                partner_addr.parent_id.unpaid_invoice_ids.mapped('company_id')[:1])" />
+        <t t-if="partner_addr.company_id">
+          <t t-set="invoice_company" t-value="partner_addr.company_id" />
+        </t>
+        <t t-if="invoice_company">
+          <div id="sender_address" style="color: #707070;white-space: nowrap;">
+            <span class="bold" t-field="invoice_company.name" /> &amp;#8226; <span
+              t-field="invoice_company.street" /> &amp;#8226; <span
+              t-field="invoice_company.zip" />
+                      <span t-field="invoice_company.city" />
+          </div>
+        </t>
+        <t t-if="partner_addr.child_ids.filtered(lambda f: f.type=='followup')">
+          <t t-set="partner_addr"
+            t-value="partner_addr.child_ids.filtered(lambda f: f.type=='followup')" />
+        </t>
+        <div id="receiver_address" style="margin-top: 5px; font-size: 12px;">
+          <span class="bold" t-field="partner_addr.name" />
+          <br />
+          <span t-field="partner_addr.street" />
+          <br />
+          <span
+            t-field="partner_addr.zip" /> . <span t-field="partner_addr.city" />
+          <br />
+          <span
+            t-field="partner_addr.vat" />
+        </div>
+
+      </div>
+    </xpath>
+
+    <xpath expr="//p" position="attributes">
+      <attribute name="style">margin-top: 55px;margin-bottom: 35px !important; margin-left:
+        550px;</attribute>
+    </xpath>
+  </template>
+</odoo>

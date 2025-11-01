@@ -1,0 +1,21 @@
+<odoo>
+    <template id="s_text_cover" name="Text Cover">
+        <section class="s_cover parallax bg-black-50 pt96 pb96" data-scroll-background-ratio="1">
+            <span class="s_parallax_bg oe_img_bg" style="background-image: url('/web/image/641-c01f48c5/Hero.jpg'); background-position: 50% 0;"/>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6 pt160 pb160 px-5">
+                            <h1 class="pb16">Rorem ipsum dolor sit amet consectetur</h1>
+                            <p class="pb48">Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+                            <div class="btn-row">
+                                <a t-att-href="cta_btn_href" class="btn btn-primary"><t t-esc="cta_btn_text">Yorem ipsum dolor</t></a>
+                                <a t-att-href="cta_btn_href" class="btn btn-secondary"><t t-esc="cta_btn_text">Yorem ipsum dolor</t></a>
+                            </div>
+                        </div>
+                        <div class="o_not_editable pt160 pb160 col-lg-6"/>
+                    </div>
+                </div>
+        </section>
+
+    </template>
+</odoo>

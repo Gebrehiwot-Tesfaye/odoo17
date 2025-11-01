@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+fastec_contact.read_res_fastec_tags,read_res_fastec_tags,fastec_contact.model_res_fastec_tags,base.group_user,1,0,0,0
+fastec_contact.api_res_fastec_tags,api_res_fastec_tags,fastec_contact.model_res_fastec_tags,fastec_api_group.api_admin,1,1,1,1
+fastec_contact.write_res_fastec_tags,write_res_fastec_tags,fastec_contact.model_res_fastec_tags,fastec_contact.contact_tags,0,1,0,0
+fastec_contact.create_res_fastec_tags,create_res_fastec_tags,fastec_contact.model_res_fastec_tags,fastec_contact.contact_tags,0,0,1,0
+fastec_contact.delete_res_fastec_tags,delete_res_fastec_tags,fastec_contact.model_res_fastec_tags,fastec_contact.contact_tags,0,0,0,1

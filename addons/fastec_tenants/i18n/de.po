@@ -1,0 +1,83 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* fastec_tenants
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-10-28 14:47+0000\n"
+"PO-Revision-Date: 2024-10-28 14:47+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: fastec_tenants
+#: model:ir.model.fields,field_description:fastec_tenants.field_res_tenant__code
+msgid "Code"
+msgstr ""
+
+#. module: fastec_tenants
+#: model:ir.model.fields,field_description:fastec_tenants.field_res_tenant__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: fastec_tenants
+#: model:ir.model.fields,field_description:fastec_tenants.field_res_tenant__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: fastec_tenants
+#: model:ir.model.fields,field_description:fastec_tenants.field_res_tenant__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: fastec_tenants
+#: model_terms:ir.ui.view,arch_db:fastec_tenants.sale_subscription_view_search_inherit
+#: model_terms:ir.ui.view,arch_db:fastec_tenants.view_order_search_inherit
+msgid "Tenant"
+msgstr ""
+
+#. module: fastec_tenants
+#: model:ir.model.fields,field_description:fastec_tenants.field_res_tenant__id
+msgid "ID"
+msgstr ""
+
+#. module: fastec_tenants
+#: model:ir.model.fields,field_description:fastec_tenants.field_res_tenant__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: fastec_tenants
+#: model:ir.model.fields,field_description:fastec_tenants.field_res_tenant__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: fastec_tenants
+#: model:ir.model.fields,field_description:fastec_tenants.field_res_tenant__name
+msgid "Name"
+msgstr ""
+
+#. module: fastec_tenants
+#: model:ir.model,name:fastec_tenants.model_res_tenant
+msgid "Res Tenant"
+msgstr ""
+
+#. module: fastec_tenants
+#: model:ir.model,name:fastec_tenants.model_sale_order
+msgid "Sales Order"
+msgstr "Verkaufsauftrag "
+
+#. module: fastec_tenants
+#: model:ir.model.fields,field_description:fastec_tenants.field_sale_order__tenant_id
+msgid "Tenant"
+msgstr ""
+
+#. module: fastec_tenants
+#: model:ir.actions.act_window,name:fastec_tenants.tenants_action
+#: model:ir.ui.menu,name:fastec_tenants.tenants_menu_root
+msgid "Tenants"
+msgstr ""

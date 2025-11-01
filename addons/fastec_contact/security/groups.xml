@@ -1,0 +1,12 @@
+<odoo>
+    <record id="contacts" model="ir.module.category">
+        <field name="name">FASTEC / Contacts</field>
+        <field name="visible" eval="True"/>
+        <field name="sequence">1000</field>
+    </record>
+
+    <record id="contact_tags" model="res.groups">
+        <field name="name">Tags Edit</field>
+        <field name="category_id" ref="fastec_contact.contacts"/>
+    </record>
+</odoo>

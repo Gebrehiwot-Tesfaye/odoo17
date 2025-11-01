@@ -1,0 +1,31 @@
+<odoo>
+    <template id="s_text_image" name="Text – Image">
+        <section class="s_text_image pt128 pb128 background-gradient">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 card-low">
+                        <h2 class="display-2 gap-3">
+                            <font class="">Ihre einfache MES-Einführung mit OEE Software</font>
+                        </h2>
+                        <p>Damit Sie schon mit geringem Einsatz Maschinen- und Betriebsdaten erfassen können, gibt es das 3-monatige Projekt smartOEE: Durch die automatische Errechnung der OEE – Overall Equipment Effectiveness leiten Sie Optimierungsmaßnahmen ab und steigern die Produktivität Ihrer Produktion.</p>
+                        <p><strong>Das sind Ihre Vorteile:</strong></p>
+                        <ul>
+                            <li>Wir liefern Ihnen ein Plug &amp; Play-System, bestehend aus leistungsstarker Software und zuverlässiger Hardware.</li>
+                            <li>Wir unterstützen Sie bei der Inbetriebnahme und schulen Sie für die optimale Nutzung.</li>
+                            <li>Wir bieten Ihnen smartOEE als Software as a Service (SaaS) an, also als Cloud-basiertes Softwaremodell, das Ihnen direkt auf Abruf zur Verfügung steht und permanent durch neue Funktionen erweitert wird.</li>
+                        </ul>
+                        <div class="text-end">
+                        <a href="#" class="btn-link">Jetzt mit MES einsteigen
+                        </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 pt16 pb16">
+                        <img src="/theme_fastec/static/src/img/smart-OEE-FASTEC-Blue-Floor.png"
+                            class="img img-fluid mx-auto" alt="" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </template>
+</odoo>

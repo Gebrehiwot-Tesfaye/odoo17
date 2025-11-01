@@ -1,0 +1,11 @@
+<odoo>
+    <record id="fastec_community_post_edit" model="res.groups">
+        <field name="name">Community Post Edit</field>
+        <field name="category_id" ref="fastec_api_group.fastec"/>
+    </record>
+
+    <record id="fastec_community_feed_edit" model="res.groups">
+        <field name="name">Community Feed Edit</field>
+        <field name="category_id" ref="fastec_api_group.fastec"/>
+    </record>
+</odoo>

@@ -1,0 +1,97 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* fastec_use_case
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e-20250725\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-04 13:16+0000\n"
+"PO-Revision-Date: 2025-08-04 13:16+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__create_uid
+msgid "Created by"
+msgstr "Erstellt von"
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__create_date
+msgid "Created on"
+msgstr "Erstellt am"
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__customer_benefit
+msgid "Customer benefit"
+msgstr "Kundennutzen / Benefit"
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__display_name
+msgid "Display Name"
+msgstr "Anzeige name"
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__id
+msgid "ID"
+msgstr "Id"
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__solution_implementation
+msgid "Implementation"
+msgstr "Umsetzung"
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__industry_ids
+msgid "Industry(s)"
+msgstr "Branche(n)"
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__write_uid
+msgid "Last Updated by"
+msgstr "Bearbeiter von"
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__write_date
+msgid "Last Updated on"
+msgstr "Bearbeiter am"
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__matchcode
+msgid "Matchcode"
+msgstr ""
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__problem_description
+msgid "Solved problem"
+msgstr "Gelöstes Problem"
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__use_case_subtitle
+msgid "Subtitle"
+msgstr "Untertitel"
+
+#. module: fastec_use_case
+#: model:ir.model.fields,field_description:fastec_use_case.field_res_fastec_use_cases__use_case_title
+msgid "Title"
+msgstr "Titel"
+
+#. module: fastec_use_case
+#: model:ir.model,name:fastec_use_case.model_res_fastec_use_cases
+msgid "Use Case"
+msgstr ""
+
+#. module: fastec_use_case
+#: model:res.groups,name:fastec_use_case.fastec_use_case_edit
+msgid "Use Case Edit"
+msgstr "Use Case bearbeiten"
+
+#. module: fastec_use_case
+#: model:ir.actions.act_window,name:fastec_use_case.use_case_action
+#: model:ir.ui.menu,name:fastec_use_case.use_case_menu_root
+msgid "Use Cases"
+msgstr ""

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <template id="s_blog_bluecards" name="Blog + Blue Cards" customize_show="True">
+    <section class="s_blog_bluecards o_snippet_container o_snippet pt128 pb128 background-gradient">
+      <div class="container">
+        <div class="row">
+
+          <!-- Linke Spalte: 2 statische Blogartikel -->
+          <div class="col-lg-9 col-md-12 blog-column">
+            <div class="row">
+              <!-- Blogartikel 1 -->
+              <div class="col-md-6 mb-4">
+                <div class="card blog-card h-100">
+                  <img src="/theme_fastec/static/src/img/blogpost.jpg" class="card-img-top" alt="Blogbild 1" />
+                  <div class="card-body">
+                    <p class="">Blog</p>
+                    <h3 class="">
+                      Vorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </h3>
+                    <div class="text-end">
+                    <a href="#" class="card-link btn-link text-end">Porem ipsum</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Blogartikel 2 -->
+              <div class="col-md-6 mb-4">
+                <div class="card blog-card h-100">
+                  <img src="/theme_fastec/static/src/img/blogpost2.jpg" class="card-img-top" alt="Blogbild 2" />
+                  <div class="card-body">
+                    <p class="">Blog</p>
+                    <h3 class="">
+                      Vorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </h3>
+                    <div class="text-end">
+                    <a href="#" class="btn-link text-end">Porem ipsum</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rechte Spalte: 2 Blue Cards -->
+          <div class="col-lg-3 col-md-12 bluecards-column">
+            <div class="blue-card h-100">
+              <h5>Events</h5>
+              <div class="text-end">
+              <a href="/events" class="btn-link-white" style="color: #ffffff !important;">Borem ipsum</a>
+              </div>
+            </div>
+            <div class="blue-card h-100">
+              <h5>Glossar</h5>
+              <div class="text-end">
+              <a href="/glossar" class="btn-link-white" style="color: #ffffff !important;">Forem ipsum</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </template>
+</odoo>

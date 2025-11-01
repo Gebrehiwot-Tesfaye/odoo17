@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="portal_fastec_community_post" name="Use Cases">
+        <t t-call="portal.portal_layout">
+            <head>
+                <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet"/>
+            </head>
+            <t t-set="no_breadcrumbs" t-value="true"/>
+
+            <div class="use-banner">
+                <div class="row align-items-center">
+                    <!-- First Column: Text -->
+                    <div class="col-md-6">
+                        <h1 class="gradient-text pt-5">Übersicht</h1>
+                        <h2 class="banner-title">Use Cases</h2>
+                        <p class="banner-para">Hier erscheinen fortlaufend kurze, knackige Use Cases unserer Kunden. Darin stellen wir individuelle und branchenspezifische Lösungen vor, die wir mit unseren MES-Produkten erfolgreich umgesetzt haben.</p>
+                    </div>
+
+                    <!-- Second Column: Image -->
+                    <div class="col-md-6">
+                        <img src="https://fastec4you.de/web/image/6244-7f258545/AdobeStock_218378157%201.png" class="img-fluid"/>
+                    </div>
+                </div>
+            </div>
+            <div t-if="not useCases" class="alert alert-warning" role="alert"> There are currently no use cases. </div>
+
+            <div t-if="not useCases" class="alert alert-warning" role="alert">
+                There are currently no use cases.
+            </div>
+            <t t-else="">
+                <!-- INDUSTRY FILTER -->
+                <div class="row">
+                    <div class="my-3 tabs-head col-lg-6 col-sm-12">
+                        <!--<h3 class="fs-4 text-dark pt-4 fw-Semibold lh-sm">Industry</h3>-->
+                        <button type="button" class="btn fw-normal mb-3 btn-sm mx-1 btn-primary industry-btn" data-industry="all">All</button>
+                        <t t-foreach="industries" t-as="ind">
+                            <button type="button" class="btn fw-normal mb-3 btn-sm mx-1 btn-outline-primary industry-btn" t-att-data-industry="ind.name">
+                                <t t-esc="ind.name"/>
+                            </button>
+                        </t>
+                    </div>
+                    <!-- TYPE FILTER -->
+                    <div class="my-3 tabs-head col-lg-6 col-sm-12 text-end">
+                        <!--<h3 class="fs-4 text-dark pt-4 fw-Semibold lh-sm">Type</h3>-->
+                        <button type="button" class="btn fw-normal btn-sm mx-1 btn-primary type-btn" data-type="all">All</button>
+                        <t t-foreach="types" t-as="type">
+                            <button type="button" class="btn fw-normal btn-sm mx-1 btn-outline-primary type-btn" t-att-data-type="type.name">
+                                <t t-esc="type.description"/>
+                            </button>
+                        </t>
+                    </div>
+                </div>
+
+                <!-- TABLE FORMAT -->
+                <div class="container my-4">
+                    <table class="table use-case-table">
+                        <thead class="d-none">
+                            <tr>
+                                <th>Industries</th>
+                                <th>Title</th>
+                                <th>Subtitle</th>
+                                <th>Type</th>
+                                <th>Document</th>
+                            </tr>
+                        </thead>
+                        <tbody class="d-flex flex-wrap gap-3 border-0">
+                            <t t-foreach="allPosts" t-as="post">
+                                <tr class="filter-item col-lg-4 col-md-6 col-sm-12" t-att-data-industry="','.join([i.name for i in post.industry_ids])" t-att-data-type="','.join([feed.name for feed in post.feed_ids])">
+                                    <td class="px-4 pt-3 light-gradient pb-5" style="height:232px">
+                                        <div class="position-absolute badged-row d-flex top-1 ">
+                                            <div class="col-7">
+                                                <t t-foreach="post.industry_ids" t-as="tag">
+                                                    <span class="badge bg-primary fw-normal tabs-badge"><t t-esc="tag.name"/></span>
+                                                </t>
+                                            </div>
+                                            <div class="col-5 text-end">
+                                                <t t-foreach="post.feed_ids" t-as="feed">
+                                                    <t t-if="feed.name in ['use_case', 'user_report']">
+                                                        <span class="badge position-relative fw-normal end-0 tabs-badge-me">
+                                                            <t t-esc="feed.singular_description"/>
+                                                        </span>
+                                                    </t>
+                                                </t>
+                                            </div>
+                                        </div>
+                                        <div class="img-block">
+                                            <t t-if="post.preview_picture">
+                                                <img t-att-src="'/web/image/fastec.community.post/%s/preview_picture' % post.id" class="card-img-top use-cae-img" height="200" alt="Post Image"/>
+                                            </t>
+                                        </div>
+                                        <div class="post-company" t-if="post.feed_ids and any(f.name == 'user_report' for f in post.feed_ids)">
+                                            <span t-field="post.company"/>
+                                        </div>
+                                    </td>
+                                    <td class="px-4 pt-3">
+                                        <span class="fw-bold" t-field="post.title" />
+                                        <!-- <t t-set="words" t-value="post.title.split(' ', 1)"/>
+                                        <span class="gradient-text-use-title"><t t-esc="words[0]"/></span>
+                                        <t t-esc="' '.join(post.title.split(' ')[1:])"/> -->
+                                    </td>
+                                    <td class="px-4 pt-3 use-sub-title"><span t-field="post.subtitle"/></td>
+                                    <td class="px-4 d-none">
+                                        <t t-foreach="post.feed_ids" t-as="feed">
+                                            <span><t t-esc="feed.singular_description"/></span>
+                                        </t>
+                                    </td>
+                                    <td class="px-4 pt-3 text-end mt-auto">
+                                        <t t-if="post.content_type == 'document_download'">
+                                            <a t-att-href="'/web/content/documents.document/%s/datas?download=true' % post.document_id.id" class="btn btn-primary" target="_blank">
+                                                <t t-if="post.button_label"><span t-field="post.button_label"/></t>
+                                                <t t-else="">Download document</t>
+                                            </a>
+                                        </t>
+                                        <t t-elif="post.content_type == 'link'">
+                                            <a t-att-href="post.link" class="btn btn-secondary" target="_blank">
+                                                <t t-if="post.button_label"><span t-field="post.button_label"/></t>
+                                                <t t-else="">To link</t>
+                                            </a>
+                                        </t>
+                                        <t t-elif="post.content_type == 'html'">
+                                            <a t-attf-href="/use-cases/{{post.id}}" class="btn btn-light">
+                                                <t t-if="post.button_label"><span t-field="post.button_label"/></t>
+                                                <t t-else="">Details</t>
+                                            </a>
+                                        </t>
+                                    </td>
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+                </div>
+            </t>
+
+            <!-- JS: filtering + fade animation -->
+            <script type="text/javascript">
+                (function () {
+                    function normalize(s) {
+                        return (s || '').toString().trim().toLowerCase();
+                    }
+                    function parseListAttr(attr) {
+                        if (!attr) return [];
+                            return attr.split(',').map(i =&gt; i.trim().toLowerCase()).filter(Boolean);
+                    }
+                    function applyFilters(activeIndustry, activeType) {
+                        const rows = Array.from(document.querySelectorAll('.table .filter-item'));
+                        const visible = [];
+                        rows.forEach(row =&gt; {
+                            const industries = parseListAttr(row.getAttribute('data-industry'));
+                            const types = parseListAttr(row.getAttribute('data-type'));
+                            const indMatch = (activeIndustry === 'all') || industries.includes(activeIndustry);
+                            const typeMatch = (activeType === 'all') || types.includes(activeType);
+                            if (indMatch &amp;&amp; typeMatch) {
+                                row.style.display = '';
+                                visible.push(row);
+                            } else {
+                                row.style.display = 'none';
+                                row.classList.remove('visible');
+                            }
+                        });
+                        visible.forEach((r, i) =&gt; {
+                            r.classList.remove('visible');
+                            setTimeout(() =&gt; r.classList.add('visible'), i * 70);
+                        });
+                    }
+                    document.addEventListener('DOMContentLoaded', function () {
+                        let activeIndustry = 'all', activeType = 'all';
+                        const industryBtns = Array.from(document.querySelectorAll('.industry-btn'));
+                        const typeBtns = Array.from(document.querySelectorAll('.type-btn'));
+
+                        function setActive(group, btn) {
+                            group.forEach(b =&gt; { b.classList.remove('btn-primary'); b.classList.add('btn-outline-primary'); });
+                            btn.classList.remove('btn-outline-primary'); btn.classList.add('btn-primary');
+                        }
+
+                        industryBtns.forEach(b =&gt; b.addEventListener('click', function () {
+                            activeIndustry = normalize(this.dataset.industry || 'all');
+                            setActive(industryBtns, this);
+                            applyFilters(activeIndustry, activeType);
+                        }));
+                        typeBtns.forEach(b =&gt; b.addEventListener('click', function () {
+                            activeType = normalize(this.dataset.type || 'all');
+                            setActive(typeBtns, this);
+                            applyFilters(activeIndustry, activeType);
+                        }));
+
+                        // Init with "all"
+                        const initInd = industryBtns.find(b =&gt; normalize(b.dataset.industry) === 'all');
+                        if (initInd) setActive(industryBtns, initInd);
+                            const initType = typeBtns.find(b =&gt; normalize(b.dataset.type) === 'all');
+                        if (initType) setActive(typeBtns, initType);
+                            applyFilters(activeIndustry, activeType);
+                    });
+                })();
+            </script>
+        </t>
+    </template>
+
+    <template id="portal_fastec_community_post_detail" name="Detail">
+        <t t-call="portal.portal_layout">
+            <t t-set="no_breadcrumbs" t-value="true"/>
+            <h3 class="gradient-text pt-5"><span t-esc="', '.join([i.singular_description for i in post.feed_ids])" /></h3>
+            <h1 class="banner-title fw-normal lh-sm"><span t-field="post.title"/></h1>
+            <div class="row pt-4">
+                <!-- 70% Column -->
+                <div class="col-md-8 data-para-text">
+                    <h3 class="sub-title fw-normal lh-sm"><span t-field="post.subtitle"/></h3>
+                </div>
+
+                <!-- 30% Column -->
+                <div class="col-md-4">
+                    <h4 class="sub-title">Branchen</h4>
+                    <div class="mt-auto d-flex align-items-center gap-3">
+                        <a href="#" class="btn2 btn-readmore btn-sm">
+                            Lebensmittel 
+                        </a>
+                        <a href="#" class="btn2 btn-readmore btn-sm">
+                            Pharma 
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <br/>
+            <br/>
+
+            <h4 class="fs-4 text-dark fw-normal">Content</h4>
+            <div class="use-details">
+            <!-- Multi-column layout: Content will flow from one column to the next -->
+                <div class="multi-column-content">
+                    <span t-field="post.content"/>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="portal_layout_community_news" name="Community">
+        <t t-call="portal.portal_layout">
+            <t t-set="no_breadcrumbs" t-value="true"/>
+            <div class="feed-table">
+                <t t-call="fastec_community.portal_community_news"/>
+            </div>
+        </t>
+    </template>
+
+    <template id="portal_community_news" name="Community">
+        <table class="table table-hover mb-0">
+            <thead class="thead-light sticky-top bg-light">
+                <tr>
+                    <th>Date</th>
+                    <th>name</th>
+                    <th>lead</th>
+                    <th>body</th>
+                    <th>link</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                <t t-foreach="news" t-as="post">
+                    <tr>
+                        <td><span t-field="post.publish_date" /></td>
+                        <td><span class="ms-2" t-att-title="post.title" t-field="post.title"/></td>
+                        <td><span t-field="post.subtitle" /></td>
+                        <td><span t-field="post.content" /></td>
+                        <td>
+                            <t t-if="post.content_type == 'document_download'">
+                                <a t-att-href="'/web/content/documents.document/%s/datas?download=true' % post.document_id.id"
+                                   class="btn btn-primary" target="_blank">
+                                    <t t-if='post.button_label'><span t-field='post.button_label' /></t>
+                                    <t t-else=''><span>Download document</span></t>
+                                </a>
+                            </t>
+                            <t t-elif="post.content_type == 'link'">
+                                <a t-att-href="post.link" class="btn btn-secondary" target="_blank">
+                                    <t t-if='post.button_label'><span t-field='post.button_label' /></t>
+                                    <t t-else=''><span>To link</span></t>
+                                </a>
+                            </t>
+                            <t t-elif="post.content_type == 'html'">
+                                <a t-attf-href="/news/{{post.id}}" class="btn btn-light">
+                                    <t t-if='post.button_label'><span t-field='post.button_label' /></t>
+                                    <t t-else=''><span>Details</span></t>
+                                </a>
+                            </t>
+                        </td>
+                        <td><img t-att-src="'/web/image/fastec.community.post/%s/preview_picture' % post.id" alt="Cover Image" style="max-height:100px;" /></td>
+                    </tr>
+                </t>
+            </tbody>
+        </table>
+    </template>
+</odoo>

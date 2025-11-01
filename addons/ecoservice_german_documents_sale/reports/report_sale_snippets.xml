@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+# Developed by ecoservice (Uwe Böttcher und Falk Neubert GbR).
+# See COPYRIGHT and LICENSE files at the root directory for full details.
+-->
+
+<odoo>
+
+  <template id="letterhead_reference">
+    <div id="letterhead_reference" class="sale row">
+      <div>
+        <!-- Set document specific variables -->
+        <t t-set="client_order_ref"
+           t-value="o.client_order_ref"/>
+
+        <!-- References about this document -->
+        <t name="reference_document"
+           t-call="ecoservice_german_documents_base.letterhead_reference_document"/>
+
+        <!-- Customer No. & VAT references -->
+        <t name="reference_customer_vat"
+           t-call="ecoservice_german_documents_base.letterhead_reference_customer_vat"/>
+
+        <!-- References about the case for the customer -->
+        <t name="reference_case"
+           t-call="ecoservice_german_documents_base.letterhead_reference_case"/>
+
+           <!-- References about the purchase customer number -->
+           <t name="reference_purchase_customer_number"
+              t-call="ecoservice_german_documents_base.letterhead_reference_purchase_customer_number"/>
+
+        <!-- References about our company for the customer -->
+        <t name="reference_contact"
+           t-call="ecoservice_german_documents_base.letterhead_reference_contact"/>
+
+        <!-- Details about our company -->
+        <t name="reference_company"
+           t-call="ecoservice_german_documents_base.letterhead_reference_company"/>
+      </div>
+    </div>
+  </template>
+
+  <template id="report_saleorder_suggested_products">
+    <t t-set="has_option_discount"
+       t-value="any(o.sale_order_option_ids.filtered(lambda o: o.discount != 0.0))"/>
+
+    <div>
+      <div style="font-weight: bold">Suggested Products:</div>
+      <table class="table table-sm mt16">
+        <thead>
+          <tr>
+            <th class="text-start th-border">Product</th>
+            <!-- <th class="text-start th-border">Description</th> -->
+            <th class="text-end th-border">Quantity</th>
+            <th class="text-start th-border" groups="uom.group_uom">UoM</th>
+            <th t-if="has_option_discount" groups="product.group_discount_per_so_line" class="text-start th-border">Discount</th>
+            <th class="text-end th-border">Unit Price</th>
+          </tr>
+        </thead>
+        <tbody class="sale_tbody">
+          <tr t-foreach="o.sale_order_option_ids" t-as="option">
+            <td class="text-start td-border">
+              <span t-field="option.product_id.name"/>
+            </td>
+            <!-- <td class="text-start td-border">
+                <a t-att-href="option.product_id.product_tmpl_id.description_sale_link" target="_blank" t-if="option.product_id.product_tmpl_id.description_sale_link">Details</a>
+            </td> -->
+            <td class="text-end td-border">
+              <span t-field="option.quantity"/>
+            </td>
+            <td class="text-start td-border" groups="uom.group_uom">
+              <span t-field="option.uom_id"/>
+            </td>
+            <td groups="product.group_discount_per_so_line"
+                t-if="has_option_discount" class="text-start td-border">
+              <span t-if="option.discount != 0.0">
+                <t t-esc="((option.discount % 1) and '%s' or '%d') % option.discount"/>
+                %
+                </span>
+            </td>
+            <td class="text-end td-border">
+                <div t-esc="option.price_unit"
+                     t-att-style="option.discount and 'text-decoration: line-through' or None"
+                     t-att-class="option.discount and 'text-danger' or None"
+                     t-options="{'widget': 'monetary', 'display_currency': o.pricelist_id.currency_id}" />
+                <div t-if="option.discount">
+                  <t t-esc="((1-option.discount / 100.0) * option.price_unit)" t-options="{'widget': 'monetary', 'display_currency': o.pricelist_id.currency_id}"/>
+                </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </template>
+
+  <template id="show_position_number">
+    <td align="left" t-if="display_pos_no and continuous_pos_no">
+      <t t-esc="o.report_line_index"/>
+      <t t-esc="o.set_report_line_index(o.report_line_index+1)"/>
+    </td>
+    <td align="left" t-if="display_pos_no and not continuous_pos_no">
+      <t t-esc="line_index+1"/>
+    </td>
+  </template>
+
+</odoo>

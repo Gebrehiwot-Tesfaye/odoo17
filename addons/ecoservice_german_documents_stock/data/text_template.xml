@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+# Developed by ecoservice (Uwe Böttcher und Falk Neubert GbR).
+# See COPYRIGHT and LICENSE files at the root directory for full details.
+-->
+
+<odoo noupdate="1">
+
+  <record id="delivery_note_text_bottom" model="text.template.config">
+    <field name="name">Delivery Note (Bottom)</field>
+    <field name="model" ref="stock.model_stock_picking"/>
+  </record>
+
+</odoo>

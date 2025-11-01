@@ -1,0 +1,93 @@
+<odoo>
+    <template id="s_benefits" name="Benefits Snippet">
+        <section class="o_s_benefits o_colored_level pb128 pt128">
+            <div class="container">
+                <h2 class="text-white mb-4">Unsere Vorteile</h2>
+                <div class="row d-flex align-items-stretch">
+
+                    <div class="col-12 col-lg-4 pt16 pb16">
+                        <div class="card h-100">
+                            <div class="card-body align-items-center">
+                                <div class="card-icon">
+                                    <img alt=""
+                                        src="/theme_fastec/static/src/img/icons/honeycomb_white.svg"
+                                        class="img-fluid"
+                                        contenteditable="true" />
+                                </div>
+                                <div class="">
+                                    <h3><strong>Vorteil I und II</strong></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-4 pt16 pb16">
+                        <div class="card h-100">
+                            <div class="card-body align-items-center">
+                                <div class="card-icon">
+                                    <img alt=""
+                                        src="/theme_fastec/static/src/img/icons/honeycomb_white.svg"
+                                        class="img-fluid"
+                                        contenteditable="true" />
+                                </div>
+                                <div class="">
+                                    <h3><strong>Vorteil I und II</strong></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-4 pt16 pb16">
+                        <div class="card h-100">
+                            <div class="card-body align-items-center">
+                                <div class="card-icon">
+                                    <img alt=""
+                                        src="/theme_fastec/static/src/img/icons/honeycomb_white.svg"
+                                        class="img-fluid"
+                                        contenteditable="true" />
+                                </div>
+                                <div class="">
+                                    <h3><strong>Vorteil I und II</strong></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-4 pt16 pb16">
+                        <div class="card h-100">
+                            <div class="card-body align-items-center">
+                                <div class="card-icon">
+                                    <img alt=""
+                                        src="/theme_fastec/static/src/img/icons/honeycomb_white.svg"
+                                        class="img-fluid"
+                                        contenteditable="true" />
+                                </div>
+                                <div class="">
+                                    <h3><strong>Vorteil I und II</strong></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-4 pt16 pb16">
+                        <div class="card h-100">
+                            <div class="card-body align-items-center">
+                                <div class="card-icon">
+                                    <img alt=""
+                                        src="/theme_fastec/static/src/img/icons/honeycomb_white.svg"
+                                        class="img-fluid"
+                                        contenteditable="true" />
+                                </div>
+                                <div class="">
+                                    <h3><strong>Vorteil I und II</strong></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

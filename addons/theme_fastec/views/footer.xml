@@ -1,0 +1,310 @@
+<odoo>
+    <template id="custom_footer" inherit_id="website.layout" name="Custom Footer">
+        <xpath expr="//footer" position="replace">
+            <footer id="footer" class="o_footer">
+                <div class="container">
+                    <!-- Oberer Bereich -->
+                    <div class="row align-items-center py-4 border-bottom">
+                        <!-- Linke Hälfte -->
+                        <div class="col-xl-8 d-flex align-items-center">
+                            <img src="/theme_fastec/static/src/img/fastec_footer_jonas.png"
+                                class="rounded-circle me-3" alt="Profil"
+                                style="width:216px; height:216px;" />
+                            <div>
+                                <h3>Max Mustermann</h3>
+                                <p class="body-bold">Dorem ipsum dolor sit</p>
+                                <div class="row mb-2">
+                                    <!-- Label-Spalte -->
+                                    <div class="col-auto">
+                                        <p class="body-bold">E-Mail</p>
+                                        <p class="body-bold">Telefon</p>
+                                    </div>
+                                    <!-- Wert-Spalte -->
+                                    <div class="col">
+                                        <p>mustermann@fastec.de</p>
+                                        <p>+49 5251 1647899</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Rechte Hälfte -->
+                        <div class="col-xl-4">
+                            <h3>Ein kurzer Textblock mit Call-to-Action.</h3>
+                            <a href="/kontakt" class="btn btn-primary">Gorem ipsum dolor sit</a>
+                        </div>
+                    </div>
+
+                    <!-- Mittlerer Bereich -->
+                    <div class="row py-5 footer-mid">
+                        <!-- 1. Spalte -->
+                        <div class="col-3 col-xl-2">
+                            <p class="body-bold">Lösungen</p>
+                            <ul class="list-unstyled">
+                                <li>
+                                    <a href="/loesung-1">Lösung 1</a>
+                                </li>
+                                <li>
+                                    <a href="/loesung-2">Lösung 2</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- 2. Spalte -->
+                        <div class="col-3 col-xl-2">
+                            <p class="body-bold">Branchen</p>
+                            <ul class="list-unstyled">
+                                <li>
+                                    <a href="/branche-1">Branche 1</a>
+                                </li>
+                                <li>
+                                    <a href="/branche-2">Branche 2</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- 3. Spalte -->
+                        <div class="col-3 col-xl-2">
+                            <p class="body-bold">Referenzen</p>
+                            <p class="body-bold mt-5">Ressourcen</p>
+                            <ul class="list-unstyled">
+                                <li>
+                                    <a href="/ressource-1">Ressource 1</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- 4. Spalte -->
+                        <div class="col-3 col-xl-2">
+                            <p class="body-bold">Unternehmen</p>
+                            <ul class="list-unstyled">
+                                <li>
+                                    <a href="/ueber-uns">Über uns</a>
+                                </li>
+                                <li>
+                                    <a href="/karriere">Karriere</a>
+                                </li>
+                            </ul>
+                            <div class="d-flex mt-3">
+                                <a href="https://linkedin.com" class="me-3">
+                                    <i class="fa fa-linkedin"></i>
+                                </a>
+                                <a href="https://instagram.com" class="me-3">
+                                    <i class="fa fa-instagram"></i>
+                                </a>
+                                <a href="https://youtube.com">
+                                    <i class="fa fa-youtube"></i>
+                                </a>
+                            </div>
+                            <p class="body-bold">Jetzt vernetzten!</p>
+                        </div>
+
+                        <!-- 5. Spalte -->
+                        <div class="col 12 col-xl-4 d-flex flex-wrap">
+                            <!-- Logo -->
+                            <div class="col-3 col-xl-12 mb-4">
+                                <img t-att-src="website.image_url(website, 'logo')" alt="Logo"
+                                    style="max-width:210px;" />
+                            </div>
+                            <div class="col-3 col-xl-12 mb-4">
+                                <p class="mt-3 mb-0">FASTEC GmbH</p>
+                                <p class="mt-2">Technologiepark 24<br />D-33100 Paderborn<br />+49
+                                    5251 1647-0</p>
+                            </div>
+                            <!-- Support -->
+                            <div class="col-3 col-xl-12 mb-4">
+                                <h3 class="mt-0" style="color:#000 !important;">Support Telefon</h3>
+                                <h3 class="mt-1 fw-bold">
+                                    <a href="tel:+4952511647899">+49 5251 1647899</a>
+                                </h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile Footer -->
+                <div class="d-lg-none" id="mobileFooter">
+                    <div class="accordion" id="footerAccordionMobile">
+                        <!-- Lösungen -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-mobile-1">
+                                <button
+                                    class="accordion-button collapsed d-flex justify-content-between align-items-center mobile-body-bold"
+                                    type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-mobile-1" aria-expanded="false"
+                                    aria-controls="collapse-mobile-1"> Lösungen
+                                </button>
+                            </h2>
+                            <div id="collapse-mobile-1" class="accordion-collapse collapse"
+                                aria-labelledby="heading-mobile-1"
+                                data-bs-parent="#footerAccordionMobile">
+                                <div class="accordion-body">
+                                    <ul class="list-unstyled">
+                                        <li><a href="/mes-einfuehrung" class="">MES Einführung</a></li>
+                                        <li><a href="/hardware" class="">Funktionen</a></li>
+                                        <li><a href="/hardware" class="">Hardware</a></li>
+                                        <li><a href="/service" class="">Service</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Branchen -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-mobile-2">
+                                <button
+                                    class="accordion-button collapsed d-flex justify-content-between align-items-center mobile-body-bold"
+                                    type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-mobile-2" aria-expanded="false"
+                                    aria-controls="collapse-mobile-2"> Branchen
+                                </button>
+                            </h2>
+                            <div id="collapse-mobile-2" class="accordion-collapse collapse"
+                                aria-labelledby="heading-mobile-2"
+                                data-bs-parent="#footerAccordionMobile">
+                                <div class="accordion-body">
+                                    <ul class="list-unstyled">
+                                        <li><a href="/branchen/lebensmittel" class="">Lebensmittel</a></li>
+                                        <li><a href="/branchen/pharma-kosmetik" class="">Pharma und Kosmetik</a></li>
+                                        <li><a href="/branchen/medizin" class="">Medizin</a></li>
+                                        <li><a href="/branchen/kunststoff" class="">Kunststoff</a></li>
+                                        <li><a href="/branchen/metall" class="">Metall</a></li>
+                                        <li><a href="/branchen/automotive" class="">Automotive</a></li>
+                                        <li><a href="/branchen/weitere" class="">Weitere Branchen</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Referenzen (kein Untermenü, kein Pfeil) -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-mobile-3">
+                                <button
+                                    class="accordion-button collapsed d-flex justify-content-between align-items-center mobile-body-bold no-arrow"
+                                    type="button">
+                                    Referenzen
+                                </button>
+                            </h2>
+                        </div>
+
+                        <!-- Ressourcen -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-mobile-4">
+                                <button
+                                    class="accordion-button collapsed d-flex justify-content-between align-items-center mobile-body-bold"
+                                    type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-mobile-4" aria-expanded="false"
+                                    aria-controls="collapse-mobile-4"> Ressourcen 
+                                </button>
+                            </h2>
+                            <div id="collapse-mobile-4" class="accordion-collapse collapse"
+                                aria-labelledby="heading-mobile-4"
+                                data-bs-parent="#footerAccordionMobile">
+                                <div class="accordion-body">
+                                    <ul class="list-unstyled">
+                                        <li><a href="/ressourcen/blog" class="">Blog</a></li>
+                                        <li><a href="/ressourcen/downloads" class="">Downloads</a></li>
+                                        <li><a href="/ressourcen/glossar" class="">Glossar</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Unternehmen -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="heading-mobile-5">
+                                <button
+                                    class="accordion-button collapsed d-flex justify-content-between align-items-center mobile-body-bold"
+                                    type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-mobile-5" aria-expanded="false"
+                                    aria-controls="collapse-mobile-5"> Unternehmen
+                                </button>
+                            </h2>
+                            <div id="collapse-mobile-5" class="accordion-collapse collapse"
+                                aria-labelledby="heading-mobile-5"
+                                data-bs-parent="#footerAccordionMobile">
+                                <div class="accordion-body">
+                                    <ul class="list-unstyled">
+                                        <li><a href="/unternehmen/ueber-fastec" class="">Über FASTEC</a></li>
+                                        <li><a href="/unternehmen/partner" class="">Partner</a></li>
+                                        <li><a href="/unternehmen/presse" class="">Presse</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSS -->
+                <style>
+                    /* Allgemeine Styles für die Mobile-Accordion-Buttons */
+                    #mobileFooter .accordion-button {
+                        position: relative;
+                        padding-right: 30px; /* Platz für den Pfeil */
+                        background-color: transparent;
+                        color: #000;
+                        font-weight: 700;
+                    }
+                    
+                    /* Entfernt standardmäßiges Bootstrap-Chevron */
+                    #mobileFooter .accordion-button::after {
+                        content: "";
+                        position: absolute;
+                        right: 29px; /* Abstand vom rechten Rand */
+                        top: 50%;
+                        transform: translateY(-50%) rotate(0deg); /* Startrotation */
+                        width: 10px;
+                        height: 16px;
+                        background-image: url("data:image/svg+xml,%3csvg width='10' height='16' viewBox='0 0 10 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M5 15L5 1M5 1L9 5M5 1L1 5' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3e%3c/svg%3e");
+                        background-size: contain;
+                        background-repeat: no-repeat;
+                        transition: transform 0.3s ease;
+                    }
+                    
+                    /* Drehung beim Aufklappen */
+                    #mobileFooter .accordion-button:not(.collapsed)::after {
+                        transform: translateY(-50%) rotate(180deg);
+                    }
+                    
+                    /* Entfernt Box-Shadow beim Fokus */
+                    #mobileFooter .accordion-button:focus {
+                        box-shadow: none;
+                    }
+                    
+                    /* Styles für die Accordion-Body-Elemente */
+                    #mobileFooter .accordion-body ul li {
+                        padding: 5px 0;
+                    }
+                    
+                    #mobileFooter .accordion-button.no-arrow::after {
+                        background-image: none !important;
+                        content: none !important;
+                    }
+                    
+                    
+</style>
+
+
+            </footer>
+
+            <!-- Unterer Bereich -->
+            <section style="background-color:#1D1D1B !important">
+                <div class="container">
+                    <div class="text-center py-3 border-top">
+                        <p class="text-gradient font-gradient-light body-bold"
+                            style="margin:20px !important;">
+                            Your Solution Partner for Future Manufacturing
+                        </p>
+                    </div>
+    <p class="mb-2">© 2025 FASTEC GmbH</p>
+
+    <div class="d-flex flex-wrap justify-content-center gap-3">
+      <a href="#" class="text-white text-decoration-none">Disclaimer</a>
+      <a href="#" class="text-white text-decoration-none">Impressum</a>
+      <a href="#" class="text-white text-decoration-none">Datenschutz</a>
+      <a href="#" class="text-white text-decoration-none">ElektroG3 Rücknahmenangebot</a>
+    </div>
+                </div>
+            </section>
+        </xpath>
+    </template>
+</odoo>

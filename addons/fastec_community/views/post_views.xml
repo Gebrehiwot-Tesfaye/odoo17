@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="community_post_view_list" model="ir.ui.view">
+        <field name="name">community_post.view.list</field>
+        <field name="model">fastec.community.post</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="matchcode" />
+                <field name="title"/>
+                <field name="subtitle" />
+                <field name="industry_ids" widget="many2many_tags" />
+                <field name="feed_ids" widget="many2many_tags" />
+                <field name="content_type" />
+                <field name="publish_date" />
+                <field name="status" />
+            </tree>
+        </field>
+    </record>
+
+    <record id="community_post_view_form" model="ir.ui.view">
+        <field name="name">community_post.view.form</field>
+        <field name="model">fastec.community.post</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <field name="status" widget="statusbar" options="{'clickable': '1'}"/>
+                </header>
+                <sheet>
+                    <group invisible="1">
+                        <field name="is_content_type_html" />
+                        <field name="is_content_type_document_download" />
+                        <field name="is_content_type_link" />
+                    </group>
+                    <group>
+                        <group>
+                            <field name="matchcode" />
+                            <field name="title" />
+                            <field name="subtitle" />
+                        </group>
+                        <group>
+                            <group>
+                                <field name="feed_ids" widget="many2many_tags" />
+                                <field name="content_type" />
+                                <field name="publish_date" />
+                                <field name="author_id" />
+                                <field name="author" invisible="author_id" />
+                            </group>
+                            <group>
+                                <field name="preview_picture" widget="image" options="{'size': [150, 150]}" nolabel="1" />
+                            </group>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="industry_ids" widget="many2many_tags" />
+                        <field name="company" />
+                        <field name="company_partner" />
+                        <field name="company_partner_position" />
+                        <field name="company_partner_quote" />
+                        <field name="content" widget="html" invisible="not is_content_type_html" />
+                        <field name="document_id" invisible="not is_content_type_document_download" options="{'no_create': True}" domain="[('folder_id', '=', 71)]" />
+                        <field name="link" widget="url" invisible="not is_content_type_link" />
+                        <field name="button_label" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="community_post_action" model="ir.actions.act_window">
+        <field name="name">Post</field>
+        <field name="res_model">fastec.community.post</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>

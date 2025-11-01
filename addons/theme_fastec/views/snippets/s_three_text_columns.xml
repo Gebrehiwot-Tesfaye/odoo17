@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+<template id="s_three_text_columns" name="Drei Textspalten">
+    <section class="s_three_text_columns pt128 pb128">
+        <div class="container">
+            <div class="row justify-content-center">
+                <!-- Spalte 1 -->
+                <div class="col-12 col-lg-4 mb-4 mb-lg-0 d-flex flex-column">
+                    <p class="mb-3"><strong>Rundum-Sorglos-Paket</strong></p>
+                    <p class="mb-5">
+                        Wir begleiten und unterstützen Sie während des gesamten Projektes und darüber hinaus:
+                        Ob Workshops oder Schulungen, ganzheitliches Projektmanagement oder OPEX-Consulting,
+                        wir bieten Ihnen diverse Beratungen an, damit Ihr Projekt ein voller Erfolg wird.
+                    </p>
+                    <div class="mt-auto text-end">
+                        <a href="#" class="btn-tertiary">Unsere Services</a>
+                    </div>
+                </div>
+
+                <!-- Spalte 2 -->
+                <div class="col-12 col-lg-4 mb-4 mb-lg-0 d-flex flex-column">
+                    <p class="mb-3"><strong>Alles aus einer Hand</strong></p>
+                    <p class="mb-5">
+                        Die Zukunft von MES-Lösungen basiert auf einer hybriden Architektur, bestehend aus Cloud- und Edge-Komponenten. Die Hardware für Ihre Produktion vervollständigt unser Portfolio, damit Sie alles aus einer Hand erhalten. Sie bildet die Schnittstelle zwischen Mensch, Maschine und Software.
+                    </p>
+                    <div class="mt-auto text-end">
+                        <a href="#" class="btn-tertiary">Unsere Hardware</a>
+                    </div>
+                </div>
+
+                <!-- Spalte 3 -->
+                <div class="col-12 col-lg-4 d-flex flex-column">
+                    <p class="mb-3"><strong>Ihr zuverlässiger Lösungspartner</strong></p>
+                    <p class="mb-5">
+                        Mit mehr als 30 Jahren Erfahrung digitalisieren wir Produktionen auf der ganzen Welt. Das Manufacturing Execution System (MES) FASTEC 4 PRO ist bei über 400 Herstellern im Einsatz. Rund 100 Mitarbeitende arbeiten am Standort in Paderborn für die Umsetzung Ihrer nachhaltigen, umsatzstarken und wettbewerbsfähigen Fertigung.
+                    </p>
+                    <div class="mt-auto text-end">
+                        <a href="#" class="btn-tertiary">Über uns</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</template>
+</odoo>

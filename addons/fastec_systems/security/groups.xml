@@ -1,0 +1,17 @@
+<odoo>
+    <record id="systems" model="ir.module.category">
+        <field name="name">FASTEC / Systeme</field>
+        <field name="visible" eval="True"/>
+        <field name="sequence">1010</field>
+    </record>
+
+    <record id="systems_systems" model="res.groups">
+        <field name="name">Systems Edit</field>
+        <field name="category_id" ref="fastec_systems.systems"/>
+    </record>
+
+    <record id="systems_releases" model="res.groups">
+        <field name="name">Releases Edit</field>
+        <field name="category_id" ref="fastec_systems.systems"/>
+    </record>
+</odoo>

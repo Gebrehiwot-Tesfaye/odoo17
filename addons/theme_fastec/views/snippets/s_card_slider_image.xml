@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_card_slider_image" name="Card Slider Image">
+        <section
+            class="s_card_slider_image pt128 pb128 o_colored_level overflow-hidden">
+            <div class="container position-relative">
+
+                <!-- Titel editierbar -->
+                <h2 class="text-gradient mb-16">
+                    <font class="text-gradient">Norem ipsum dolor sit amet</font>
+                </h2>
+                <p class="pb32">Torem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et
+                    velit interdum, ac aliquet odio mattis.</p>
+
+                <div class="row align-items-center">
+
+                    <!-- Prev Button -->
+                    <div class="col-1 d-flex justify-content-center o_we_no_overlay"
+                        style="z-index: 100 !important;">
+                        <button class="slider-prev btn border-0 bg-transparent p-0">
+                            <img src="/theme_fastec/static/src/img/prev.svg" alt="Prev"
+                                class="slider-icon" loading="lazy" />
+                        </button>
+                    </div>
+                    <div class="col-10 position-relative">
+                        <div class="row slider-wrapper d-flex flex-nowrap oe_structure"
+                            data-index="0">
+
+                            <div class="slider-card col-3 p-3">
+                                <div class="card o_default_snippet_text overflow-hidden">
+                                    <!-- Bild mit Logo -->
+                                    <div class="position-relative">
+                                        <img src="/theme_fastec/static/src/img/blogpost.jpg"
+                                            class="card-img-top"
+                                            alt="Headerbild" />
+                                    </div>
+                                    <div class="card-body p-3">
+                                        <p class="">Kundenname</p>
+                                        <h3 class="mb-3">Vorem ipsum dolor sit amet, consectetur
+                                            adipiscing elit.</h3>
+                                        <div class="text-end">
+                                            <a href="#" class="btn-link"> Porem ipsum <span
+                                                    class="ms-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="slider-card col-3 p-3">
+                                <div class="card o_default_snippet_text overflow-hidden">
+                                  <!-- Bild mit Logo -->
+                                  <div class="position-relative">
+                                    <img src="/theme_fastec/static/src/img/blogpost.jpg" 
+                                         class="card-img-top" 
+                                         alt="Headerbild"/>
+                                    </div>
+                                    <div class="card-body p-3">
+                                        <p class="">Kundenname</p>
+                                        <h3 class="mb-3">Vorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+                                            <div class="text-end">
+                                        <a href="#" class="btn-link">
+                                          Porem ipsum <span class="ms-1"></span>
+                                        </a>
+                                        </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="slider-card col-3 p-3">
+                                <div class="card o_default_snippet_text overflow-hidden">
+                                  <!-- Bild mit Logo -->
+                                  <div class="position-relative">
+                                    <img src="/theme_fastec/static/src/img/blogpost.jpg" 
+                                         class="card-img-top" 
+                                         alt="Headerbild"/>
+                                    </div>
+                                    <div class="card-body p-3">
+                                        <p class="">Kundenname</p>
+                                        <h3 class="mb-3">Vorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+                                            <div class="text-end">
+                                        <a href="#" class="btn-link">
+                                          Porem ipsum <span class="ms-1"></span>
+                                        </a>
+                                        </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="slider-card col-3 p-3">
+                                <div class="card o_default_snippet_text overflow-hidden">
+                                  <!-- Bild mit Logo -->
+                                  <div class="position-relative">
+                                    <img src="/theme_fastec/static/src/img/blogpost.jpg" 
+                                         class="card-img-top" 
+                                         alt="Headerbild"/>
+                                    </div>
+                                    <div class="card-body p-3">
+                                        <p class="">Kundenname</p>
+                                        <h3 class="mb-3">Vorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+                                            <div class="text-end">
+                                        <a href="#" class="btn-link">
+                                          Porem ipsum <span class="ms-1"></span>
+                                        </a>
+                                        </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="slider-card col-3 p-3">
+                                <div class="card o_default_snippet_text overflow-hidden">
+                                  <!-- Bild mit Logo -->
+                                  <div class="position-relative">
+                                    <img src="/theme_fastec/static/src/img/blogpost.jpg" 
+                                         class="card-img-top" 
+                                         alt="Headerbild"/>
+                                    </div>
+                                    <div class="card-body p-3">
+                                        <p class="">Kundenname</p>
+                                        <h3 class="mb-3">Vorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+                                            <div class="text-end">
+                                        <a href="#" class="btn-link">
+                                          Porem ipsum <span class="ms-1"></span>
+                                        </a>
+                                        </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="slider-card col-3 p-3">
+                                <div class="card o_default_snippet_text overflow-hidden">
+                                  <!-- Bild mit Logo -->
+                                  <div class="position-relative">
+                                    <img src="/theme_fastec/static/src/img/blogpost.jpg" 
+                                         class="card-img-top" 
+                                         alt="Headerbild"/>
+                                    </div>
+                                    <div class="card-body p-3">
+                                        <p class="">Kundenname</p>
+                                        <h3 class="mb-3">Vorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+                                            <div class="text-end">
+                                        <a href="#" class="btn-link">
+                                          Porem ipsum <span class="ms-1"></span>
+                                        </a>
+                                        </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="slider-card col-3 p-3">
+                                <div class="card o_default_snippet_text overflow-hidden">
+                                  <!-- Bild mit Logo -->
+                                  <div class="position-relative">
+                                    <img src="/theme_fastec/static/src/img/blogpost.jpg" 
+                                         class="card-img-top" 
+                                         alt="Headerbild"/>
+                                    </div>
+                                    <div class="card-body p-3">
+                                        <p class="">Kundenname</p>
+                                        <h3 class="mb-3">Vorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+                                            <div class="text-end">
+                                        <a href="#" class="btn-link">
+                                          Porem ipsum <span class="ms-1"></span>
+                                        </a>
+                                        </div>
+                                      </div>
+                                  </div>
+                              </div>
+
+
+                        </div>
+
+                        <!-- Pagination -->
+                        <div class="slider-pagination text-center mt16 o_we_no_overlay"></div>
+                    </div>
+
+
+                    <!-- Next Button -->
+                    <div class="col-1 d-flex justify-content-center o_we_no_overlay"
+                        style="z-index: 100 !important;">
+                        <button class="slider-next btn border-0 bg-transparent p-0">
+                            <img src="/theme_fastec/static/src/img/next.svg" alt="Next"
+                                class="slider-icon" loading="lazy" />
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

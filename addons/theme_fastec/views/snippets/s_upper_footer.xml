@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_upper_footer" name="Ansprechpartner">
+        <section class="pt48 pb0">
+            <div class="container">
+                <!-- Oberer Bereich -->
+                <div class="row align-items-center py-5">
+                    <!-- Linke Hälfte -->
+                    <div class="col-12 col-lg-8 mb-4 d-flex flex-wrap align-items-center">
+                        <img src="/theme_fastec/static/src/img/fastec_footer_jonas.png"
+                            class="rounded-circle me-5 mb-3" alt="Profil"
+                            style="width:216px; height:216px;" />
+                        <div class="col-12 col-lg-4">
+                            <h3>Max Mustermann</h3>
+                            <p class="body-bold">Dorem ipsum dolor sit</p>
+                            <div class="row mb-2">
+                                <!-- Label-Spalte -->
+                                <div class="col-auto">
+                                    <p class="body-bold">E-Mail</p>
+                                    <p class="body-bold">Telefon</p>
+                                </div>
+                                <!-- Wert-Spalte -->
+                                <div class="col">
+                                    <p>mustermann@fastec.de</p>
+                                    <p>+49 5251 1647899</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Rechte Hälfte -->
+                    <div class="col-12 mt-16 mt-lg-0 col-lg-4">
+                        <h3>Ein kurzer Textblock mit Call-to-Action.</h3>
+                        <a href="/kontakt" class="btn btn-secondary">Gorem ipsum dolor sit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

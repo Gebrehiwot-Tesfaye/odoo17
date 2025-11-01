@@ -1,0 +1,318 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ecoservice_german_documents_sale
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e-20250918\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-16 12:52+0000\n"
+"PO-Revision-Date: 2025-10-16 12:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_table_base_sale
+msgid "&amp;nbsp;"
+msgstr ""
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.actions.report,print_report_name:ecoservice_german_documents_sale.sale_order_report_proforma_without_logo
+#: model:ir.actions.report,print_report_name:ecoservice_german_documents_sale.sale_order_report_without_logo
+msgid "'Sale'"
+msgstr ""
+
+#. module: ecoservice_german_documents_sale
+#: model:text.template.config,default_text:ecoservice_german_documents_sale.sale_index
+msgid "<p style=\"margin:0px 0 16px 0;box-sizing:border-box;\"><br></p>"
+msgstr ""
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_table_base_sale
+msgid "<strong class=\"mr16\">Subtotal</strong>"
+msgstr "<strong class=\"mr16\">Zwischensumme</strong>"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "<strong>Signature</strong>"
+msgstr "<strong>Unterschrift</strong>"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_saleorder_suggested_products
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_table_base_sale
+msgid "Discount"
+msgstr "Rabatt"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "Expiration Date:"
+msgstr "Angebot gültig bis:"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "Fiscal Position Remark:"
+msgstr "Steuerzuordnung:"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "General information"
+msgstr "Allgemeine Informationen"
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order__sale_index
+msgid "Index Page"
+msgstr "Anschreiben"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "Invoicing address:"
+msgstr "Rechnungsadresse:"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "Invoicing and shipping address:"
+msgstr "Rechnungs- und Lieferadresse:"
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order__lang
+msgid "Language"
+msgstr "Sprache"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "Minimum Term:"
+msgstr "Mindestlaufzeit:"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "Non-recurring costs:"
+msgstr "Einmalige Kosten:"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "Note:"
+msgstr "Bemerkung:"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "Notice Term:"
+msgstr "Kündigungsfrist:"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_table_base_sale
+msgid "One-Time"
+msgstr "Kauf"
+
+#. module: ecoservice_german_documents_sale
+#. odoo-python
+#: code:addons/ecoservice_german_documents_sale/models/sale_order.py:0
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_order_translator
+#, python-format
+msgid "Order Confirmation"
+msgstr "Auftragsbestätigung"
+
+#. module: ecoservice_german_documents_sale
+#: model:text.template.config,name:ecoservice_german_documents_sale.sale_confirmation_text_bottom
+msgid "Order Confirmation (Bottom)"
+msgstr "Auftragsbestätigung (Unten)"
+
+#. module: ecoservice_german_documents_sale
+#: model:text.template.config,name:ecoservice_german_documents_sale.sale_confirmation_text
+msgid "Order Confirmation (Top)"
+msgstr "Auftragsbestätigung (Oben)"
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.actions.report,name:ecoservice_german_documents_sale.sale_order_report_proforma_without_logo
+msgid "PRO-FORMA Invoice Letter Paper"
+msgstr "Proformarechnung Briefpapier"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_table_base_sale
+msgid "Pos."
+msgstr ""
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order__print_index_pages
+msgid "Print Cover Page"
+msgstr "Deckblatt drucken"
+
+#. module: ecoservice_german_documents_sale
+#. odoo-python
+#: code:addons/ecoservice_german_documents_sale/models/sale_order.py:0
+#, python-format
+msgid "Pro-Forma"
+msgstr ""
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_order_translator
+msgid "Pro-Forma Invoice"
+msgstr "Proformarechnung"
+
+#. module: ecoservice_german_documents_sale
+#: model:text.template.config,name:ecoservice_german_documents_sale.proforma_invoice_text_bottom
+msgid "Pro-Forma Invoice (Bottom)"
+msgstr "Proformarechnung (Unten)"
+
+#. module: ecoservice_german_documents_sale
+#: model:text.template.config,name:ecoservice_german_documents_sale.proforma_invoice_text
+msgid "Pro-Forma Invoice (Top)"
+msgstr "Proformarechnung"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_saleorder_suggested_products
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_table_base_sale
+msgid "Product"
+msgstr "Produkt"
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order__proforma_invoice_bottom
+msgid "Proforma Invoice (Bottom)"
+msgstr "Proformarechnung (Unten)"
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order__proforma_invoice
+msgid "Proforma Invoice (Top)"
+msgstr "Proformarechnung (Oben)"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_saleorder_suggested_products
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_table_base_sale
+msgid "Quantity"
+msgstr "Menge"
+
+#. module: ecoservice_german_documents_sale
+#. odoo-python
+#: code:addons/ecoservice_german_documents_sale/models/sale_order.py:0
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_order_translator
+#, python-format
+msgid "Quotation"
+msgstr "Angebot"
+
+#. module: ecoservice_german_documents_sale
+#: model:text.template.config,name:ecoservice_german_documents_sale.sale_quotation_text_bottom
+msgid "Quotation (Bottom)"
+msgstr "Angebot (Unten)"
+
+#. module: ecoservice_german_documents_sale
+#: model:text.template.config,name:ecoservice_german_documents_sale.sale_quotation_text
+msgid "Quotation (Top)"
+msgstr "Angebot (Oben)"
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.actions.report,name:ecoservice_german_documents_sale.sale_order_report_without_logo
+msgid "Quotation / Order Letter Paper"
+msgstr "Angebot / Auftrag Briefpapier"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_table_base_sale
+msgid "Recurring"
+msgstr "Miete"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "Recurring Plan:"
+msgstr "Zahlungszyklus:"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "Recurring costs per"
+msgstr "Miete pro"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "Recurring costs per month:"
+msgstr "Miete pro Monat:"
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order__report_compute_date
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order_line__report_compute_date
+msgid "Report Compute Date"
+msgstr ""
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order__report_line_index
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order_line__report_line_index
+msgid "Report Line Index"
+msgstr ""
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order__sale_confirmation_bottom
+msgid "Sale Confirmation (Bottom)"
+msgstr "Angebotsbestätigung (Unten)"
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order__sale_confirmation
+msgid "Sale Confirmation (Top)"
+msgstr "Angebotsbestätigung (Oben)"
+
+#. module: ecoservice_german_documents_sale
+#: model:text.template.config,name:ecoservice_german_documents_sale.sale_index
+msgid "Sale Index (Top)"
+msgstr ""
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order__sale_quotation_bottom
+msgid "Sale Quotation (Bottom)"
+msgstr "Angebot (Unten)"
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model.fields,field_description:ecoservice_german_documents_sale.field_sale_order__sale_quotation
+msgid "Sale Quotation (Top)"
+msgstr "Angebot (Oben)"
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model,name:ecoservice_german_documents_sale.model_sale_order
+msgid "Sales Order"
+msgstr "Verkaufsauftrag"
+
+#. module: ecoservice_german_documents_sale
+#: model:ir.model,name:ecoservice_german_documents_sale.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Verkaufsauftragszeile"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_sale_document
+msgid "Shipping address:"
+msgstr "Lieferadresse:"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_saleorder_suggested_products
+msgid "Suggested Products:"
+msgstr "Produktvorschläge"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_table_base_sale
+msgid "Taxes"
+msgstr "Steuern"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.view_order_form_inherited_text_template
+msgid "Text Template"
+msgstr "Textvorlage"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_table_base_sale
+msgid "Total Price"
+msgstr "Gesamtpreis"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_quotation_proforma_template_without_logo
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_quotation_template_without_logo
+msgid "True"
+msgstr "Wahr"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_saleorder_suggested_products
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_table_base_sale
+msgid "Unit Price"
+msgstr "Einzelpreis"
+
+#. module: ecoservice_german_documents_sale
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_saleorder_suggested_products
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_sale.report_table_base_sale
+msgid "UoM"
+msgstr "Einheit"

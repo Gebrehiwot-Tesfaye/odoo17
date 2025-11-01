@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+# Developed by ecoservice (Uwe Böttcher und Falk Neubert GbR).
+# See COPYRIGHT and LICENSE files at the root directory for full details.
+-->
+
+<odoo>
+
+  <template id="letterhead_reference">
+    <div id="letterhead_reference" class="invoice row">
+      <div style="border: none;">
+        <!-- Set document specific variables -->
+        <t t-set="client_order_ref" t-value="o.name"/>
+        <t t-if="'user_id' in o"
+          t-set="your_contact"
+          t-value="o.with_context({'lang': o.partner_id.lang}).user_id.partner_id"/>
+        <t t-else=""
+          t-set="your_contact"
+          t-value="user.with_context({'lang': o.partner_id.lang}).partner_id"/>
+        <t t-set="myFASTEC_project_code" t-value="o.invoice_line_ids[0].sale_line_ids[0].order_id.cost_unit_id.code[-4:] if o.invoice_line_ids[0].sale_line_ids[0].order_id.cost_unit_id.code else ''" />
+
+        <div class="doc-type" style="text-align: center; border: 2px solid #bababa; border-bottom: none; background-color: lightgrey;">
+          <span t-esc="doc_name"/>
+          <h1 t-esc="doc_name" style="max-height:1px;max-width:1px;color:lightgrey;display:inline;line-height:1px;font-size:1px;"/>
+        </div>
+        <div style="width: 100%; border: 2px solid #bababa; border-top: none; padding: 2px;">
+          <div class="row" style="padding: 0;">
+            <!-- Belegnummer -->
+            <div class="col-6" style="padding: 0;"><div class="span font-alt">Belegnummer</div></div>
+            <div class="col-6" style="padding: 0;"><span t-esc="public_reference"/></div>
+          </div>
+          <div class="row" style="padding: 0;">
+            <!-- Auftragsnummer -->
+            <div class="col-6" style="padding: 0;"><div class="span font-alt">Auftragsnummer</div></div>
+            <div class="col-6" style="padding: 0;"><span t-esc="myFASTEC_project_code"/></div>
+          </div>
+          <div class="row" style="padding: 0;">
+            <!-- Datum -->
+            <div class="col-6" style="padding: 0;"><div class="span font-alt">Datum</div></div>
+            <div class="col-6" style="padding: 0;"><span class="no-wrap" t-field="o.report_compute_date"/></div>
+          </div>
+          <div class="row" style="padding: 0;">
+            <!-- Kundennummer -->
+            <div class="col-6" style="padding: 0;"><div class="span font-alt">Kundennummer</div></div>
+            <div class="col-6" style="padding: 0;"><span t-field="o.partner_id.property_account_receivable_id.code"/></div>
+          </div>
+          <div class="row" style="padding: 0;">
+            <!-- Bearbeiter -->
+            <div class="col-6" style="padding: 0;"><div class="span font-alt">Bearbeiter</div></div>
+            <div class="col-6" style="padding: 0;">
+              <t t-if="your_contact.has_lastname()">
+                <span t-field="your_contact.firstname"/>
+                <span t-field="your_contact.lastname"/>
+              </t>
+              <span t-if="not your_contact.has_lastname()" t-field="your_contact.name"/>
+            </div>
+          </div>
+          <div class="row" style="padding: 0;">
+            <!-- Bitte bei allen Rückfragen angeben ! -->
+            <div class="col-12" style="padding: 0;"><span class="bold"><center>Bitte bei allen Rückfragen angeben!</center></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <template id="invoice_letterhead_reference_case">
+    <div id="invoice_letterhead_reference_case"
+         class="row"
+         style="border-top: 0.1em solid #cacaca;">
+      <div class="col-6 ptb-5 pl-15">
+        <div class="span font-alt no-wrap">Reference:</div>
+        <br/>
+        <span t-field="o.ref"/>
+      </div>
+      <t t-if="o.invoice_origin">
+        <div class="offset-1 col-5 ptb-5" style="text-align: right;">
+          <div class="span font-alt no-wrap" style="margin-right: 5px;">Source Document:</div>
+          <br/>
+          <div style="margin-right: 5px;">
+            <span t-field="o.invoice_origin"/>
+          </div>
+        </div>
+      </t>
+    </div>
+  </template>
+
+  <template id="letterhead_reference_customer_shipping_vat">
+    <t t-set="partner_shipping_ref" t-value="o.partner_shipping_id.ref or o.partner_shipping_id.parent_id.ref"/>
+    <t t-set="partner_shipping_vat" t-value="o.partner_shipping_id.vat or o.partner_shipping_id.parent_id.vat"/>
+    <div id="letterhead_reference_customer_shipping_vat"
+      class="row"
+      style="border-top: 0.1em solid #cacaca;"
+      t-if="partner_shipping_ref or partner_shipping_vat">
+      <div class="col-6 ptb-5 pl-15" t-if="partner_shipping_ref">
+        <div class="span font-alt no-wrap">Customer No.</div>
+        <br/>
+        <span class="no-wrap" t-esc="partner_shipping_ref"/>
+      </div>
+      <div t-attf-class="col-6 ptb-5 #{ partner_shipping_ref and 'text-right' } pl-15"
+        t-if="partner_shipping_vat">
+        <div class="span font-alt no-wrap">Customer VAT-ID</div>
+        <br/>
+        <span class="no-wrap" t-esc="partner_shipping_vat"/>
+      </div>
+    </div>
+  </template>
+
+  <template id="lot_and_serialnumbers_template">
+    <t groups="stock_account.group_lot_on_invoice">
+      <t t-set="lot_values" t-value="o._get_invoiced_lot_values()"/>
+      <t t-if="lot_values">
+        <table class="table table-sm mt32" style="padding-left: 0" name="invoice_snln_table">
+          <thead>
+            <tr>
+              <th class="text-start">
+                <span>Product</span>
+              </th>
+              <th class="text-end">Quantity</th>
+              <th class="text-start">
+                UoM
+              </th>
+              <th class="text-start">
+                <span>SN/LN</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <t t-foreach="lot_values" t-as="snln_line">
+              <tr>
+                <td>
+                  <t t-esc="snln_line['product_name']"/>
+                </td>
+                <td class="text-end">
+                    <t t-esc="snln_line['quantity']"/>
+                </td>
+                <td class="text-start">
+                    <t t-esc="snln_line['uom_name']"/>
+                </td>
+                <td>
+                  <t t-esc="snln_line['lot_name']"/>
+                </td>
+              </tr>
+            </t>
+          </tbody>
+        </table>
+      </t>
+    </t>
+  </template>
+
+  <template id="show_position_number">
+    <td align="left" t-if="display_pos_no and continuous_pos_no">
+      <t t-esc="o.report_line_index"/>
+      <t t-esc="o.set_report_line_index(o.report_line_index+1)"/>
+    </td>
+    <td align="left" t-if="display_pos_no and not continuous_pos_no">
+      <t t-esc="line_index+1"/>
+    </td>
+  </template>
+
+  <template id="letterhead_reference_table">
+    <t t-set="partner_vat" t-value="o.partner_id.vat or o.partner_id.parent_id.vat"/>
+    <t t-set="partner_ref" t-value="o.partner_id.ref or o.partner_id.parent_id.ref"/>
+
+    <div>
+      <div id="letterhead_reference_table" class="row" style="border: 1px solid #bababa; padding: 5px; margin: ">
+        <div class="col-4" style="padding: 0;">
+          <div class="row" style="padding: 0;">
+            <div class="col-6" style="padding: 0;">
+              <span>Liefertermin</span>
+            </div>
+            <div class="col-6" style="padding: 0;">
+              <span t-field="o.delivery_date"/>
+            </div>
+          </div>
+          <div class="row" style="padding: 0;">
+            <div class="col-6" style="padding: 0;">
+              <span>Lieferbedingung</span>
+            </div>
+            <div class="col-6" style="padding: 0;">
+              <span t-field="o.invoice_incoterm_id.code"/>
+            </div>
+          </div>
+          <div class="row" style="padding: 0;">
+            <div class="col-6" style="padding: 0;">
+              <span>LieferantenNr</span>
+            </div>
+            <div class="col-6" style="padding: 0;">
+              <span class="no-wrap" t-esc="partner_ref"/>
+            </div>
+          </div>
+        </div>
+        <div class="col-4" style="padding: 0;">
+          <div class="row" style="padding: 0;">
+            <div class="col-6" style="padding: 0;">
+              <span>Bezug</span>
+            </div>
+            <div class="col-6" style="padding: 0;">
+              <span t-field="o.invoice_origin"/>
+            </div>
+          </div>
+          <div class="row" style="padding: 0;">
+            <div class="col-6" style="padding: 0;">
+              <span>Ihr Beleg</span>
+            </div>
+            <div class="col-6" style="padding: 0;">
+              <span t-field="o.ref"/>
+            </div>
+          </div>
+        </div>
+        <div class="col-4" style="padding: 0;">
+          <div class="row" style="padding: 0;">
+            <div class="col-6" style="padding: 0;">
+              <span>Unsere UStIDNr</span>
+            </div>
+            <div class="col-6" style="padding: 0;">
+              <span class="no-wrap" t-field="o.company_id.vat"/>
+            </div>
+          </div>
+          <div class="row" style="padding: 0;">
+            <div class="col-6" style="padding: 0;">
+              <span class="no-wrap">Ihre UStIDNr</span>
+            </div>
+            <div class="col-6" style="padding: 0;">
+              <span class="no-wrap" t-esc="partner_vat"/>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </template>
+
+</odoo>

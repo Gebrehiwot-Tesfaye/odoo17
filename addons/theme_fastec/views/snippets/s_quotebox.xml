@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_quotebox" name="Zitate">
+        <section class="pt48 pb48">
+            <div class="container">
+                <h2 class="display-2 pb48">
+                    <font class="">Das sagt unser Team!</font>
+                </h2>
+                <!-- Zitatblock 1 -->
+                <div class="row s_nb_column_fixed align-items-center mb-5">
+                    <!-- Leerspalte -->
+                    <div class="d-none d-lg-block col-lg-3"></div>
+                    <!-- Card -->
+                    <div class="col-12 col-lg-7">
+                        <div class="card-blue h-100 p-0 p-lg-3 mt-3 mb-3">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <h3 class="mb-3 text-white">
+                                    “Zitatblock 2 – Nunc vulputate libero et velit interdum, ac
+                                    aliquet odio mattis.”
+                                </h3>
+                                <div
+                                    class="text-end pt-0 pb-0 text-left d-flex flex-nowrap justify-content-end">
+                                    <div class="flex-wrap mx-4 align-content-center">
+                                        <p class="quote-primary text-white mb-0">Erika Musterfrau</p>
+                                        <p class="quote-secondary text-white">conubia nostra</p>
+                                    </div>
+                                    <div class="ratio ratio-1x1" style="max-width: 80px !important; max-height: 80px !important;">
+                                        <img alt=""
+                                            src="/theme_fastec/static/src/img/fastec_anne.png"
+                                            class="img-fluid rounded-circle object-fit-cover" width="80px"
+                                            contenteditable="true" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Zitatblock 2 -->
+                <div class="row s_nb_column_fixed align-items-center mb-5">
+                    <!-- Leerspalte -->
+                    <!-- Card -->
+                    <div class="col-12 col-lg-7">
+                        <div class="card-blue h-100 p-0 p-lg-3 mt-3 mb-3">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <h3 class="mb-3 text-white">
+                                    “Zitatblock 2 – Nunc vulputate libero et velit interdum, ac
+                                    aliquet odio mattis.”
+                                </h3>
+                                <div
+                                    class="text-end pt-0 pb-0 text-left d-flex flex-nowrap justify-content-end">
+                                    <div class="flex-wrap mx-4 align-content-center">
+                                        <p class="quote-primary text-white mb-0">Erika Musterfrau</p>
+                                        <p class="quote-secondary text-white">conubia nostra</p>
+                                    </div>
+                                    <div class="ratio ratio-1x1" style="max-width: 80px !important; max-height: 80px !important;">
+                                        <img alt=""
+                                            src="/theme_fastec/static/src/img/fastec_alexandra.png"
+                                            class="img-fluid rounded-circle object-fit-cover" width="80px"
+                                            contenteditable="true" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

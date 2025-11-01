@@ -1,0 +1,109 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* fastec_tickets
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e-20250819\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-27 08:16+0000\n"
+"PO-Revision-Date: 2025-08-27 08:16+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: fastec_tickets
+#: model_terms:ir.ui.view,arch_db:fastec_tickets.portal_my_fastec_tickets
+msgid "<small>#</small>"
+msgstr ""
+
+#. module: fastec_tickets
+#: model_terms:ir.ui.view,arch_db:fastec_tickets.portal_my_fastec_tickets
+msgid "All Tickets"
+msgstr "Alle Tickets"
+
+#. module: fastec_tickets
+#. odoo-python
+#: code:addons/fastec_tickets/controllers/portal.py:0
+#: model_terms:ir.ui.view,arch_db:fastec_tickets.portal_my_fastec_tickets
+#, python-format
+msgid "Assigned"
+msgstr "Verantwortlicher"
+
+#. module: fastec_tickets
+#: model:ir.model.fields,field_description:fastec_tickets.field_helpdesk_ticket__bathurst_link
+msgid "Bathurst Link"
+msgstr ""
+
+#. module: fastec_tickets
+#: model_terms:ir.ui.view,arch_db:fastec_tickets.portal_my_fastec_tickets
+msgid "Closed"
+msgstr "Geschlossen"
+
+#. module: fastec_tickets
+#. odoo-python
+#: code:addons/fastec_tickets/controllers/portal.py:0
+#: model:ir.model.fields,field_description:fastec_tickets.field_helpdesk_ticket__date
+#: model_terms:ir.ui.view,arch_db:fastec_tickets.portal_my_fastec_tickets
+#, python-format
+msgid "Date"
+msgstr "Datum"
+
+#. module: fastec_tickets
+#: model:ir.model,name:fastec_tickets.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "Kundendienstticket"
+
+#. module: fastec_tickets
+#: model_terms:ir.ui.view,arch_db:fastec_tickets.portal_my_fastec_tickets
+msgid "Open"
+msgstr "Offen"
+
+#. module: fastec_tickets
+#. odoo-python
+#: code:addons/fastec_tickets/controllers/portal.py:0
+#, python-format
+msgid "Search <span class=\"nolabel\"> (in Content)</span>"
+msgstr "Suche <span class=\"nolabel\"> (in Ticket)</span>"
+
+#. module: fastec_tickets
+#. odoo-python
+#: code:addons/fastec_tickets/controllers/portal.py:0
+#, python-format
+msgid "Search in Assigned"
+msgstr "Suche in Verantwortlicher"
+
+#. module: fastec_tickets
+#: model_terms:ir.ui.view,arch_db:fastec_tickets.portal_my_fastec_tickets
+msgid "Status"
+msgstr ""
+
+#. module: fastec_tickets
+#. odoo-python
+#: code:addons/fastec_tickets/controllers/portal.py:0
+#, python-format
+msgid "Ticket"
+msgstr ""
+
+#. module: fastec_tickets
+#: model_terms:ir.ui.view,arch_db:fastec_tickets.portal_my_fastec_tickets
+msgid "There are currently no tickets."
+msgstr "Derzeit sind keine Tickets verfügbar."
+
+#. module: fastec_tickets
+#: model_terms:ir.ui.view,arch_db:fastec_tickets.portal_my_fastec_tickets
+msgid "Ticket"
+msgstr ""
+
+#. module: fastec_tickets
+#: model_terms:ir.ui.view,arch_db:fastec_tickets.portal_my_fastec_tickets
+msgid "Tickets:"
+msgstr ""
+
+#. module: fastec_tickets
+#: model:ir.model.fields,field_description:fastec_tickets.field_helpdesk_ticket__myfastec_ticket_link
+msgid "myFASTEC Ticket"
+msgstr ""

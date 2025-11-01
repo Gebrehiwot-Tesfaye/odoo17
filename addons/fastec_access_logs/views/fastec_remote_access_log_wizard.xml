@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_fastec_remote_access_log_wizard_form" model="ir.ui.view">
+        <field name="name">fastec.remote.access.log.wizard.form</field>
+        <field name="model">fastec.remote.access.log.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Remote Access Log">
+                <group>
+                    <group>
+                        <field name="date" widget="date"/>
+                        <field name="from_time" widget="time"/>
+                        <field name="to_time" widget="time"/>
+                    </group>
+                    <group>
+                        <field name="system_id" widget="many2one" options="{'no_create': True}" modifiers='{"readonly": [["partner_id", "=", false]]}'/>
+                        <field name="tenant_id" widget="many2one" options="{'no_create': True}" modifiers='{"readonly": [["partner_id", "=", false]]}'/>
+                        <field name="user_id" widget="many2one" options="{'no_create': True}"/>
+                        <field name="requested_by" widget="many2one" options="{'no_create': True}" domain="[('is_company', '=', False)]"/>
+                    </group>
+                </group>
+                <field name="purpose"/>
+                <field name="commercial_partner_id" invisible="1"/>
+                <footer>
+                    <button string="Save" type="object" name="action_save_log" class="btn-primary"/>
+                    <button string="Cancel" special="cancel" class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+</odoo>

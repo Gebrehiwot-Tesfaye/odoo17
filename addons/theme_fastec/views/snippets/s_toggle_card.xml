@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_toggle_card" name="Toggle Card">
+        <section class="s_toggle_card pt32 pb32">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 pt16 pb16">
+                        <div class="card h-100">
+                            <div class="card-body d-flex flex-column">
+                                <!-- Normaler Content -->
+                                <div class="card-content card-front">
+                                    <h3 class="card-title">Verluste Potenziale aufdecken</h3>
+                                    <p>Die Vorteile der Maschinendatenerfassung (MDE) sind, dass Sie
+                                        Ihre Produktionsdaten nutzbar machen und Optimierungen
+                                        umsetzen.</p>
+                                </div>
+                                <!-- Versteckter Content -->
+                                <div class="card-content card-back d-none">
+                                    <h3 class="card-title">Mehr Infos</h3>
+                                    <p>Hier stehen weitere Details zur Maschinendatenerfassung, die
+                                        erst nach dem Klick sichtbar werden.</p>
+                                </div>
+                                <!-- Button -->
+                                <div class="mt-auto text-end">
+                                    <a href="#" class="btn-link btn-right toggle-card">Jetzt loslegen 
+                                        <i class="fa fa-long-arrow-right" aria-hidden="true"/>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- weitere Cards nach gleichem Schema -->
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+fastec_tenants.api_res_tenant,api_res_fastec_tenant,fastec_tenants.model_res_tenant,fastec_api_group.api_admin,1,1,1,1
+
+fastec_tenants.access_res_tenant,access_res_tenant,fastec_tenants.model_res_tenant,base.group_user,1,0,0,0
+fastec_tenants.edit_res_tenant,edit_res_tenant,fastec_tenants.model_res_tenant,fastec_tenants.fastec_tenants_edit,0,1,0,0
+fastec_tenants.create_res_tenant,create_res_tenant,fastec_tenants.model_res_tenant,fastec_tenants.fastec_tenants_edit,0,0,1,0
+fastec_tenants.unlink_res_tenant,unlink_res_tenant,fastec_tenants.model_res_tenant,fastec_tenants.fastec_tenants_edit,0,0,0,1

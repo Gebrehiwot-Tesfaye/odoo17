@@ -1,0 +1,139 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* fastec_sale
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e-20250918\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-10 06:25+0000\n"
+"PO-Revision-Date: 2025-10-10 06:25+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: fastec_sale
+#. odoo-python
+#: code:addons/fastec_sale/models/sale_order_line.py:0
+#, python-format
+msgid ""
+"\n"
+"%s to %s"
+msgstr ""
+"\n"
+"%s bis %s"
+
+#. module: fastec_sale
+#: model:ir.model.fields,field_description:fastec_sale.field_sale_order__analytic_account_id
+msgid "Analytic Account"
+msgstr "Kostenstelle"
+
+#. module: fastec_sale
+#. odoo-python
+#: code:addons/fastec_sale/models/sale_order.py:0
+#: model:ir.model.fields,field_description:fastec_sale.field_sale_order__completed
+#: model:ir.model.fields.selection,name:fastec_sale.selection__sale_order__completed__erledigt
+#, python-format
+msgid "Completed"
+msgstr "Erfüllt"
+
+#. module: fastec_sale
+#: model:ir.model.fields,field_description:fastec_sale.field_sale_order__cost_unit_id
+msgid "Cost Unit"
+msgstr "Kostenträger"
+
+#. module: fastec_sale
+#: model:ir.model.fields,field_description:fastec_sale.field_product_product__display_name_kanban
+#: model:ir.model.fields,field_description:fastec_sale.field_product_template__display_name_kanban
+msgid "Display name for Kanban"
+msgstr "Anzeigename für Kanban"
+
+#. module: fastec_sale
+#: model:ir.model,name:fastec_sale.model_hr_employee
+msgid "Employee"
+msgstr "Mitarbeiter"
+
+#. module: fastec_sale
+#: model:ir.model.fields,field_description:fastec_sale.field_sale_order_line__product_description
+msgid "Internal Notes"
+msgstr "Interne Notizen"
+
+#. module: fastec_sale
+#: model:ir.model.fields,field_description:fastec_sale.field_sale_order__is_sale
+msgid "Is Sale"
+msgstr ""
+
+#. module: fastec_sale
+#: model:ir.model.fields,field_description:fastec_sale.field_product_product__manual_link
+#: model:ir.model.fields,field_description:fastec_sale.field_product_template__manual_link
+msgid "Manual Link"
+msgstr "Link zur Anleitung"
+
+#. module: fastec_sale
+#: model:ir.model.fields,field_description:fastec_sale.field_product_product__matchcode
+#: model:ir.model.fields,field_description:fastec_sale.field_product_template__matchcode
+msgid "Matchcode"
+msgstr ""
+
+#. module: fastec_sale
+#. odoo-python
+#: code:addons/fastec_sale/models/sale_order.py:0
+#: model:ir.model.fields.selection,name:fastec_sale.selection__sale_order__completed__offen
+#, python-format
+msgid "Open"
+msgstr "Offen"
+
+#. module: fastec_sale
+#: model:ir.model,name:fastec_sale.model_product_product
+msgid "Product Product"
+msgstr "Produktvariante"
+
+#. module: fastec_sale
+#: model:ir.model,name:fastec_sale.model_product_template
+msgid "Product Template"
+msgstr "Produkt"
+
+#. module: fastec_sale
+#: model:ir.model,name:fastec_sale.model_sale_order_template_line
+msgid "Quotation Template Line"
+msgstr "Angebotsvorlagenzeile"
+
+#. module: fastec_sale
+#: model:ir.model.fields,field_description:fastec_sale.field_hr_employee__quote
+msgid "Quote"
+msgstr "Zitat"
+
+#. module: fastec_sale
+#: model:ir.model.fields,field_description:fastec_sale.field_sale_order__date
+msgid "Report Date"
+msgstr "Belegdatum"
+
+#. module: fastec_sale
+#: model:ir.model,name:fastec_sale.model_sale_order
+msgid "Sales Order"
+msgstr "Verkaufsauftrag"
+
+#. module: fastec_sale
+#: model:ir.model,name:fastec_sale.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Verkaufsauftragszeile"
+
+#. module: fastec_sale
+#: model:ir.model.fields,field_description:fastec_sale.field_sale_order_line__should_be_indented
+#: model:ir.model.fields,field_description:fastec_sale.field_sale_order_template_line__should_be_indented
+msgid "Should Be Indented"
+msgstr "Eingerückt"
+
+#. module: fastec_sale
+#: model:ir.model.fields,field_description:fastec_sale.field_sale_order__title
+msgid "Title"
+msgstr "Titel"
+
+#. module: fastec_sale
+#: model:ir.model.fields,field_description:fastec_sale.field_product_product__weee_no
+#: model:ir.model.fields,field_description:fastec_sale.field_product_template__weee_no
+msgid "Weee No"
+msgstr "WEEE-Reg.-Nr."

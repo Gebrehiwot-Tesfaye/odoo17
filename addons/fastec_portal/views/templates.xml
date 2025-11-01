@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="sale_order_portal_template" inherit_id="sale.sale_order_portal_template">
+        <!-- replace total with untaxed amount -->
+        <xpath expr="//h2[@data-id='total_amount']" position="attributes">
+            <attribute name="t-field">sale_order.amount_untaxed</attribute>
+        </xpath>
+    </template>
+
+    <template id="brand_promotion_debrand" inherit_id="web.brand_promotion">
+        <xpath expr="//div[hasclass('o_brand_promotion')]" position="attributes">
+            <attribute name="t-if">False</attribute>
+        </xpath>
+    </template>
+
+    <template id="portal_record_sidebar_debrand" inherit_id="portal.portal_record_sidebar">
+        <xpath expr="//div[hasclass('d-none')]" position="attributes">
+            <attribute name="t-if">False</attribute>
+        </xpath>
+    </template>
+
+    <template id="sale_order_portal_content" inherit_id="sale.sale_order_portal_content">
+        <xpath expr="//table[@id='sales_order_table']" position="replace">
+
+            <t t-set="lines_to_report" t-value="sale_order._get_order_lines_to_report()"/>
+
+            <t t-set="display_taxes" t-value="any(line.tax_id for line in lines_to_report) and False"/>
+            <t t-set="display_discount" t-value="any(line.discount for line in lines_to_report)"/>
+            <t t-set="display_type" t-value="any(line.recurring_invoice for line in lines_to_report) and any(not line.recurring_invoice for line in lines_to_report)"/>
+
+             <t t-set="section_index" t-value="0"></t>
+             <t t-set="lines_index" t-value="1"></t>
+             <t t-set="colspan" t-value="5"/>
+
+            <table t-att-data-order-id="sale_order.id" t-att-data-token="sale_order.access_token" class="table table-sm" id="sales_order_table">
+                <thead class="bg-100">
+                    <tr>
+                        <th class="text-start th-border">Pos.</th>
+                        <th class="text-start" id="product_name_header">Products</th>
+                        <th class="text-end" id="product_qty_header">Quantity</th>
+                        <th class="text-start" groups="uom.group_uom">
+                          UoM
+                          <t t-set="colspan" t-value="colspan+1"/>
+                        </th>
+                        <th t-attf-class="text-end {{ 'd-none d-sm-table-cell' if report_type == 'html' else '' }}">
+                            Unit Price
+                        </th>
+                        <th t-if="display_discount" t-attf-class="text-end {{ 'd-none d-sm-table-cell' if report_type == 'html' else '' }}">
+                            <span>Discount</span>
+                            <t t-set="colspan" t-value="colspan+1"/>
+                        </th>
+                        <th t-attf-class="text-start {{ 'd-none d-md-table-cell' if report_type == 'html' else '' }}" id="taxes_header" t-if="display_taxes">
+                            <span>Taxes</span>
+                            <t t-set="colspan" t-value="colspan+1"/>
+                        </th>
+                        <th class="text-end" id="subtotal_header">
+                            <span>Total Price</span>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody class="sale_tbody">
+
+                    <t t-set="current_subtotal" t-value="0"/>
+
+                    <t t-foreach="lines_to_report" t-as="line">
+
+                        <t t-set="current_subtotal" t-value="current_subtotal + line.price_subtotal"/>
+
+                        <tr t-att-class="'bg-200 fw-bold o_line_section' if line.display_type == 'line_section' else 'fst-italic o_line_note' if line.display_type == 'line_note' else ''">
+                            <t t-if="not line.display_type">
+                                <t  t-set="product_descriptions" t-value="line.name.split('\n')"/>
+                                <td id="line_pos">
+                                    <div t-att-style="'margin-left: 10px;' if ('should_be_indented' in line and line.should_be_indented) else ''">
+                                        <t t-esc="section_index"></t>.<t t-esc="lines_index"></t>
+                                    </div>
+                                    <t t-set="lines_index" t-value="lines_index+1"></t>
+                                </td>
+                                <td id="product_name">
+                                    <!-- <span t-field="line.name"/> -->
+
+                                    <span t-esc="product_descriptions[0]"/>
+
+                                    <t t-foreach="product_descriptions" t-as="description">
+                                        <t t-if="description_index > 0">
+                                            <div t-esc="description" style="font-size: 10px;"/>
+                                        </t>
+                                    </t>
+
+                                </td>
+                                <td class="text-end" id="quote_qty_td">
+                                    <div id="quote_qty">
+                                        <span t-field="line.product_uom_qty"/>
+                                        <!-- <span t-field="line.product_uom"/> -->
+                                    </div>
+                                </td>
+                                <td class="text-start" groups="uom.group_uom">
+                                  <span t-field="line.product_uom"/>
+                                </td>
+                                <td t-attf-class="text-end {{ 'd-none d-sm-table-cell' if report_type == 'html' else '' }}">
+                                    <span t-field="line.price_unit" t-options="{'widget': 'monetary', 'display_currency': sale_order.pricelist_id.currency_id}"/>
+                                    <!-- <div t-if="line.discount &gt;= 0" t-field="line.price_unit" t-att-style="line.discount and 'text-decoration: line-through' or None" t-att-class="(line.discount and 'text-danger' or '') + ' text-end'"/>
+                                    <div t-if="line.discount">
+                                        <t t-out="(1-line.discount / 100.0) * line.price_unit" t-options="{&quot;widget&quot;: &quot;float&quot;, &quot;decimal_precision&quot;: &quot;Product Price&quot;}"/>
+                                    </div> -->
+                                </td>
+                                <td t-if="display_discount" t-attf-class="text-end {{ 'd-none d-sm-table-cell' if report_type == 'html' else '' }}">
+                                    <t t-if="line.discount != 0.0">
+                                        <t t-esc="((line.discount % 1) and '%s' or '%d') % line.discount"/>
+                                        %
+                                    </t>
+                                </td>
+                                <td t-attf-class="text-end {{ 'd-none d-md-table-cell' if report_type == 'html' else '' }}" id="taxes" t-if="display_taxes">
+                                    <span t-out="', '.join(map(lambda x: (x.description or x.name), line.tax_id))"/>
+                                </td>
+                                <td t-if="not line.is_downpayment" class="text-end" id="subtotal">
+                                    <div t-esc="(line.product_uom_qty * line.price_unit)" t-options="{'widget': 'monetary', 'display_currency': sale_order.pricelist_id.currency_id}" t-att-style="line.discount and 'text-decoration: line-through' or None" t-att-class="line.discount and 'text-danger' or None"/>
+                                    <div t-if="line.discount">
+                                        <t t-esc="(((1-line.discount / 100.0) * line.price_unit) * line.product_uom_qty)" t-options="{'widget': 'monetary', 'display_currency': sale_order.pricelist_id.currency_id}"/>
+                                    </div>
+
+                                    <t t-if="line.recurring_invoice">
+                                        <div style="font-size: 10px;">Recurring</div>
+                                    </t>
+                                    <t t-else="">
+                                        <div style="font-size: 10px;">One-Time</div>
+                                    </t>
+                                </td>
+                            </t>
+                            <t t-if="line.display_type == 'line_section'">
+                                <t t-set="section_index" t-value="section_index+1"></t>
+                                <t t-set="lines_index" t-value="1"></t>
+                                <td colspan="99">
+                                    <span t-field="line.name"/>
+                                </td>
+                                <t t-set="current_section" t-value="line"/>
+                                <t t-set="current_subtotal" t-value="0"/>
+                            </t>
+                            <t t-if="line.display_type == 'line_note'">
+                                <td>
+
+                                </td>
+                                <td colspan="99">
+                                    <span t-field="line.name"/>
+                                </td>
+                            </t>
+                        </tr>
+
+                        <!-- <tr t-foreach="product_descriptions" t-as="description" t-if="not line.display_type">
+                          <t t-if="description_index > 0">
+                            <td>&amp;nbsp;</td>
+                            <td t-att-colspan="colspan" class="text-start">
+                              <span t-esc="description" style="font-size: 10px;"/>
+                            </td>
+                          </t>
+                        </tr> -->
+
+                        <tr t-if="current_section and (line_last or lines_to_report[line_index+1].display_type == 'line_section') and not line.is_downpayment" class="is-subtotal text-end">
+                            <td colspan="99">
+                                <strong class="mr16">Subtotal</strong>
+                                <span t-out="current_subtotal" t-options="{&quot;widget&quot;: &quot;monetary&quot;, &quot;display_currency&quot;: sale_order.currency_id}"/>
+                            </td>
+                        </tr>
+                    </t>
+                </tbody>
+            </table>
+        </xpath>
+    </template>
+
+    <template id="subscription_portal_sidebar" inherit_id="sale_subscription.subscription_portal_sidebar">
+        <!-- change to untaxed amount -->
+        <xpath expr="//span[@t-field='sale_order.amount_total']" position="attributes">
+            <attribute name="t-field">sale_order.amount_untaxed</attribute>
+        </xpath>
+        <!-- remove print button -->
+        <xpath expr="//a[@id='print_invoice_report']/.." position="attributes">
+            <attribute name="t-if">False</attribute>
+        </xpath>
+    </template>
+
+    <template id="document_tax_totals_template" inherit_id="account.document_tax_totals_template">
+        <!-- add strong to net amount -->
+        <xpath expr="//tr[hasclass('o_subtotal')]//span" position="replace">
+            <strong t-att-class="oe_subtotal_footer_separator" t-out="subtotal['formatted_amount']">27.00</strong>
+        </xpath>
+        <!-- remove strong from total label -->
+        <xpath expr="//tr[hasclass('o_total')]//strong" position="replace">
+            <span>Total</span>
+        </xpath>
+    </template>
+
+    <template id="sale_order_portal_content_inherit_sale_stock" inherit_id="sale_stock.sale_order_portal_content_inherit_sale_stock">
+        <!-- add ps-0 because odoo has missed it -->
+        <xpath expr="//tr[@t-if='sale_order.incoterm']/th" position="attributes">
+            <attribute name="class">ps-0 pb-0</attribute>
+        </xpath>
+    </template>
+
+    <template id="subscription_portal_content" inherit_id="sale_subscription.subscription_portal_content">
+        <tbody position="replace">
+            <tbody style="white-space:nowrap">
+                <tr t-if="sale_order._has_to_be_signed() or sale_order._has_to_be_paid()">
+                    <th class="ps-0 pb-0">Date:</th>
+                    <td class="w-100 pb-0 text-wrap"><span t-field="sale_order.date_order" t-options="{&quot;widget&quot;: &quot;date&quot;}"/></td>
+                </tr>
+                <tr t-if="sale_order._has_to_be_signed() or sale_order._has_to_be_paid()">
+                    <th class="ps-0 pb-0">Expiration Date:</th>
+                    <td class="w-100 pb-0 text-wrap"><span t-field="sale_order.validity_date" t-options="{&quot;widget&quot;: &quot;date&quot;}"/></td>
+                </tr>
+                <tr t-if="sale_order.plan_id">
+                    <th class="ps-0 pb-0">Recurring Plan:</th>
+                    <td class="w-100 pb-0 text-wrap"><span t-field="sale_order.sudo().plan_id.name"/></td>
+                    <td>
+                        <a role="button" class="link-primary" data-bs-toggle="modal" data-bs-target="#wc-modal-change-plan" href="#" t-if="sale_order.is_subscription and sale_order.plan_id.related_plan_id and sale_order._can_be_edited_on_portal()">
+                            (Change Plan)
+                        </a>
+                    </td>
+                </tr>
+                <tr t-if="sale_order.client_order_ref">
+                    <th class="ps-0 pb-0">Reference:</th>
+                    <td class="w-100 pb-0 text-wrap"><span t-field="sale_order.client_order_ref"/></td>
+                </tr>
+                <tr t-if="sale_order.start_date">
+                    <th class="ps-0 pb-0">Start Date:</th>
+                    <td class="w-100 pb-0"><span t-field="sale_order.start_date"/></td>
+                </tr>
+                <tr t-if="sale_order.end_date">
+                    <th class="ps-0 pb-0">End Date:</th>
+                    <td class="pb-0"><span t-field="sale_order.end_date"/></td>
+                </tr>
+                <tr t-if="sale_order.subscription_state == '3_progress'">
+                    <th class="ps-0 pb-0">Next Billing Date:</th>
+                    <td class="w-100 pb-0"><span t-field="sale_order.next_invoice_date"/></td>
+                </tr>
+                <tr t-if="'incoterm' in sale_order and sale_order.incoterm">
+                    <th class="ps-0 pb-0">Incoterms:</th>
+                    <td class="w-100 pb-0 text-wrap"><span t-field="sale_order.incoterm.code"/></td>
+                </tr>
+            </tbody>
+        </tbody>
+    </template>
+
+</odoo>

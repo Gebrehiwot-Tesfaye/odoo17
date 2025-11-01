@@ -1,0 +1,19 @@
+$o-color-palettes: map-merge($o-color-palettes,
+   (
+      'fastec': (
+        'o-color-1': #004184,
+        'o-color-2': #00A2D7,
+        'o-color-3': #DE7C00,
+        'o-color-4': #FFFFFF,
+        'o-color-5': #000000
+      ),
+   )
+);
+
+$o-selected-color-palettes-names: append($o-selected-color-palettes-names, 'fastec');
+
+$o-website-values-palettes: (
+   (
+      'color-palettes-name':              'fastec',
+   ),
+);

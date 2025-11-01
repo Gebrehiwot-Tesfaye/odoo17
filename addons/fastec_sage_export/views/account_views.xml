@@ -1,0 +1,22 @@
+<odoo>
+
+    <record id="view_payment_term_form" model="ir.ui.view">
+        <field name="name">account.payment.term.form</field>
+        <field name="model">account.payment.term</field>
+        <field name="inherit_id" ref="account.view_payment_term_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form[1]/sheet[1]/group[1]/field[@name='company_id']" position="after">
+                <field name="code"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="export_sage_action" model="ir.actions.act_window">
+        <field name="name">Sage export</field>
+        <field name="res_model">export.sage.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="export_sage_menu" name="Sage export" parent="account_reports.account_reports_audit_reports_menu" action="export_sage_action" sequence="300" />
+</odoo>

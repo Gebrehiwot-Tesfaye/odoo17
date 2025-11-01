@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+<template id="s_two_text_columns" name="Zwei Textspalten">
+    <section class="s_two_text_columns pt128 pb128">
+        <div class="container">
+            <h2 class="display-2 pb24">
+                <font class="">Warum Fastec?</font>
+            </h2>
+            <div class="row">
+                <!-- Linke Spalte -->
+                <div class="col-12 col-xl-6 mb-4 mb-xl-0">
+                    <p>
+                        Jeder MES Anbieter zeichnet sich durch individuelle Leistungen und Alleinstellungsmerkmale aus. FASTEC steht als Ihr Lösungspartner für eine ganzheitliche Zusammenarbeit und langfristige Partnerschaft: Wir begleiten und unterstützen Sie während des gesamten Projektes und darüber hinaus.
+                    </p>
+                </div>
+                <!-- Rechte Spalte -->
+                <div class="col-12 col-xl-6">
+                    <p>
+                        Wir passen unsere Lösungen auf Ihre individuelle Produktionsumgebung an. Unsere Systeme bauen aufeinander auf und sind vollständig ineinander integriert. Durch die Modularität und die stetige Weiterentwicklung können Sie jederzeit um diverse MES-Funktionen erweitern und somit Ihre Produktion vollständig digitalisieren.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+</template>
+</odoo>

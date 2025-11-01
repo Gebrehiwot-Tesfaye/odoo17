@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <template id="template_header_fastec"
+            inherit_id="website.layout"
+            name="FASTE Header Template"
+            priority="99">
+
+    <!-- Ersetzt kompletten Header -->
+    <xpath expr="//header" position="replace">
+      <header id="top" class="fastec-header">
+
+        <!-- 🔹 FASTEC Topbar -->
+        <div class="fastec-topbar d-none d-lg-flex justify-content-end align-items-center gap-4 py-2 px-5">
+          <a href="/kontakt" class="fastec-toplink">Kontakt</a>
+          <a href="/karriere" class="fastec-toplink">Karriere</a>
+
+          <!-- Sprache -->
+          <div class="fastec-lang dropdown">
+            <a href="#" class="fastec-toplink dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+              DE
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="/en">EN</a></li>
+            </ul>
+          </div>
+
+          <!-- Suche -->
+          <div class="fastec-search-wrapper">
+            <button type="button" class="fastec-toplink fastec-search-toggle" aria-label="Suche">
+              <i class="fa fa-search"></i>
+            </button>
+            <div class="fastec-searchbar d-none">
+              <form id="fastec-search-form">
+                <input type="text" name="search" placeholder="Suche..." />
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- 🔹 Hauptnavigation -->
+        <nav class="navbar navbar-expand-lg fastec-navbar">
+          <div id="o_main_nav" class="o_main_nav container d-flex justify-content-between align-items-center">
+
+            <!-- Logo -->
+            <div class="fastec-logo d-flex align-items-center">
+              <a href="/" class="d-flex align-items-center text-decoration-none">
+                <img src="/theme_fastec/static/src/img/logo.png" alt="FASTE Logo" class="me-2"/>
+                <span class="fastec-subtitle">Software for Production</span>
+              </a>
+            </div>
+
+            <!-- Navigation -->
+            <t t-call="website.navbar_nav">
+              <t t-set="_nav_class" t-valuef="fastec-nav-list nav"/>
+              <t t-foreach="website.menu_id.child_id" t-as="submenu">
+                <t t-call="website.submenu">
+                  <t t-set="item_class" t-valuef="nav-item"/>
+                  <t t-set="link_class" t-valuef="nav-link"/>
+                </t>
+              </t>
+            </t>
+
+            <!-- Rechte Seite -->
+            <ul class="navbar-nav fastec-nav-right d-flex align-items-center gap-3 flex-shrink-0">
+              <li class="nav-item">
+                <a href="/kontakt" class="nav-link fastec-contact-btn">Kontakt</a>
+              </li>
+              <li class="nav-item">
+                <a href="/karriere" class="nav-link fastec-career-btn">Karriere</a>
+              </li>
+              <!-- Sprache (Platzhalter von Odoo) -->
+              <t t-call="website.placeholder_header_language_selector"/>
+              <!-- Benutzer-Dropdown -->
+              <t t-call="portal.user_dropdown"/>
+            </ul>
+          </div>
+        </nav>
+
+        <!-- 🔹 Mobile Header -->
+        <t t-call="website.template_header_mobile"/>
+
+      </header>
+    </xpath>
+  </template>
+</odoo>

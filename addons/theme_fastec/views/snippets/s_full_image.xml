@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+<template id="s_full_image" name="Vollbild">
+    <section class="s_full_image">
+        <div class="container">
+            <img src="/theme_fastec/static/src/img/fastec_map.png"
+            alt="Full width image"
+                 class="img-fluid w-100"/>
+        </div>
+    </section>
+</template>
+</odoo>

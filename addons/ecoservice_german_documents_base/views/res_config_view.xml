@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+# Developed by ecoservice (Uwe Böttcher und Falk Neubert GbR).
+# See COPYRIGHT and LICENSE files at the root directory for full details.
+-->
+
+<odoo>
+
+  <!-- General Configuration -->
+  <record id="res_config_settings_view_form" model="ir.ui.view">
+    <field name="name">German Documents Configuration | Base</field>
+    <field name="model">res.config.settings</field>
+    <field name="priority" eval="80"/>
+    <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//form" position="inside">
+        <app name="ecoservice_german_documents"
+             data-string="German Documents"
+             string="German Documents"
+             data-key="ecoservice_german_documents_base"
+             groups="base.group_system">
+          <block title="General" name="gd_general_settings">
+            <setting id="report_table_position" string="Show line item number in printed documents">
+              <field name="report_table_position" class="oe_inline"/>
+            </setting>
+            <setting id="report_table_position_continuous" string="Share continuous line item numbers across all sections">
+              <field name="report_table_position_continuous" class="oe_inline"/>
+            </setting>
+          </block>
+          <block title="Standard Document Language" name="standard_document_language">
+            <setting id="standard_document_language">
+              <div class="content-group">
+                <div class="row mt16">
+                  <field name="standard_document_language"/>
+                </div>
+              </div>
+            </setting>
+          </block>
+          <block title="Text Template" name="text_template_settings">
+            <setting id="text_template_settings">
+                  <button name="change_default_text_template" string="Change Text Template" type="object" class="oe_link" icon="fa-arrow-right"/>
+            </setting>
+          </block>
+        </app>
+      </xpath>
+    </field>
+  </record>
+
+</odoo>

@@ -1,0 +1,6 @@
+<odoo>
+    <record id="fastec_tenants_edit" model="res.groups">
+        <field name="name">Tenants Edit</field>
+        <field name="category_id" ref="fastec_api_group.fastec"/>
+    </record>
+</odoo>

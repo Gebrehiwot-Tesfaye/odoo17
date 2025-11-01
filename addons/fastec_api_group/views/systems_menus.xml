@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem
+        id="systems_menu_root"
+        name="FASTEC Delivery Hub"
+        web_icon="fastec_api_group,static/description/menu.svg"
+        sequence="6"/>
+</odoo>

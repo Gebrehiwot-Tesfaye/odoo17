@@ -1,0 +1,56 @@
+<odoo>
+    <template id="s_testimonial" name="Testimonial Snippet">
+        <section class="o_s_testimonial o_colored_level pb128 pt128">
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <!-- Bild links -->
+                    <div class="col-lg-5 col-md-12">
+                        <img src="/theme_fastec/static/src/img/testimonial.jpg"
+                             alt="Kundenstimme" class="img-fluid"/>
+                    </div>
+
+                    <!-- Abstand nur Desktop -->
+                    <div class="col-lg-1 d-none d-lg-block"></div>
+
+                    <!-- Inhalt rechts -->
+                    <div class="col-lg-6 col-md-12 mt-4 mt-lg-0">
+                        <h2 class="display-2 pb48">
+                            <span class="">
+                                Das sagen Kunden zu unserer Hardware
+                            </span>
+                        </h2>
+
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-box mb-5">
+                            <p>
+                                “Yorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                Nunc vulputate libero et velit interdum, ac aliquet odio mattis.
+                                Class aptent taciti sociosqu ad litora torquent per conubia nostra,
+                                per inceptos himenaeos.”
+                            </p>
+                            <div class="text-end">
+                                <p class="mb-0 o_small"><strong>Max Mustermann</strong></p>
+                                <p class="mb-0 o_small">vulputate libero</p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-box">
+                            <p>
+                                “Vulputate libero et velit interdum, ac aliquet odio mattis.
+                                Class aptent taciti sociosqu ad litora torquent per conubia nostra,
+                                per inceptos himenaeos.”
+                            </p>
+                            <div class="text-end">
+                                <p class="mb-0 o_small"><strong>Max Mustermann</strong></p>
+                                <p class="mb-0 o_small">vulputate libero</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

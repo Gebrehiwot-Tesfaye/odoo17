@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="portal_fastec_contact" name="Company Infos">
+        <t t-call="portal.portal_layout">
+            <t t-set="no_breadcrumbs" t-value="true"/>
+
+            <h2>Firmeninformationen</h2>
+            <table class="table table-sm table-borderless">
+                <tr>
+                    <th>Name:</th>
+                    <td><t t-esc="commercial_partner.name"/></td>
+                </tr>
+                <tr>
+                    <th>Adresse:</th>
+                    <td>
+                        <t t-esc="commercial_partner.street"/><br/>
+                        <t t-esc="commercial_partner.zip"/> <t t-esc="commercial_partner.city"/>
+                    </td>
+                </tr>
+                <tr>
+                    <th>Land:</th>
+                    <td><t t-esc="commercial_partner.country_id.name"/></td>
+                </tr>
+                <tr>
+                    <th>Telefon:</th>
+                    <td><t t-esc="commercial_partner.phone"/></td>
+                </tr>
+                <tr>
+                    <th>Email:</th>
+                    <td><t t-esc="commercial_partner.email"/></td>
+                </tr>
+                <tr>
+                    <th>Primärer Ansprechpartner:</th>
+                    <td><t t-esc="commercial_partner.primary_contact.name"/></td>
+                </tr>
+                <!-- Weitere Felder nach Bedarf -->
+            </table>
+
+            <h3>Ansprechpartner</h3>
+            <div style="max-height: 500px; overflow-y: auto; border: 1px solid #ccc; border-radius: 4px;">
+                <table class="table table-hover mb-0">
+                    <thead class="thead-light sticky-top bg-light">
+                        <tr>
+                            <th>Name</th>
+                            <th>Position</th>
+                            <th>Telefon</th>
+                            <th>Email</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <t t-foreach="contacts" t-as="contact">
+                            <tr>
+                                <form method="post" action="/contacts/save" class="form">
+                                    <input type="hidden" name="id" t-att-value="contact.id"/>
+                                    <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                                    <td><input type="text" name="name" class="form-control" t-att-value="contact.name"/></td>
+                                    <td><input type="text" name="function" class="form-control" t-att-value="contact.function"/></td>
+                                    <td><input type="text" name="phone" class="form-control" t-att-value="contact.phone"/></td>
+                                    <td><input type="email" name="email" class="form-control" t-att-value="contact.email"/></td>
+                                    <td><button type="submit" class="btn btn-primary">Speichern</button></td>
+                                </form>
+                            </tr>
+                        </t>
+                    </tbody>
+                </table>
+            </div>
+        </t>
+    </template>
+</odoo>

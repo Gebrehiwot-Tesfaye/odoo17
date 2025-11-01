@@ -1,0 +1,67 @@
+<odoo>
+    <!-- Dein Snippet -->
+    <template id="s_product_card_fastec" name="Product Card">
+      <section class="s_product_card pt32 pb32 o_colored_level o_mail_wrapper o_mail_regular o_mail_snippet_general" data-vcss="001">
+        <div class="container">
+          <div class="row d-flex align-items-stretch">
+            <div class="col-lg-6 s_col_no_bgcolor pt16 pb16 card-wrapper">
+              <div class="card h-100 custom-card">
+                <div class="card-body">
+                  <!-- Titel -->
+                  <h3 class="card-title mb-3">Produkttitel</h3>
+              
+                  <!-- Platzhalter-Text -->
+                  <p class="card-subtitle mb-4"><strong>Borem ipsum dolor sit amet.</strong></p>
+              
+                  <!-- Bild -->
+                  <img class="card-img o_editable_media mb-3"
+                       src="/theme_fastec/static/src/img/product.png"
+                       alt="Produktbild"/>
+              
+                  <!-- Extra Text (nur bei expand sichtbar) -->
+                  <div class="card-extra-text">
+                    <p>Extra Info für diese Card.</p>
+                  </div>
+              
+                  <!-- Button unten rechts -->
+                  <div class="text-end">
+                    <a href="#" class="btn btn-primary toggle-card">Mehr erfahren</a>
+                  </div>
+                </div>
+              </div>
+                         
+            </div>
+  
+            <div class="col-lg-6 s_col_no_bgcolor pt16 pb16 card-wrapper">
+              <div class="card h-100 custom-card">
+                <div class="card-body">
+                  <!-- Titel -->
+                  <h3 class="card-title mb-3">Produkttitel</h3>
+              
+                  <!-- Platzhalter-Text -->
+                  <p class="card-subtitle mb-4"><strong>Borem ipsum dolor sit amet.</strong></p>
+              
+                  <!-- Bild -->
+                  <img class="card-img o_editable_media mb-3"
+                       src="/theme_fastec/static/src/img/product.png"
+                       alt="Produktbild"/>
+              
+                  <!-- Extra Text (nur bei expand sichtbar) -->
+                  <div class="card-extra-text">
+                    <p>Extra Info für diese Card.</p>
+                  </div>
+              
+                  <!-- Button unten rechts -->
+                  <div class="text-end">
+                    <a href="#" class="btn btn-primary toggle-card">Mehr erfahren</a>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </section>
+    </template>
+  </odoo>
+  

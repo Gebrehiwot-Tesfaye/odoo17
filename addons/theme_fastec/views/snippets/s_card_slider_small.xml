@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <template id="s_card_slider_small" name="Card Slider Small">
+    <section class="s_card_slider pt32 pb32 o_colored_level">
+        <div class="container position-relative">
+      
+          <h2 class="text-center pb24 o_default_snippet_text">
+            Das zeichnet uns aus
+          </h2>
+      
+          <div class="row align-items-center">
+      
+            <!-- Prev Button -->
+            <div class="col-1 d-flex justify-content-center o_we_no_overlay" style="z-index: 100 !important;">
+              <button class="slider-prev btn border-0 bg-transparent p-0">
+                <img src="/theme_fastec/static/src/img/prev.svg" alt="Prev" class="slider-icon" loading="lazy"/>
+              </button>
+            </div>
+      
+            <!-- Slider Cards -->
+            <div class="col-10 position-relative">
+              <div class="row slider-wrapper d-flex flex-nowrap oe_structure" data-index="0">
+      
+                <!-- Card 1 -->
+                <div class="slider-card col-3 p-3">
+                  <div class="card h-100 shadow-sm">
+                    <div class="card-body text-start p-0 d-flex flex-column justify-content-center">
+                      <img src="/theme_fastec/static/src/img/waben.svg" alt="Icon" class="mb16"/>
+                      <p class="mb-0 o_default_snippet_text">Rorem ipsum dolor sit amet</p>
+                    </div>
+                  </div>
+                </div>
+      
+                <!-- Card 2 -->
+                <div class="slider-card col-3 p-3">
+                  <div class="card h-100 shadow-sm">
+                    <div class="card-body text-start p-0 d-flex flex-column justify-content-center">
+                      <img src="/theme_fastec/static/src/img/waben.svg" alt="Icon" class="mb16"/>
+                      <p class="mb-0 o_default_snippet_text">Rorem ipsum dolor sit amet</p>
+                    </div>
+                  </div>
+                </div>
+      
+                <!-- Card 3 -->
+                <div class="slider-card col-3 p-3">
+                  <div class="card h-100 shadow-sm">
+                    <div class="card-body text-start p-0 d-flex flex-column justify-content-center">
+                      <img src="/theme_fastec/static/src/img/waben.svg" alt="Icon" class="mb16"/>
+                      <p class="mb-0 o_default_snippet_text">Rorem ipsum dolor sit amet</p>
+                    </div>
+                  </div>
+                </div>
+      
+              </div>
+      
+              <!-- Pagination -->
+              <div class="slider-pagination text-center mt16 o_we_no_overlay"></div>
+            </div>
+      
+            <!-- Next Button -->
+            <div class="col-1 d-flex justify-content-center o_we_no_overlay" style="z-index: 100 !important;">
+              <button class="slider-next btn border-0 bg-transparent p-0">
+                <img src="/theme_fastec/static/src/img/next.svg" alt="Next" class="slider-icon" loading="lazy"/>
+              </button>
+            </div>
+      
+          </div>
+        </div>
+      </section>
+      
+  </template>
+</odoo>

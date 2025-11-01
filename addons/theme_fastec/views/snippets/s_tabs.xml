@@ -1,0 +1,343 @@
+<odoo>
+    <template id="s_tabs" name="Tabs">
+        <section class="s_tabs pt128 pb128" data-vcss="001">
+            <div class="container">
+                <h2 class="display-2 mb-16">
+                    <font class="">Die Vorteile der Digitalisierung Ihrer Produktion</font>
+                </h2>
+                <div class="s_tabs_main">
+                    <div class="s_tabs_nav mb-3">
+                        <div class="s_tabs_scroller">
+                        <ul class="nav nav-pills d-flex flex-nowrap flex-md-wrap" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" id="nav_tabs_link_1" data-bs-toggle="tab"
+                                    href="#nav_tabs_content_1" role="tab"
+                                    aria-controls="nav_tabs_content_1" aria-selected="true">Produktionsmitarbeitende</a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link" id="nav_tabs_link_2" data-bs-toggle="tab"
+                                    href="#nav_tabs_content_2" role="tab"
+                                    aria-controls="nav_tabs_content_2" aria-selected="false">IT</a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link" id="nav_tabs_link_3" data-bs-toggle="tab"
+                                    href="#nav_tabs_content_3" role="tab"
+                                    aria-controls="nav_tabs_content_3" aria-selected="false">Geschäftsführung</a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link" id="nav_tabs_link_4" data-bs-toggle="tab"
+                                    href="#nav_tabs_content_4" role="tab"
+                                    aria-controls="nav_tabs_content_4" aria-selected="false">Betriebs- und Produktionsleitung</a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link" id="nav_tabs_link_5" data-bs-toggle="tab"
+                                    href="#nav_tabs_content_5" role="tab"
+                                    aria-controls="nav_tabs_content_5" aria-selected="false">Controlling</a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link" id="nav_tabs_link_6" data-bs-toggle="tab"
+                                    href="#nav_tabs_content_6" role="tab"
+                                    aria-controls="nav_tabs_content_6" aria-selected="false">Techniker / Technische Leitung</a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link" id="nav_tabs_link_7" data-bs-toggle="tab"
+                                    href="#nav_tabs_content_7" role="tab"
+                                    aria-controls="nav_tabs_content_7" aria-selected="false">Prüfer / QS-Leiter</a>
+                            </li>
+                        </ul>
+                        </div>
+                    </div>
+                    <div class="s_tabs_content tab-content">
+                        <div class="tab-pane fade show active" id="nav_tabs_content_1"
+                            role="tabpanel" aria-labelledby="nav_tabs_link_1">
+                            <div class="oe_structure oe_empty">
+                                <section class="s_text_block">
+                                    <div class="container s_allow_columns">
+                                        <div class="row align-center">
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <img
+                                                    src="/theme_fastec/static/src/img/fastec_employee.jpg"
+                                                    class="img img-fluid mx-auto" alt="" />
+                                            </div>
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <p>
+                                                    <strong>Unsere MES-Software schafft eine
+                                                        papierlose
+                                                        Fertigung, Transparenz und liefert
+                                                        unterstützende Informationen.</strong>
+                                                </p>
+                                                <br />
+                                                <ul>
+                                                    <li>Entlastung bei der Dokumentation</li>
+                                                    <li>Automatisierte Prozesse bei Störungen</li>
+                                                    <li>Weniger Stress durch strukturierte Abläufe</li>
+                                                    <li>Transparenz über den eigenen Leistungsstand</li>
+                                                    <li>Schnelle Reaktionen bei Störungen und
+                                                        Hilfestellungen</li>
+                                                    <li>Intuitive Bedienoberflächen – leicht zu
+                                                        verstehen und schnell zu erlernen</li>
+                                                    <li>Klare Anweisungen und Informationen direkt
+                                                        am
+                                                        Terminal (z. B. Arbeitspläne, Stückzahlen,
+                                                        Prüfhinweise)</li>
+                                                    <li>Schnelle Rückmeldung von Störungen oder
+                                                        Stillständen per Knopfdruck</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="nav_tabs_content_2"
+                            role="tabpanel" aria-labelledby="nav_tabs_link_2">
+                            <div class="oe_structure oe_empty">
+                                <section class="s_text_block">
+                                    <div class="container s_allow_columns">
+                                        <div class="row align-center">
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <img
+                                                    src="/theme_fastec/static/src/img/fastec_employee.jpg"
+                                                    class="img img-fluid mx-auto" alt="" />
+                                            </div>
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <p>
+                                                    <strong>Unsere MES-Software schafft eine
+                                                        papierlose
+                                                        Fertigung, Transparenz und liefert
+                                                        unterstützende Informationen.</strong>
+                                                </p>
+                                                <br />
+                                                <ul>
+                                                    <li>Entlastung bei der Dokumentation</li>
+                                                    <li>Automatisierte Prozesse bei Störungen</li>
+                                                    <li>Weniger Stress durch strukturierte Abläufe</li>
+                                                    <li>Transparenz über den eigenen Leistungsstand</li>
+                                                    <li>Schnelle Reaktionen bei Störungen und
+                                                        Hilfestellungen</li>
+                                                    <li>Intuitive Bedienoberflächen – leicht zu
+                                                        verstehen und schnell zu erlernen</li>
+                                                    <li>Klare Anweisungen und Informationen direkt
+                                                        am
+                                                        Terminal (z. B. Arbeitspläne, Stückzahlen,
+                                                        Prüfhinweise)</li>
+                                                    <li>Schnelle Rückmeldung von Störungen oder
+                                                        Stillständen per Knopfdruck</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="nav_tabs_content_3"
+                            role="tabpanel" aria-labelledby="nav_tabs_link_3">
+                            <div class="oe_structure oe_empty">
+                                <section class="s_text_block">
+                                    <div class="container s_allow_columns">
+                                        <div class="row align-center">
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <img
+                                                    src="/theme_fastec/static/src/img/fastec_employee.jpg"
+                                                    class="img img-fluid mx-auto" alt="" />
+                                            </div>
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <p>
+                                                    <strong>Unsere MES-Software schafft eine
+                                                        papierlose
+                                                        Fertigung, Transparenz und liefert
+                                                        unterstützende Informationen.</strong>
+                                                </p>
+                                                <br />
+                                                <ul>
+                                                    <li>Entlastung bei der Dokumentation</li>
+                                                    <li>Automatisierte Prozesse bei Störungen</li>
+                                                    <li>Weniger Stress durch strukturierte Abläufe</li>
+                                                    <li>Transparenz über den eigenen Leistungsstand</li>
+                                                    <li>Schnelle Reaktionen bei Störungen und
+                                                        Hilfestellungen</li>
+                                                    <li>Intuitive Bedienoberflächen – leicht zu
+                                                        verstehen und schnell zu erlernen</li>
+                                                    <li>Klare Anweisungen und Informationen direkt
+                                                        am
+                                                        Terminal (z. B. Arbeitspläne, Stückzahlen,
+                                                        Prüfhinweise)</li>
+                                                    <li>Schnelle Rückmeldung von Störungen oder
+                                                        Stillständen per Knopfdruck</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="nav_tabs_content_4"
+                            role="tabpanel" aria-labelledby="nav_tabs_link_4">
+                            <div class="oe_structure oe_empty">
+                                <section class="s_text_block">
+                                    <div class="container s_allow_columns">
+                                        <div class="row align-center">
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <img
+                                                    src="/theme_fastec/static/src/img/fastec_employee.jpg"
+                                                    class="img img-fluid mx-auto" alt="" />
+                                            </div>
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <p>
+                                                    <strong>Unsere MES-Software schafft eine
+                                                        papierlose
+                                                        Fertigung, Transparenz und liefert
+                                                        unterstützende Informationen.</strong>
+                                                </p>
+                                                <br />
+                                                <ul>
+                                                    <li>Entlastung bei der Dokumentation</li>
+                                                    <li>Automatisierte Prozesse bei Störungen</li>
+                                                    <li>Weniger Stress durch strukturierte Abläufe</li>
+                                                    <li>Transparenz über den eigenen Leistungsstand</li>
+                                                    <li>Schnelle Reaktionen bei Störungen und
+                                                        Hilfestellungen</li>
+                                                    <li>Intuitive Bedienoberflächen – leicht zu
+                                                        verstehen und schnell zu erlernen</li>
+                                                    <li>Klare Anweisungen und Informationen direkt
+                                                        am
+                                                        Terminal (z. B. Arbeitspläne, Stückzahlen,
+                                                        Prüfhinweise)</li>
+                                                    <li>Schnelle Rückmeldung von Störungen oder
+                                                        Stillständen per Knopfdruck</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="nav_tabs_content_5"
+                            role="tabpanel" aria-labelledby="nav_tabs_link_5">
+                            <div class="oe_structure oe_empty">
+                                <section class="s_text_block">
+                                    <div class="container s_allow_columns">
+                                        <div class="row align-center">
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <img
+                                                    src="/theme_fastec/static/src/img/fastec_employee.jpg"
+                                                    class="img img-fluid mx-auto" alt="" />
+                                            </div>
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <p>
+                                                    <strong>Unsere MES-Software schafft eine
+                                                        papierlose
+                                                        Fertigung, Transparenz und liefert
+                                                        unterstützende Informationen.</strong>
+                                                </p>
+                                                <br />
+                                                <ul>
+                                                    <li>Entlastung bei der Dokumentation</li>
+                                                    <li>Automatisierte Prozesse bei Störungen</li>
+                                                    <li>Weniger Stress durch strukturierte Abläufe</li>
+                                                    <li>Transparenz über den eigenen Leistungsstand</li>
+                                                    <li>Schnelle Reaktionen bei Störungen und
+                                                        Hilfestellungen</li>
+                                                    <li>Intuitive Bedienoberflächen – leicht zu
+                                                        verstehen und schnell zu erlernen</li>
+                                                    <li>Klare Anweisungen und Informationen direkt
+                                                        am
+                                                        Terminal (z. B. Arbeitspläne, Stückzahlen,
+                                                        Prüfhinweise)</li>
+                                                    <li>Schnelle Rückmeldung von Störungen oder
+                                                        Stillständen per Knopfdruck</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="nav_tabs_content_6"
+                            role="tabpanel" aria-labelledby="nav_tabs_link_6">
+                            <div class="oe_structure oe_empty">
+                                <section class="s_text_block">
+                                    <div class="container s_allow_columns">
+                                        <div class="row align-center">
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <img
+                                                    src="/theme_fastec/static/src/img/fastec_employee.jpg"
+                                                    class="img img-fluid mx-auto" alt="" />
+                                            </div>
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <p>
+                                                    <strong>Unsere MES-Software schafft eine
+                                                        papierlose
+                                                        Fertigung, Transparenz und liefert
+                                                        unterstützende Informationen.</strong>
+                                                </p>
+                                                <br />
+                                                <ul>
+                                                    <li>Entlastung bei der Dokumentation</li>
+                                                    <li>Automatisierte Prozesse bei Störungen</li>
+                                                    <li>Weniger Stress durch strukturierte Abläufe</li>
+                                                    <li>Transparenz über den eigenen Leistungsstand</li>
+                                                    <li>Schnelle Reaktionen bei Störungen und
+                                                        Hilfestellungen</li>
+                                                    <li>Intuitive Bedienoberflächen – leicht zu
+                                                        verstehen und schnell zu erlernen</li>
+                                                    <li>Klare Anweisungen und Informationen direkt
+                                                        am
+                                                        Terminal (z. B. Arbeitspläne, Stückzahlen,
+                                                        Prüfhinweise)</li>
+                                                    <li>Schnelle Rückmeldung von Störungen oder
+                                                        Stillständen per Knopfdruck</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="nav_tabs_content_7"
+                            role="tabpanel" aria-labelledby="nav_tabs_link_7">
+                            <div class="oe_structure oe_empty">
+                                <section class="s_text_block">
+                                    <div class="container s_allow_columns">
+                                        <div class="row align-center">
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <img
+                                                    src="/theme_fastec/static/src/img/fastec_employee.jpg"
+                                                    class="img img-fluid mx-auto" alt="" />
+                                            </div>
+                                            <div class="col-lg-6 pt16 pb16 oe_structure">
+                                                <p>
+                                                    <strong>Unsere MES-Software schafft eine
+                                                        papierlose
+                                                        Fertigung, Transparenz und liefert
+                                                        unterstützende Informationen.</strong>
+                                                </p>
+                                                <br />
+                                                <ul>
+                                                    <li>Entlastung bei der Dokumentation</li>
+                                                    <li>Automatisierte Prozesse bei Störungen</li>
+                                                    <li>Weniger Stress durch strukturierte Abläufe</li>
+                                                    <li>Transparenz über den eigenen Leistungsstand</li>
+                                                    <li>Schnelle Reaktionen bei Störungen und
+                                                        Hilfestellungen</li>
+                                                    <li>Intuitive Bedienoberflächen – leicht zu
+                                                        verstehen und schnell zu erlernen</li>
+                                                    <li>Klare Anweisungen und Informationen direkt
+                                                        am
+                                                        Terminal (z. B. Arbeitspläne, Stückzahlen,
+                                                        Prüfhinweise)</li>
+                                                    <li>Schnelle Rückmeldung von Störungen oder
+                                                        Stillständen per Knopfdruck</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

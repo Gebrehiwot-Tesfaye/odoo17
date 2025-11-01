@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="systems_system_menu" name="Systems" parent="fastec_api_group.systems_menu_root" action="systems_action"/>
+</odoo>

@@ -1,0 +1,6 @@
+/pgdata/
+
+/erpdata/
+
+erpdata/filestore/starcomunity/
+*.pyc

@@ -1,0 +1,12 @@
+<odoo>
+    <record id="fastec_access_logs_category" model="ir.module.category">
+        <field name="name">FASTEC / Access Logs</field>
+        <field name="visible" eval="True"/>
+        <field name="sequence">1010</field>
+    </record>
+
+    <record id="fastec_access_logs_edit" model="res.groups">
+        <field name="name">Remote Access Logs Edit</field>
+        <field name="category_id" ref="fastec_systems.systems"/>
+    </record>
+</odoo>

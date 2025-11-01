@@ -1,0 +1,413 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ecoservice_german_documents_invoice
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e-20250918\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-16 12:50+0000\n"
+"PO-Revision-Date: 2025-10-16 12:50+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_table_base_invoice
+msgid "&amp;nbsp;"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.actions.report,print_report_name:ecoservice_german_documents_invoice.report_invoice_without_logo
+#: model:ir.actions.report,print_report_name:ecoservice_german_documents_invoice.report_invoice_without_payment_without_logo
+msgid "'Invoice'"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_document
+msgid "- Installment of"
+msgstr "- Ratenzahlung von"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_document
+msgid "2024-01-01"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_document
+msgid "30.00"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_document
+msgid "31.05"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference_table
+msgid "<span class=\"no-wrap\">Ihre UStIDNr</span>"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_document
+msgid "<span> due on </span>"
+msgstr "<span> fällig am </span>"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference_table
+msgid "<span>Bezug</span>"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference_table
+msgid "<span>Ihr Beleg</span>"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference_table
+msgid "<span>LieferantenNr</span>"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference_table
+msgid "<span>Lieferbedingung</span>"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference_table
+msgid "<span>Liefertermin</span>"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.lot_and_serialnumbers_template
+msgid "<span>Product</span>"
+msgstr "<span>Produkt</span>"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.lot_and_serialnumbers_template
+msgid "<span>SN/LN</span>"
+msgstr "<span>Chargen-/Seriennummer</span>"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference_table
+msgid "<span>Unsere UStIDNr</span>"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_document
+msgid ""
+"<strong class=\"text-center\">Scan me with your banking app.</strong>\n"
+"              <br/>\n"
+"              <br/>"
+msgstr ""
+"<strong class=\"text-center\">Scannen Sie mich mit Ihrer Banking-App.</strong>\n"
+"            <br/>\n"
+"            <br/>"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_table_base_invoice
+msgid "<strong>Subtotal</strong>"
+msgstr "<strong class=\"mr16\">Zwischensumme</strong>"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference
+msgid "Auftragsnummer"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference
+msgid "Bearbeiter"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference
+msgid "Belegnummer"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference
+msgid "Bitte bei allen Rückfragen angeben!"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model,name:ecoservice_german_documents_invoice.model_res_company
+msgid "Companies"
+msgstr "Unternehmen"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model,name:ecoservice_german_documents_invoice.model_res_config_settings
+msgid "Config Settings"
+msgstr "Konfigurationseinstellungen"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_translator_invoice
+msgid "Credit note"
+msgstr "Gutschrift"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_bank_statement_line__account_refund_bottom
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_move__account_refund_bottom
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_payment__account_refund_bottom
+msgid "Credit note (Bottom)"
+msgstr "Rechnungskorrektur (Unten)"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_translator_invoice_duplicate
+msgid "Credit note (Duplicate)"
+msgstr "Gutschrift (Duplikat)"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_bank_statement_line__account_refund
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_move__account_refund
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_payment__account_refund
+msgid "Credit note (Top)"
+msgstr "Rechnungskorrektur (Oben)"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference_customer_shipping_vat
+msgid "Customer No."
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference_customer_shipping_vat
+msgid "Customer VAT-ID"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference
+msgid "Datum"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_res_company__delivery_address
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_res_config_settings__delivery_address
+msgid "Delivery Address "
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_document
+msgid "Delivery date corresponds to"
+msgstr "Lieferdatum entspricht"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_document
+msgid "Delivery date corresponds to invoice date."
+msgstr "Lieferdatum entspricht Rechnungsdatum."
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_table_base_invoice
+msgid "Discount"
+msgstr "Rabatt"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_translator_invoice
+msgid "Down payment invoice"
+msgstr "Anzahlungsrechnung"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_translator_invoice_duplicate
+msgid "Down payment invoice (Duplicate)"
+msgstr "Anzahlungsrechnung (Duplikat)"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.actions.report,name:ecoservice_german_documents_invoice.report_invoice_duplicate_report
+msgid "Duplicate"
+msgstr "Duplikat"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.actions.report,name:ecoservice_german_documents_invoice.report_invoice_duplicate_without_logo
+msgid "Duplicate Letter Paper"
+msgstr "Duplikat (Briefpapier)"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model.fields,help:ecoservice_german_documents_invoice.field_account_bank_statement_line__amount_by_group
+#: model:ir.model.fields,help:ecoservice_german_documents_invoice.field_account_move__amount_by_group
+#: model:ir.model.fields,help:ecoservice_german_documents_invoice.field_account_payment__amount_by_group
+msgid "Edit Tax amounts if you encounter rounding issues."
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#. odoo-python
+#: code:addons/ecoservice_german_documents_invoice/models/account/move.py:0
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_translator_invoice
+#, python-format
+msgid "Invoice"
+msgstr "Rechnung"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_bank_statement_line__account_invoice_bottom
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_move__account_invoice_bottom
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_payment__account_invoice_bottom
+#: model:text.template.config,name:ecoservice_german_documents_invoice.account_invoice_text_bottom
+msgid "Invoice (Bottom)"
+msgstr "Rechnung (Unten)"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_translator_invoice_duplicate
+msgid "Invoice (Duplicate)"
+msgstr "Rechnung (Duplikat)"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_bank_statement_line__account_invoice
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_move__account_invoice
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_payment__account_invoice
+#: model:text.template.config,name:ecoservice_german_documents_invoice.account_invoice_text
+msgid "Invoice (Top)"
+msgstr "Rechnung (Oben)"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.actions.report,name:ecoservice_german_documents_invoice.report_invoice_without_logo
+msgid "Invoice Letter Paper"
+msgstr "Rechnung (Briefpapier)"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.actions.report,name:ecoservice_german_documents_invoice.report_invoice_without_payment_without_logo
+msgid "Invoice without Payment Letter Paper"
+msgstr "Rechnung ohne Zahlung (Briefpapier)"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model,name:ecoservice_german_documents_invoice.model_account_move
+msgid "Journal Entry"
+msgstr "Journalbuchung"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model,name:ecoservice_german_documents_invoice.model_account_move_line
+msgid "Journal Item"
+msgstr "Buchungszeile"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.letterhead_reference
+msgid "Kundennummer"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_bank_statement_line__lang
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_move__lang
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_payment__lang
+msgid "Language"
+msgstr "Sprache"
+
+#. module: ecoservice_german_documents_invoice
+#. odoo-python
+#: code:addons/ecoservice_german_documents_invoice/models/account/move.py:0
+#, python-format
+msgid "Only invoices could be printed."
+msgstr "Es können nur Rechnungen gedruckt werden."
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_document
+msgid "Please use the following communication for your payment :"
+msgstr "Bitte diese Zahlungsreferenz bei der Kommunikation immer angeben :"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_table_base_invoice
+msgid "Pos."
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.res_config_settings_inherit_gd_invoice
+msgid "Print delivery addresses on Invoice"
+msgstr "Anzeigen von der Lieferadresse auf der Rechnung"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_table_base_invoice
+msgid "Product"
+msgstr "Produkt"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.lot_and_serialnumbers_template
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_table_base_invoice
+msgid "Quantity"
+msgstr "Menge"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.invoice_letterhead_reference_case
+msgid "Reference:"
+msgstr "Referenz:"
+
+#. module: ecoservice_german_documents_invoice
+#. odoo-python
+#: code:addons/ecoservice_german_documents_invoice/models/account/move.py:0
+#, python-format
+msgid "Refund"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model:text.template.config,name:ecoservice_german_documents_invoice.account_refund_text_bottom
+msgid "Refund (Bottom)"
+msgstr "Rechnungskorrektur (Unten)"
+
+#. module: ecoservice_german_documents_invoice
+#: model:text.template.config,name:ecoservice_german_documents_invoice.account_refund_text
+msgid "Refund (Top)"
+msgstr "Rechnungskorrektur (Oben)"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_move__report_compute_date
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_move_line__report_compute_date
+msgid "Report Compute Date"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_move__report_line_index
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_move_line__report_line_index
+msgid "Report Line Index"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_document
+msgid "Shipping address:"
+msgstr "Lieferadresse:"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.invoice_letterhead_reference_case
+msgid "Source Document:"
+msgstr "Referenzbeleg:"
+
+#. module: ecoservice_german_documents_invoice
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_bank_statement_line__amount_by_group
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_move__amount_by_group
+#: model:ir.model.fields,field_description:ecoservice_german_documents_invoice.field_account_payment__amount_by_group
+msgid "Tax amount by group"
+msgstr ""
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_table_base_invoice
+msgid "Taxes"
+msgstr "Steuern"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.invoice_form_inherited_text_template
+msgid "Text Template"
+msgstr "Textvorlage"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_table_base_invoice
+msgid "Total Price"
+msgstr "Gesamtpreis"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_duplicate_template_without_logo
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_template_without_logo
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_template_without_payment_without_logo
+msgid "True"
+msgstr "Wahr"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_table_base_invoice
+msgid "Unit Price"
+msgstr "Einzelpreis"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.lot_and_serialnumbers_template
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_table_base_invoice
+msgid "UoM"
+msgstr "Einheit"
+
+#. module: ecoservice_german_documents_invoice
+#: model_terms:ir.ui.view,arch_db:ecoservice_german_documents_invoice.report_invoice_document
+msgid "due if paid before"
+msgstr "fällig bei Zahlung vor"

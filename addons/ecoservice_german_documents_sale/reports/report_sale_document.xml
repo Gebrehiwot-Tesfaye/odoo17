@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+# Developed by ecoservice (Uwe Böttcher und Falk Neubert GbR).
+# See COPYRIGHT and LICENSE files at the root directory for full details.
+-->
+
+<odoo>
+
+  <template id="report_sale_document">
+
+      <t t-call="web.basic_layout" t-if="o.print_index_pages">
+
+          <div class="header" style="display: none;"/>
+
+          <div style="page-break-after: always; padding-top: 610px;">
+
+              <div style="background-color: #fff; width: 100%; height: 120px; text-align: center; display: table; font-size: 1.4rem; margin-left: -20px;">
+
+                  <div style="display: table-cell; vertical-align: middle;">
+                      <t t-if="o.partner_id.commercial_partner_id.image_1920">
+                          <img t-att-src="image_data_uri(o.partner_id.commercial_partner_id.image_1920)" style="max-height: 130px; max-width: 80%;"/>
+                      </t>
+                      <t t-else="">
+                          <br/>
+                          <strong t-out="o.partner_id.commercial_partner_id.name"/>
+                      </t>
+                  </div>
+
+              </div>
+
+          </div>
+
+          <div style="page-break-after: always; padding-top: 140px; font-size: 0.9rem;">
+
+              <div style="background-color: #fff; margin: 0 auto; width: 85%; height: 425px; overflow: hidden;">
+                  <t t-esc="o.sale_index"/>
+              </div>
+
+              <div style="background-color: #fff; margin: 0 auto; width: 85%; height: 165px;">
+                  <div style="width: 25%; height: 100%; float: left; background-color: #fff;">
+                      <img t-att-src="image_data_uri(o.user_id.employee_id.avatar_512)" style="height: 85px; width: 85px; margin-top: 15px;" class="rounded-circle shadow-sm"/>
+                  </div>
+                  <div style="width: 75%; height: 100%; float: left; background-color: #fff; padding: 15px;">
+                      <div t-out="o.user_id.name"/>
+                      <div style="font-size: 0.7rem;" t-out="o.user_id.employee_id.job_title"/>
+                      <div style="margin-top: 15px;" t-out="'quote' in o.user_id.employee_id and o.user_id.employee_id.quote"/>
+                  </div>
+              </div>
+
+          </div>
+
+          <div class="footer" style="display: none;"/>
+
+      </t>
+
+    <t t-call="web.external_layout">
+      <div class="page">
+
+        <!-- Letterhead -->
+        <div class="row address_row">
+          <div class="col-6">
+            <t t-call="ecoservice_german_documents_base.letterhead_sender_address"/>
+            <t t-call="ecoservice_german_documents_base.letterhead_receiver_address"/>
+          </div>
+          <div class="col-6">
+            <t t-call="ecoservice_german_documents_sale.letterhead_reference"/>
+          </div>
+        </div>
+
+        <div id="custom_title"
+             t-if="'sale_order_title' in o and o.sale_order_title">
+          <h1 style="font-size: 14pt; font-weight: bold;">
+            <span t-field="o.sale_order_title" name="sale_title"/>
+          </h1>
+        </div>
+
+        <!-- Salutation & Introduction -->
+        <div id="letterhead_introduction" class="row mt16">
+          <div t-if="doc_text" class="col-12" align="left">
+            <!-- <t t-call="ecoservice_german_documents_base.letter_salutation"/> -->
+            <div style="margin-top:5px;">
+              <!-- Render the HTML fields as a mako template to evaluate variables -->
+              <t t-raw="o.env['mail.template']._render_template(doc_text, o._name, o.ids)[o.id]"/>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tables -->
+        <div class="row">
+          <div class="col-12">
+            <t t-call="ecoservice_german_documents_sale.report_table_base_sale"/>
+          </div>
+        </div>
+
+        <!-- Summary of all tables -->
+        <div id="tables_summary" class="row mb32">
+          <t t-call="ecoservice_german_documents_base.final_amount_template"/>
+        </div>
+
+        <!--Suggested Products-->
+        <div id="suggested_products"
+             t-if="'sale_order_option_ids' in o and o.sale_order_option_ids and o.state in ['draft', 'sent']"
+             class="row mt16 mb32">
+          <div class="col-12" style="page-break-inside: avoid;">
+            <t t-call="ecoservice_german_documents_sale.report_saleorder_suggested_products"/>
+          </div>
+        </div>
+
+        <div id="custom_title" class="row" style="page-break-before: always;">
+            <div class="col">
+                <h1 style="font-size: 14pt; font-weight: bold;">General information</h1>
+            </div>
+        </div>
+
+        <!-- Differing delivery- and invoice addresses -->
+        <div id="delivery_and_invoice_address">
+          <t t-set="delivery_address" t-value="o.partner_invoice_id"/>
+          <t t-set="differing_invoice_address" t-value="o.partner_id != o.partner_invoice_id"/>
+          <t t-set="differing_shipping_address" t-value="o.partner_id != o.partner_shipping_id"/>
+          <t t-if="True">
+            <t t-if="o.partner_shipping_id == o.partner_invoice_id">
+              <div class="row mt16">
+                <div class="col-4 bold">
+                  Invoicing and shipping address:
+                </div>
+                <div class="col-8">
+                  <t t-call="ecoservice_german_documents_base.delivery_address_snippet"/>
+                </div>
+              </div>
+            </t>
+            <t t-else="">
+              <div class="row mt16">
+                <div class="col-4 bold">
+                  Invoicing address:
+                </div>
+                <div class="col-8">
+                  <t t-call="ecoservice_german_documents_base.delivery_address_snippet"/>
+                </div>
+              </div>
+
+              <div class="row mt16">
+                <div class="col-4 bold">
+                  Shipping address:
+                </div>
+                <div class="col-8">
+                  <t t-set="delivery_address" t-value="o.partner_shipping_id"/>
+                  <t t-call="ecoservice_german_documents_base.delivery_address_snippet"/>
+                </div>
+              </div>
+            </t>
+          </t>
+        </div>
+
+        <!-- Plan -->
+        <div id="plan_id" t-if="'plan_id' in o and o.plan_id" class="row mt16">
+            <div class="col-4" style="font-weight: bold">
+              Recurring Plan:
+            </div>
+            <div class="col-8">
+                <span t-field="o.plan_id"/>
+            </div>
+        </div>
+        <div id="plan_id" t-if="'plan_id' in o and o.plan_id and not (o.plan_id.billing_period_value == 1 and o.plan_id.billing_period_unit == 'month')" class="row mt16">
+            <div class="col-4" style="font-weight: bold">
+              Recurring costs per <span t-field="o.plan_id"/>:
+            </div>
+            <div class="col-8">
+                <span t-field="o.recurring_total"/>
+            </div>
+        </div>
+        <div id="plan_id" t-if="'plan_id' in o and o.plan_id" class="row mt16">
+            <div class="col-4" style="font-weight: bold">
+              Recurring costs per month:
+            </div>
+            <div class="col-8">
+                <span t-field="o.recurring_monthly"/>
+            </div>
+        </div>
+        <div id="plan_id" t-if="'plan_id' in o and o.plan_id" class="row mt16">
+            <div class="col-4" style="font-weight: bold">
+              Non-recurring costs:
+            </div>
+            <div class="col-8">
+                <span t-field="o.non_recurring_total"/>
+            </div>
+        </div>
+
+
+        <!-- Minimum Term -->
+        <div id="minimum_term_id" t-if="'minimum_term_id' in o and o.minimum_term_id" class="row mt16">
+            <div class="col-4" style="font-weight: bold">
+              Minimum Term:
+            </div>
+            <div class="col-8">
+                <span t-field="o.minimum_term_id"/>
+            </div>
+        </div>
+
+        <!-- Notice Term -->
+        <div id="notice_term_id" t-if="'notice_term_id' in o and o.notice_term_id" class="row mt16">
+            <div class="col-4" style="font-weight: bold">
+              Notice Term:
+            </div>
+            <div class="col-8">
+                <span t-field="o.notice_term_id"/>
+            </div>
+        </div>
+
+        <!--Payment term-->
+        <t t-call="ecoservice_german_documents_base.payment_terms">
+          <t t-set="show_payment_terms_name" t-value="True"/>
+        </t>
+
+        <!--Incoterms-->
+        <t t-call="ecoservice_german_documents_base.incoterms">
+          <t t-set="incoterms_id" t-value="o.incoterm"/>
+        </t>
+
+        <!--Expiration Date:-->
+        <div id="validity_date" t-if="'validity_date' in o" class="row mt16">
+          <t t-if="o.validity_date and o.state in ['draft', 'sent']">
+            <div class="col-4" style="font-weight: bold">
+              Expiration Date:
+            </div>
+            <div class="col-8">
+              <span t-field="o.validity_date"/>
+            </div>
+          </t>
+        </div>
+
+        <div class="row mt16" id="fiscal_position_remark"
+             t-if="o.fiscal_position_id and o.fiscal_position_id.sudo().note">
+          <div class="col-4" style="font-weight:bold">
+            Fiscal Position Remark:
+          </div>
+          <div class="col-8">
+            <span t-field="o.fiscal_position_id.sudo().note"/>
+          </div>
+        </div>
+
+        <!-- Other customly needed fields -->
+        <div id="note" t-if="'note' in o" class="row mt16">
+          <t t-if="o.note">
+            <div class="col-4" style="font-weight: bold">
+              Note:
+            </div>
+            <div class="col-8">
+                <div t-field="o.note"/>
+            </div>
+          </t>
+        </div>
+
+        <!-- Custom Text (Bottom) -->
+        <div t-if="doc_text_bottom" class="row mt32">
+          <div class="col-12" align="left">
+            <!-- Render the HTML fields as a mako template to evaluate variables -->
+            <t t-raw="o.env['mail.template']._render_template(doc_text_bottom, o._name, o.ids)[o.id]"/>
+          </div>
+        </div>
+
+        <div t-if="o.signature" class="mt-4 ml64 mr4" name="signature">
+          <div class="offset-8">
+            <strong>Signature</strong>
+          </div>
+          <div class="offset-8">
+            <img t-att-src="image_data_uri(o.signature)"
+                 style="max-height: 4cm; max-width: 6cm;"/>
+          </div>
+          <div class="offset-8 text-center">
+            <p t-field="o.signed_by"/>
+          </div>
+        </div>
+      </div>
+    </t>
+  </template>
+
+</odoo>

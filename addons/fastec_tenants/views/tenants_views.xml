@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="tenants_view_list" model="ir.ui.view">
+        <field name="name">tenant.view.list</field>
+        <field name="model">res.tenant</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="code"/>
+                <field name="partner_id"/>
+                <field name="name"/>
+                <field name="display_name"/>
+                <field name="guid"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="tenants_view_form" model="ir.ui.view">
+        <field name="name">tenant.view.form</field>
+        <field name="model">res.tenant</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <field name="active" invisible="1"></field>
+                    <div class="oe_button_box" name="button_box">
+                        <button class="oe_stat_button" type="object" name="action_view_sale_order" icon="fa-usd">
+                            <field string="Sales" name="sale_order_count" widget="statinfo"/>
+                        </button>
+                        <button class="oe_stat_button" type="object" name="open_related_subscription" icon="fa-refresh">
+                            <field string="Subscriptions" name="subscription_count" widget="statinfo"/>
+                        </button>
+                        <button class="oe_stat_button" type="action" name="%(fastec_sale_history.view_product_list)d" icon="fa-history">
+                            <field string="Sales History" name="sale_order_line_count" widget="statinfo"/>
+                        </button>
+                    </div>
+                    <!-- just if they want to have the name in such a format -->
+                    <!-- <div class="oe_title mb-3">
+                        <label for="name"/>
+                        <h1>
+                            <field name="name" placeholder="E.g. Tenant Name"/>
+                        </h1>
+                    </div> -->
+                    <group>
+                        <field name="code"/>
+                        <field name="partner_id" widget="many2one" />
+                        <field name="name"/>
+                        <field name="display_name"/>
+                        <field name="guid"/>
+                    </group>
+                </sheet>
+                <!--if they want a chater i would left that for now - manifest update needed-->
+                <!-- <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="message_ids"/>
+                </div> -->
+            </form>
+        </field>
+    </record>
+
+    <record id="tenants_action" model="ir.actions.act_window">
+        <field name="name">Tenants</field>
+        <field name="res_model">res.tenant</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>

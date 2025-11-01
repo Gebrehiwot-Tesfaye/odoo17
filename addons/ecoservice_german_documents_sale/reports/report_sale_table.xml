@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+# Developed by ecoservice (Uwe Böttcher und Falk Neubert GbR).
+# See COPYRIGHT and LICENSE files at the root directory for full details.
+-->
+<!--
+For the case you wish to overwork the all sale tables,
+you can to this here by inherit or override.
+-->
+
+<odoo>
+
+  <template id="report_table_base_sale">
+
+      <t t-set="order_lines" t-value="o._get_order_lines_to_report()"/>
+      <t t-set="display_taxes" t-value="any(line.tax_id for line in order_lines) and False"/>
+      <t t-set="display_discount" t-value="any(line.discount for line in order_lines)"/>
+      <t t-set="display_pos_no" t-value="o.company_id.report_table_position"/>
+      <t t-set="continuous_pos_no" t-value="o.company_id.report_table_position_continuous"/>
+      <t t-set="display_type" t-value="any(line.recurring_invoice for line in order_lines) and any(not line.recurring_invoice for line in order_lines)"/>
+
+       <t t-set="sections_index" t-value="1"></t>
+       <t t-set="lines_index" t-value="1"></t>
+       <t t-set="sublines_index" t-value="1"></t>
+       <t t-set="colspan" t-value="5"/>
+
+      <table class="table table-sm o_main_table" style="padding-left: 0">
+        <thead style="display: table-row-group">
+          <tr>
+            <th class="text-start th-border" t-if="display_pos_no">Pos.</th>
+            <th class="text-start th-border">Product</th>
+            <th class="text-end th-border">Quantity</th>
+            <th class="text-start th-border" groups="uom.group_uom">
+              UoM
+              <t t-set="colspan" t-value="colspan+1"/>
+            </th>
+            <th class="text-end th-border">Unit Price</th>
+            <th class="text-end th-border" t-if="display_discount" groups="product.group_discount_per_so_line">
+              Discount
+              <t t-set="colspan" t-value="colspan+1"/>
+            </th>
+            <th class="text-start th-border" t-if="display_taxes" style="width:10%">
+              Taxes
+              <t t-set="colspan" t-value="colspan+1"/>
+            </th>
+            <th class="text-end th-border">Total Price</th>
+          </tr>
+        </thead>
+        <tbody class="sale_tbody">
+          <t t-set="current_subtotal" t-value="0"/>
+          <t t-foreach="order_lines" t-as="line">
+            <t t-set="current_subtotal" t-value="current_subtotal + line.price_subtotal"/>
+            <t t-if="not line.display_type" t-set="product_descriptions" t-value="line.name.split('\n')"/> <!--Product description-->
+
+          <tr t-att-class="'bg-200 font-weight-bold' if line.display_type == 'line_section' else 'font-italic' if line.display_type == 'line_note' else ''"  t-att-style="'; color:#707070;' if ('should_be_indented' in line and line.should_be_indented) else ''">
+              <t t-if="not line.display_type">
+                  <td align="left" valign="middle" t-if="display_pos_no">
+                      <div t-att-style="'margin-left: 10px;' if ('should_be_indented' in line and line.should_be_indented) else ''">
+                          <t t-esc="sections_index"/>.<t t-esc="lines_index"/><t t-if="line.should_be_indented">.<t t-esc="sublines_index"></t></t>
+                          <t t-set="sublines_index" t-value="sublines_index+1" t-if="line.should_be_indented"></t>
+                          <t t-if="line_index + 1 &lt; len(order_lines) and not order_lines[line_index+1].should_be_indented">
+                              <t t-set="lines_index" t-value="lines_index+1"/>
+                              <t t-set="sublines_index" t-value="1"></t>
+                          </t>
+                      </div>
+                  </td>
+
+                <td class="text-start td-border" valign="middle">
+                    <span t-esc="product_descriptions[0]"/>
+                </td>
+                <td class="text-end td-border" valign="middle">
+                  <span t-field="line.product_uom_qty"/>
+                </td>
+
+                <td class="text-start td-border" groups="uom.group_uom" valign="middle">
+                  <span t-field="line.product_uom"/>
+                </td>
+
+                <td class="text-end td-border">
+                  <span t-field="line.price_unit" t-options="{'widget': 'monetary', 'display_currency': o.pricelist_id.currency_id}"/>
+                </td>
+
+                <td t-if="display_discount" class="text-end td-border" valign="middle">
+                   <t t-if="line.discount != 0.0">
+                       <t t-esc="((line.discount % 1) and '%s' or '%d') % line.discount"/>
+                       %
+                   </t>
+                </td>
+
+                <td class="text-end td-border" t-if="display_taxes" valign="middle">
+                  <span t-esc="', '.join(map(lambda x: (x.description or x.name), line.tax_id))"/>
+                </td>
+
+                <td t-if="not line.is_downpayment" class="text-end td-border" valign="middle">
+                  <!-- <span t-field="line.price_subtotal" t-options="{'display_currency': o.pricelist_id.currency_id}" widget="monetary"/><br/> -->
+                  <div t-esc="(line.product_uom_qty * line.price_unit)" t-options="{'widget': 'monetary', 'display_currency': o.pricelist_id.currency_id}" t-att-style="line.discount and 'text-decoration: line-through' or None" t-att-class="line.discount and 'text-danger' or None"/>
+                  <div t-if="line.discount">
+                      <t t-esc="(((1-line.discount / 100.0) * line.price_unit) * line.product_uom_qty)" t-options="{'widget': 'monetary', 'display_currency': o.pricelist_id.currency_id}"/>
+                  </div>
+
+                  <t t-if="not line.should_be_indented">
+                      <t t-if="line.recurring_invoice">
+                          <div style="font-size: 10px;">Recurring</div>
+                      </t>
+                      <t t-else="">
+                          <div style="font-size: 10px;">One-Time</div>
+                      </t>
+                  </t>
+                </td>
+              </t>
+
+              <!--Section-->
+              <t t-if="line.display_type == 'line_section'" valign="middle">
+                  <td>
+                      <t t-set="sections_index" t-value="sections_index+1" t-if="line_index > 0"/>
+                      <t t-set="lines_index" t-value="0"/>
+                      <t t-esc="sections_index"/>.<t t-esc="lines_index"/>
+                      <t t-set="lines_index" t-value="lines_index+1"/>
+                  </td>
+                <td t-att-colspan="colspan">
+                  <strong t-field="line.name"/>
+                </td>
+                <t t-set="current_section" t-value="line"/>
+                <t t-set="current_subtotal" t-value="0"/>
+              </t>
+
+              <!--Note-->
+              <t t-if="line.display_type == 'line_note'">
+                  <t t-set="sections_index" t-value="0" t-if="line_index == 0"/>
+                  <!-- <td align="left" valign="middle" t-if="display_pos_no">
+                      <t t-esc="sections_index"/>.<t t-esc="lines_index"/>
+                      <t t-set="lines_index" t-value="lines_index+1"/>
+                  </td> -->
+                <td t-att-colspan="colspan" valign="middle">
+                  <span t-field="line.name"/>
+                </td>
+              </t>
+            </tr>
+
+            <tr t-foreach="product_descriptions" t-as="description" t-if="not line.display_type">
+              <t t-if="description_index &gt; 0">
+                <td class="no-mbp" t-if="display_pos_no">&amp;nbsp;</td>
+                <td t-att-colspan="colspan" class="text-start no-bp">
+                  <span t-esc="description" style="font-size: 10px;"/>
+                </td>
+              </t>
+            </tr>
+
+            <t t-if="current_section and (line_last or order_lines[line_index+1].display_type == 'line_section')">
+              <tr class="is-subtotal text-end">
+                <td t-att-colspan="colspan">
+                  <strong class="mr16">Subtotal</strong>
+                  <span t-esc="current_subtotal" t-options="{'widget': 'monetary', 'display_currency': o.pricelist_id.currency_id}"/>
+                </td>
+              </tr>
+            </t>
+          </t>
+        </tbody>
+      </table>
+
+      <!-- Load Base CSS Styles-->
+      <t t-call="ecoservice_german_documents_base.report_css_body"/>
+      <!-- Include optional Base CSS File for sale tables only -->
+      <t t-call="ecoservice_german_documents_sale.report_css_body_sale"/>
+  </template>
+
+</odoo>

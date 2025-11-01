@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+
+    <record id="website_snippet_options_card_slider" model="ir.ui.view">
+      <field name="name">website.snippet.options.card.slider</field>
+      <field name="inherit_id" ref="website.snippet_options"/>
+      <field name="arch" type="xml">
+        <xpath expr="." position="inside">
+
+          <!-- Optionen für Card Slider -->
+          <div data-js="CardSlider" data-selector="section.s_card_slider">
+
+            <!-- Add Card -->
+            <we-button
+              data-add-item="after"
+              data-item=".slider-card:last"
+              data-clone=".slider-card:first"
+              data-no-preview="true"
+              class="o_we_text_success ms-0"
+              title="Add Card"
+              aria-label="Add Card">
+              <i class="fa fa-fw fa-plus"/>
+            </we-button>
+
+            <!-- Remove Card -->
+            <we-button
+              data-remove-item=""
+              data-item=".slider-card:last"
+              data-no-preview="true"
+              class="o_we_text_danger me-3"
+              title="Remove Card"
+              aria-label="Remove Card">
+              <i class="fa fa-fw fa-minus"/>
+            </we-button>
+
+          </div>
+
+        </xpath>
+      </field>
+    </record>
+
+  </data>
+</odoo>

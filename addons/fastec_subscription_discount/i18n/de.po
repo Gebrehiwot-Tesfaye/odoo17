@@ -1,0 +1,42 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* fastec_subscription_discount
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-08-15 12:24+0000\n"
+"PO-Revision-Date: 2024-08-15 12:24+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: fastec_subscription_discount
+#: model_terms:ir.ui.view,arch_db:fastec_subscription_discount.product_pricelist_view
+#: model_terms:ir.ui.view,arch_db:fastec_subscription_discount.product_template_view_form_recurring
+msgid "Disc (%)"
+msgstr "Rabatt (%)"
+
+#. module: fastec_subscription_discount
+#: model:ir.model.fields,field_description:fastec_subscription_discount.field_sale_subscription_pricing__discount
+msgid "Discount"
+msgstr "Rabatt"
+
+#. module: fastec_subscription_discount
+#: model:ir.model.fields,field_description:fastec_subscription_discount.field_sale_subscription_pricing__discounted_price
+msgid "Discounted Price"
+msgstr "Rabattierter Preis"
+
+#. module: fastec_subscription_discount
+#: model:ir.model,name:fastec_subscription_discount.model_sale_subscription_pricing
+msgid "Pricing rule of subscription products"
+msgstr "Preisregel der Abonnementprodukte"
+
+#. module: fastec_subscription_discount
+#: model:ir.model,name:fastec_subscription_discount.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Verkaufsauftragszeile"

@@ -1,0 +1,46 @@
+<odoo>
+
+    <record id="view_partner_form" model="ir.ui.view">
+        <field name="name">res.partner.form.inherit.fastec</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+
+            <xpath expr="//field[@name='vat']/parent::*" position="after">
+                <field name="myfastec_link" widget="url" invisible="not is_company"/>
+                <field name="primary_contact" domain="[('parent_id', '=', id), ('is_company', '=', False)]" invisible="not is_company"/>
+                <field name="status" widget="many2many_tags" domain="[('relation_type', '=', 'res.partner_company')]" invisible="not is_company" readonly="1"/>
+                <field name="product_status" widget="many2many_tags" domain="[('relation_type', '=', 'res.partner_company_product_status')]" invisible="not is_company" readonly="1"/>
+                <field name="ticket_portal" invisible="not is_company" />
+            </xpath>
+
+            <xpath expr="//notebook" position="inside">
+                <page string="Additional information" invisible="not is_company">
+                    <group>
+                        <group>
+                            <field name="revenue" widget="monetary" readonly="1"/>
+                            <field name="account_rating_code" readonly="1"/>
+                            <field name="last_order" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="active_maintanance_contracts" widget="monetary" readonly="1"/>
+                            <field name="orders_twelve_months" widget="monetary" readonly="1"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+
+            <xpath expr="//group[@name='purchase']" position="inside">
+                <field name="purchase_customer_number"></field>
+            </xpath>
+
+            <xpath expr="//field[@name='vat']/parent::*" position="after">
+                <field name="tags" invisible="is_company" widget="many2many_tags" options="{'no_create': True}" domain="[('relation_type', '=', 'res.partner_person')]" readonly="1" />
+                <field name="gender" invisible="is_company" />
+                <field name="newsletter" invisible="is_company" />
+            </xpath>
+
+        </field>
+    </record>
+
+</odoo>

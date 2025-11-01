@@ -1,0 +1,30 @@
+<odoo>
+    <template id="s_hero_second" name="Hero Section Right">
+            <section class="hero-right d-flex align-items-center pt48 pb48">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <!-- Text links -->
+                        <div class="col-12 col-xl-6 order-2 order-xl-1">
+                            <h1 class="mb-3">Rorem ipsum dolor sit amet consectetur</h1>
+                            <p class="mb-5">
+                                Morem ipsum dolor sit amet, consectetur adipiscing elit. 
+                                Nunc vulputate libero et velit interdum, ac aliquet odio mattis. 
+                                Class aptent taciti sociosqu ad litora torquent per conubia nostra, 
+                                per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.
+                            </p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#" class="btn-tertiary">Jetzt unverbindlich kontaktieren</a>
+                                <a href="#" class="btn-secondary">Unsere Funktionen kennenlernen</a>
+                            </div>
+                        </div>
+                        <!-- Bild rechts -->
+                        <div class="col-12 col-xl-6 order-1 order-xl-2 mb-4">
+                            <div class="hero-image">
+                                <img src="/theme_fastec/static/src/img/hero-2.jpg" alt="Hero Right" class="img-fluid"/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+    </template>
+</odoo>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_order_form_inherited" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.fastec</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='partner_shipping_id']" position="after">
+                <field name="tenant_id"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_order_search_inherit" model="ir.ui.view">
+        <field name="name">sale.order.search.inherit</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_sales_order_filter"/>
+        <field name="arch" type="xml">
+            <filter name="customer" position="before">
+                <filter name="group_by_tenant" string="Tenant" context="{'group_by': 'tenant_id'}"/>
+            </filter>
+        </field>
+    </record>
+
+    <record id="sale_subscription_view_search_inherit" model="ir.ui.view">
+        <field name="name">sale_subscription.order.search.inherit</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale_subscription.sale_subscription_view_search"/>
+        <field name="arch" type="xml">
+            <filter name="customer" position="before">
+                <filter name="group_by_tenant" string="Tenant" context="{'group_by': 'tenant_id'}"/>
+            </filter>
+        </field>
+    </record>
+
+</odoo>

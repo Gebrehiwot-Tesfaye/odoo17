@@ -1,0 +1,48 @@
+<odoo>
+    <template id="s_brand_slider" name="Brand Logo Slider">
+        <section class="container-fluid s_brand_slider o_snippet_container">
+            <div class="brand-slider card bg-white py-4">
+                <div class="slide-track oe_structure" data-oe-type="container">
+                    <div class="brand-logo oe_snippet_inner" data-oe-type="image">
+                        <img src="/theme_fastec/static/src/img/brands/rittersport.svg" alt="Logo 1"/>
+                    </div>
+                    <div class="brand-logo oe_snippet_inner" data-oe-type="image">
+                        <img src="/theme_fastec/static/src/img/brands/diehl.svg" alt="Logo 1"/>
+                    </div>
+                    <div class="brand-logo oe_snippet_inner" data-oe-type="image">
+                        <img src="/theme_fastec/static/src/img/brands/rittersport.svg" alt="Logo 1"/>
+                    </div>
+                    <div class="brand-logo oe_snippet_inner" data-oe-type="image">
+                        <img src="/theme_fastec/static/src/img/brands/diehl.svg" alt="Logo 1"/>
+                    </div>
+                    <div class="brand-logo oe_snippet_inner" data-oe-type="image">
+                        <img src="/theme_fastec/static/src/img/brands/rittersport.svg" alt="Logo 1"/>
+                    </div>
+                    <div class="brand-logo oe_snippet_inner" data-oe-type="image">
+                        <img src="/theme_fastec/static/src/img/brands/diehl.svg" alt="Logo 1"/>
+                    </div>
+                    <div class="brand-logo oe_snippet_inner" data-oe-type="image">
+                        <img src="/theme_fastec/static/src/img/brands/rittersport.svg" alt="Logo 1"/>
+                    </div>
+                    <div class="brand-logo oe_snippet_inner" data-oe-type="image">
+                        <img src="/theme_fastec/static/src/img/brands/diehl.svg" alt="Logo 1"/>
+                    </div>
+                    <div class="brand-logo oe_snippet_inner" data-oe-type="image">
+                        <img src="/theme_fastec/static/src/img/brands/rittersport.svg" alt="Logo 1"/>
+                    </div>
+                    <div class="brand-logo oe_snippet_inner" data-oe-type="image">
+                        <img src="/theme_fastec/static/src/img/brands/diehl.svg" alt="Logo 1"/>
+                    </div>
+                    <div class="brand-logo oe_snippet_inner" data-oe-type="image">
+                        <img src="/theme_fastec/static/src/img/brands/rittersport.svg" alt="Logo 1"/>
+                    </div>
+                    <div class="brand-logo oe_snippet_inner" data-oe-type="image">
+                        <img src="/theme_fastec/static/src/img/brands/diehlred.svg" alt="Logo 1"/>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+    
+</odoo>
+    

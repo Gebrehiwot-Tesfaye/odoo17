@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="hide_fullscreen_button" inherit_id="website_slides.slide_content_detailed">
+        <xpath expr="//a[contains(@t-att-href, 'fullscreen=1')]" position="attributes">
+            <attribute name="t-if">False</attribute>
+        </xpath>
+    </template>
+
+</odoo>

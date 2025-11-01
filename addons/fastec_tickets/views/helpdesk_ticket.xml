@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="helpdesk_ticket_view_form" model="ir.ui.view">
+        <field name="name">helpdesk.ticket.form</field>
+        <field name="model">helpdesk.ticket</field>
+        <field name="inherit_id" ref="helpdesk.helpdesk_ticket_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='email_cc']" position="before">
+                <field name="date" />
+            </xpath>
+            <xpath expr="//group[field[@name='team_id']]" position="inside">
+                <field name="myfastec_ticket" widget="char" />
+                <field name="myfastec_ticket_link" widget="url" readonly="1"/>
+                <field name="myfastec_time_booking_link" widget="url" readonly="myfastec_ticket"/>
+                <field name="bathurst_link" widget="url"/>
+            </xpath>
+            <xpath expr="//field[@name='partner_id']" position="attributes">
+                <attribute name="domain">[('is_company', '=', False), ('type', '=', 'contact')]</attribute>
+            </xpath>
+            <xpath expr="//group[field[@name='partner_id']]" position="inside">
+                <field name="tenant_id" />
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

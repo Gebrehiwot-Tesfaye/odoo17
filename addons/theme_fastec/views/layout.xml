@@ -1,0 +1,9 @@
+<odoo>
+    <template id="layout_inherit" inherit_id="website.layout">
+        <xpath expr="//header" position="replace">
+            <header>
+                <h1>Mein Custom Header</h1>
+            </header>
+        </xpath>
+    </template>
+</odoo>

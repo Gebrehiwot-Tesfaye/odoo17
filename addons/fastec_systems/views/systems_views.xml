@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="systems_view_list" model="ir.ui.view">
+        <field name="name">system.view.list</field>
+        <field name="model">res.fastec.systems</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="code"/>
+                <field name="designation"/>
+                <field name="partner_id"/>
+                <field name="release_id"/>
+                <field name="mc_type"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="systems_view_search" model="ir.ui.view">
+        <field name="name">system.view.search</field>
+        <field name="model">res.fastec.systems</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="code"/>
+                <field name="partner_id"/>
+                <field name="designation"/>
+                <field name="release_id"/>
+                <field name="mc_type"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="systems_view_form" model="ir.ui.view">
+        <field name="name">system.view.form</field>
+        <field name="model">res.fastec.systems</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <field name="active" invisible="1"></field>
+                    <div class="oe_button_box" name="button_box">
+                        <button class="oe_stat_button" type="object" name="action_view_helpdesk_tickets" icon="fa-history">
+                            <field string="Tickets" name="helpdesk_ticket_count" widget="statinfo"/>
+                        </button>
+                    </div>
+                    <group>
+                        <field name="code"/>
+                        <field name="designation"/>
+                        <field name="partner_id" widget="many2one" readonly="partner_id"/>
+                        <field name="release_id" widget="many2one" readonly="release_id" options="{'no_create': True}"/>
+                        <field name="mc_type" readonly="1"/>
+                        <field name="myfastec_link" widget="url" readonly="1"/>
+                    </group>
+
+                    <!-- 📌 Empty Notebook (Placeholder) -->
+                    <notebook>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="systems_action" model="ir.actions.act_window">
+        <field name="name">Systems</field>
+        <field name="res_model">res.fastec.systems</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="fastec_systems.systems_view_search"/>
+    </record>
+
+</odoo>
